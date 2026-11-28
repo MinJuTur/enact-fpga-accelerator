@@ -1,6 +1,6 @@
 # 개발 환경 및 ENACT 데이터
 
-2026-11-28 사용자 로컬 터미널 로그 기준. 초기 환경 및 데이터 확인 기록과 후속 로컬 재현 검증 환경을 구분한다.
+2026-11-28 사용자 로컬 터미널 로그 기준. 신규 실험 실행 결과가 아니라 개발 환경 확인 기록이다.
 
 ## 초기 분석 환경
 
@@ -9,7 +9,7 @@
 - Python 3.14.3, 프로젝트 내부 .venv
 - NumPy 2.5.5 / SciPy 1.18.1 / pandas 3.1.1 / psutil 7.2.2
 - 설치된 간접 의존성: python-dateutil 4.0.0, tzdata 2026.6
-- 초기 확인 시 가상환경 재생성 및 네 패키지 import 성공. 당시 데이터 로딩 및 실험은 미검증이었으며, 후속 검증 상태는 아래에 기록한다. ENACT 전체 실행 및 HLS는 미검증이다.
+- 가상환경 재생성 및 네 패키지 import 성공. ENACT 및 HLS 실행, 데이터 로딩, 실제 실험은 미검증.
 - 기존 가상환경에 CPython 3.13용 NumPy 바이너리와 3.14 인터프리터가 섞여 import 실패했으나, .venv 삭제 후 재생성 및 --no-cache-dir 재설치로 해결했다. 정확한 혼합 원인은 미확인.
 
 ```powershell
@@ -20,17 +20,6 @@ python -c "import sys, numpy, scipy, pandas, psutil; print(sys.executable); prin
 ```
 
 requirements.txt는 초기 분석용 비고정 의존성 목록이다. 위 설치 버전은 관측값이며 다른 기기에서의 동일 버전 설치나 ENACT 호환성을 보장하지 않는다.
-
-## 후속 로컬 재현 검증 환경 (2026-11-28)
-
-- Windows-11-10.0.26200-SP0, PowerShell, 프로젝트 .venv, Python 3.14.3.
-- NumPy 2.5.5, SciPy 1.18.1, pandas 3.1.1, Shapely 2.2.0 (실험 JSON 로그 기준).
-- h5py 3.16.0 및 Shapely 2.2.0 설치 성공 (pip 로그 기준). h5py를 사용하는 H5 재추출은 이번 재현에 포함되지 않았다.
-- 기존 ENACT_sample의 patch_3_2 CSV 4개와 CSR NPZ를 재사용했다. 개인 절대 경로는 기록하지 않는다.
-- EXP-001~005 실행 성공 및 기존 Linux 결과와 주요 수치 일치. 검증 대상 커밋: `755a2db59cc9593ec56af19ab0e3d600ec40ea1a`.
-- CPU/RAM, 스레드 수 및 실행시간은 미기록. 다른 패치, 실제 원본 H5 추출, ENACT 전체 실행 및 FPGA/HLS는 이번 검증 범위 밖이다.
-
-[상세 검증 기록](../experiments/reproduction.md)
 
 ## 로컬 데이터 구조
 
@@ -100,6 +89,6 @@ ENACT_supporting_files/
 - 전체 패치 파일명 집합 일치 및 patch_3_2 존재 여부
 - H5/CSV/Parquet 스키마, ID 매핑, geometry 및 설정 파일 내용 확인
 - 실제 파일 형식 및 ENACT 버전/실행 환경 확인
-- 기존 EXP-001~005의 입력·결과 재현: patch_3_2 Linux/Windows 완료, 다른 패치 검증 및 공동 기록 대조는 남아 있음
+- 기존 EXP-001~005의 입력·결과 재현 또는 차이 원인 기록
 
 공식 실험 기록은 구글 드라이브 공동 실험 기록을 기준으로 한다.
