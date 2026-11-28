@@ -1,6 +1,6 @@
 # EXP-001–005 재현 안내
 
-기존 채팅의 결과와 실험 명세에 맞춰 새로 작성한 코드이며 당시 실행 코드 원본은 아니다. 2026-11-28 첨부된 실제 인간 대장암 patch_3_2 CSV 및 NPZ로 다섯 실행 스크립트를 검증했다. 공동 실험 기록 시트는 연결 오류로 직접 대조하지 못했다. 사용자 Windows 환경 및 다른 패치는 미검증이다.
+기존 채팅의 결과와 실험 명세에 맞춰 새로 작성한 코드이며 당시 실행 코드 원본은 아니다. 2026-11-28 첨부된 실제 인간 대장암 patch_3_2 CSV 및 NPZ로 다섯 실행 스크립트를 검증했다. 공동 실험 기록 시트는 연결 오류로 직접 대조하지 못했다. 후속 Windows 로컬 재현 검증도 완료했다(아래 기록). 다른 패치는 미검증이다.
 
 ## 실행
 
@@ -8,7 +8,7 @@
 
 ~~~powershell
 python -m pip install -r requirements.txt
-$sample = "$HOME\Downloads\ENACT_sample"
+$sample = "$HOME\Downloads\소융최기 Lab2 데이터\ENACT_sample"
 python -m experiments.exp001.run --data-root "$sample"
 python -m experiments.exp002.run --data-root "$sample"
 python -m experiments.exp003.run --data-root "$sample"
@@ -71,4 +71,23 @@ EXP-005는 기본적으로 조기 해제 없이 누적 행 전체를 LRU로 교�
 | 기준 | 16 | 1546680 | 1609688 | 1657928 | 1654920 |
 | 기준 | 32 | 1546680 | 1582760 | 1657928 | 1651960 |
 
-28개 조건이 이전 채팅의 결과와 바이트 단위로 일치했다. 위 두 실험은 완료 세포 해제 가정이 다르므로 EXP-004의 peak와 EXP-005의 LRU spill을 직접 혼동하지 않는다. EXP-005의 `--finish-early`는 별도 모델 옵션으로 추가했으나 이번 실제 데이터 재현에는 사용하지 않았다. 다른 패치/Windows는 미검증이다.
+28개 조건이 이전 채팅의 결과와 바이트 단위로 일치했다. 위 두 실험은 완료 세포 해제 가정이 다르므로 EXP-004의 peak와 EXP-005의 LRU spill을 직접 혼동하지 않는다. EXP-005의 `--finish-early`는 별도 모델 옵션으로 추가했으나 이번 실제 데이터 재현에는 사용하지 않았다. 다른 패치는 미검증이며 Windows 기본 조건은 아래 후속 기록에서 검증했다.
+
+## Windows 로컬 재현 검증 (2026-11-28)
+
+사용자가 로컬 PowerShell에서 EXP-001~005를 각각 실행하고 공유한 JSON 출력으로 확인했다. 원본 실험 코드와의 동일성 검증이 아니라, 재작성된 실행 코드의 동일 입력·모델 조건에 대한 교차 환경 재현 검증이다. 실행 코드는 수정하지 않았다.
+
+- 검증 대상 Git commit: `755a2db59cc9593ec56af19ab0e3d600ec40ea1a` (PR #1의 병합 전 head; main에 포함됨).
+- OS: Windows-11-10.0.26200-SP0; Python 3.14.3 (.venv); NumPy 2.5.5; SciPy 1.18.1; pandas 3.1.1; Shapely 2.2.0. h5py 3.16.0 설치 확인.
+- 데이터: 실제 human_colorectal patch_3_2, 기존 ENACT_sample CSV/CSR NPZ 재사용. 입력 파일 해시, CPU/RAM, 스레드 수, 실행시간은 미기록. 속도 벤치마크가 아님.
+- 실행 명령: 위 ENACT_sample 방식으로 EXP-001~005 순차 실행. EXP-002 atol=1e-7, EXP-004/005 bytes_per_entry=8, EXP-005 finish_early=false.
+
+| 실험 | Windows 검증 결과 | 기존 Linux 결과 대조 |
+| --- | --- | --- |
+| EXP-001 | bins 300206; cells 11840; connections 169733; degree histogram [147276, 136370, 16317, 243]; linked 152930; shared 16560; 원본 input nnz 6791791; 전체/기준 output nnz 3837945/72166 | 주요 수치 일치 |
+| EXP-002 | shape 11840×1089; reference/reproduced nnz 72166/72166; reference sum 326366.3900023815; reproduced sum 326366.3900023816; max abs error 4.014566457044566e-13; errors above atol 0; passed=true | 최대 절대 오차까지 일치 |
+| EXP-003 | 전체/기준 expanded nnz 4402740/135075; unique-bin ops 3496031/107462; exact-unit ops 3496897/107499; unique-bin bypass fraction 0.7940580184158047/0.7955728299093097 | 주요 수치 일치 |
+| EXP-004 | 전체 및 기준 유전자 5개 순서의 peak bytes, peak cells가 위 표와 모두 일치 | 10개 조건 일치 |
+| EXP-005 | 전체 12개 및 기준 16개 조건의 total bytes가 위 표와 모두 일치. 각 조건의 partial_read=partial_write; final_write는 전체 30703560 B, 기준 577328 B | 28개 조건 일치 |
+
+판정: EXP-001~005의 Windows 로컬 재현 검증 완료(5/5). 이 결과는 해당 패치 및 명시된 모델 조건의 재현성을 뒷받침한다. 원래 구현과의 동일성, 타 패치 일반화, H5 추출기 실제 원본 실행, 물리 BRAM 사용량, 실제 FPGA 성능/에너지 또는 고정소수점 정확성은 검증하지 않았다. 공동 실험 기록 시트의 직접 대조는 아직 남아 있다.
