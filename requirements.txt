@@ -1,0 +1,6 @@
+# Initial analysis dependencies; versions are not yet validated or locked.
+# ENACT and HLS environments will be documented separately after inspection.
+numpy
+scipy
+pandas
+psutil

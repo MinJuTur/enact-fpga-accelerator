@@ -221,3 +221,42 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Research data: keep local, never commit raw or derived large inputs
+/data/
+/raw_data/
+/datasets/
+/local_data/
+/results/raw/
+/results/tmp/
+*.h5
+*.hdf5
+*.h5ad
+*.zarr/
+*.loom
+*.fastq
+*.fastq.gz
+*.bam
+*.cram
+*.parquet
+*.npz
+*.zip
+*.tar.gz
+*.tif
+*.tiff
+*.svs
+# Licensed reference PDFs and machine-specific settings
+*.pdf
+.env.*
+!.env.example
+/config.local.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+# Generated FPGA builds (retain source and small reviewed reports)
+.Xil/
+*.xclbin
+*.bit
+*.dcp
+*.jou
