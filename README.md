@@ -6,7 +6,7 @@ CPU-FPGA heterogeneous accelerator for weighted bin-to-cell aggregation in spati
 
 ## 시작하기
 
-1. Python 3.11을 초기 개발 환경 후보로 사용한다. 실제 ENACT의 버전 및 의존성은 EXP-010에서 별도 확인한다.
+1. Windows의 프로젝트 전용 가상환경에서 Python 3.14.3 및 초기 분석 라이브러리 import 검증을 완료했다. ENACT 전체 실행 호환성은 아직 미확인이다. 필요하면 별도 Python 3.11 환경을 구성한다. [환경 및 데이터 안내](docs/environment-and-data.md)
 2. 저장소를 clone하고 가상환경을 생성한다.
 
 ```bash
@@ -33,7 +33,7 @@ python -m venv .venv
 
 EXP-001~005의 기존 결과는 공동 실험 기록에 있으나 당시 코드는 아직 확보되지 않았다. 동일 입력·조건·결과를 복구하거나 재구현하여 대조한다. EXP-006~009는 팀원 담당으로, 해당 코드는 아직 이 저장소에 통합되지 않았다. EXP-010~015는 예정 상태다.
 
-[실험 관리 문서](docs/experiment-plan.md) · [재현성 규칙](experiments/README.md)
+[실험 관리 문서](docs/experiment-plan.md) · [재현성 규칙](experiments/README.md) · [환경 및 데이터 안내](docs/environment-and-data.md)
 
 ## 협업 및 데이터 안전
 
