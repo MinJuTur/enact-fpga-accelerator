@@ -1,5 +1,7 @@
 # EXP-001: 데이터 특성 및 희소성
 
-기존 결과는 공동 실험 기록에 있음. 당시 실행 코드는 미확보이며 재현 검증 필요.
+실제 geometry 연결 수, 공유 bin 비율, 원본/기준 유전자 집계 행렬의 nnz 및 희소성을 계산한다.
 
-실험 명세: [계획](../../docs/experiment-plan.md). 실행 명령과 검증 조건은 구현 후 추가한다.
+당시 코드는 미확보 상태이며 재작성한 실행 코드를 실제 patch_3_2 첨부 데이터로 검증했다. Windows 로컬 재실행 및 공동 실험 기록 대조는 남아 있다.
+
+저장소 루트에서 `python -m experiments.exp001.run --data-root <ENACT_sample 경로>` 실행. 입력·의존성·PowerShell 명령·실제 검증 결과는 [재현 안내](../reproduction.md) 참고.
