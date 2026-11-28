@@ -18,7 +18,7 @@ python -m venv .venv
 가상환경 활성화: Windows PowerShell은 `.venv\Scripts\Activate.ps1`, macOS/Linux는 `source .venv/bin/activate`. 이후 `python -m pip install -r requirements.txt`를 실행한다. 이 의존성 목록은 초기 분석용이며 ENACT 전체 실행 환경 또는 검증된 고정 버전 목록은 아니다.
 
 3. 7GB 이상의 원본 데이터는 이동하거나 업로드할 필요 없이 기존 로컬 위치에 유지한다. 새로 데이터를 배치할 경우 `data/`를 직접 생성한다. 스크립트는 명시적인 데이터 경로를 입력받도록 작성한다.
-4. 파일 목록과 형식을 먼저 확인한다. 아래 실험 폴더는 아직 명세/자리 표시자이며 실행 코드가 아니다.
+4. 파일 목록과 형식을 먼저 확인한다. EXP-001–005 실행 코드는 [재현 안내](experiments/reproduction.md)를 참고한다. 나머지 실험 폴더는 명세/자리 표시자 상태다.
 
 ## 구조
 
@@ -31,7 +31,7 @@ python -m venv .venv
 
 ## 연구 현황
 
-EXP-001–005의 기존 결과는 공동 실험 기록에 있으나 당시 코드는 아직 확보되지 않았다. 동일 입력·조건·결과를 복구하거나 재구현하여 대조한다. EXP-006–009는 팀원 담당으로, 해당 코드는 아직 이 저장소에 통합되지 않았다. EXP-010–015는 예정 상태다.
+EXP-001–005은 기존 코드 원본 미확보 상태에서 재작성하여 실제 patch_3_2 첨부 데이터로 재현했다. Windows 로컬 재실행 및 공동 기록 대조가 남아 있다. EXP-006–009는 팀원 담당으로, 해당 코드는 아직 이 저장소에 통합되지 않았다. EXP-010–015는 예정 상태다.
 
 [실험 관리 문서](docs/experiment-plan.md) · [재현성 규칙](experiments/README.md) · [환경 및 데이터 안내](docs/environment-and-data.md)
 
