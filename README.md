@@ -31,7 +31,7 @@ python -m venv .venv
 
 ## 연구 현황
 
-EXP-001–005은 기존 코드 원본 미확보 상태에서 재작성하여 실제 patch_3_2 첨부 데이터로 재현했다. Windows 로컬 재실행 및 공동 기록 대조가 남아 있다. EXP-006–009는 팀원 담당으로, 해당 코드는 아직 이 저장소에 통합되지 않았다. EXP-010–015는 예정 상태다.
+EXP-001–005는 기존 코드 원본 미확보 상태에서 재작성하여 실제 patch_3_2 데이터로 재현했으며, Windows 로컬 재현 검증도 완료했다(5/5, [PR #1 검증 기록](https://github.com/MinJuTur/enact-fpga-accelerator/pull/1#issuecomment-7240983805)). 공동 기록 대조는 남아 있다. EXP-006–009는 팀원 담당으로, 해당 코드는 아직 이 저장소에 통합되지 않았다. EXP-010–015는 예정 상태다.
 
 [실험 관리 문서](docs/experiment-plan.md) · [재현성 규칙](experiments/README.md) · [환경 및 데이터 안내](docs/environment-and-data.md)
 
