@@ -1,0 +1,22 @@
+{
+  "patch": "patch_3_2",
+  "git_commit": "ea9b704a4f191694cb5afd2352fdb1a33f1a7d92",
+  "python": "3.11.9",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "pandas": "2.2.2",
+  "shapely": "2.0.5",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "shape": [
+    11840,
+    1089
+  ],
+  "reference_nnz": 72166,
+  "reproduced_nnz": 72166,
+  "reference_sum": 326366.3900023819,
+  "reproduced_sum": 326366.3900023816,
+  "max_abs_error": 4.014566457044566e-13,
+  "atol": 1e-07,
+  "errors_above_atol": 0,
+  "passed": true
+}

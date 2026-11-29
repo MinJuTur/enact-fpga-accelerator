@@ -1,6 +1,6 @@
 # EXP-011: Multi-patch workload characterization and input reuse bound
 
-상태: 명세 작성 완료, 구현 및 로컬 측정 미실행. 기반: EXP-010 병합 a291c036. 공식 기록은 공동 실험 기록. AGENTS.md 준수.
+상태: CLI 구현, 입력·경계 감사, 합성 테스트와 patch_3_2 회귀, 전체 42개 패치 reference/full 검증 및 EXP-013 후보 선정 완료. 결과는 검토 대기 중이다. 기반: EXP-010 병합 a291c036. 공식 기록은 공동 실험 기록. AGENTS.md 준수.
 
 ## 1. 목적
 EXP-001/003을 동일 인간 대장암 조직의 전체 가용 패치로 확장한다. 공유 bin 및 발현량 분포가 메모리 제약 스케줄링(EXP-012/013)의 근거가 되는지 검증한다. EXP-010에서 최적화 CPU의 집계 비중이 매우 작았으므로 실제 재사용 여지와 출력 규모를 먼저 정량화한다. 다른 환자/조직에 대한 일반화, FPGA 실측, 압축/스케줄링 성능 검증은 범위 밖이다.
@@ -34,3 +34,29 @@ patch_3_2로 개발, patch_4_0은 EXP-010에서 이미 정확성 검증에 사�
 experiments/exp011/ 내 CLI, 테스트, 실행 README 갱신. CLI는 --data-root, --patch(또는 all), --gene-mode, --output-root를 명시적으로 제공(실제 구현 옵션 문서화). results/exp011/에 소형 patch_manifest.csv, patch_metrics.csv, distributions.csv, selection.json, validation.json, metadata.json, summary.md 또는 README, 공유율/작업량/재사용/거리 그래프. 원본, NPZ, per-cell/bin 자료, 개인 경로는 커밋 금지. Git SHA, 입력 fingerprint, Python/package/CPU/RAM, 실행 명령, 실패와 범위, 단위 및 계산 공식 기록. 결과가 가설과 다르면 그대로 보고. 승인 후 branch commit/push; main 병합과 공동 기록 갱신은 ChatGPT에서 검토 후 수행.
 
 완료 기준: manifest 및 coverage, synthetic/회귀, patch별 정확성/정의 대조, 재사용 산술 검산, 선정 규칙과 목록, 재현 가능한 요약이 모두 기록됨. 실제 미실행은 완료 처리하지 않는다.
+
+## 7. 로컬 실행
+
+저장소 루트에서 EXP-010 Python 3.11.9 가상환경의 실행 파일을 `$python`으로, supporting files의 `human_colorectal` 디렉터리를 `$dataRoot`로 지정한다. 출력은 데이터 루트 밖의 새 디렉터리에 기록한다.
+
+```powershell
+& $python -B -m experiments.exp011.run --data-root $dataRoot --audit-only --output-root results/tmp/exp011-input-audit
+& $python -B -m unittest experiments.exp011.test_workload experiments.exp010.test_assignment -v
+& $python -B -m experiments.exp011.run --data-root $dataRoot --patch patch_3_2 --gene-mode both --output-root results/tmp/exp011-patch_3_2-regression
+```
+
+입력 감사는 네 CSV 폴더의 파일 집합·헤더·SHA-256, patch별 bin·cell·lookup ID, lookup과 기준 CSV의 행 인덱스 집합을 확인한다. 패치 전체 bin ID를 H5 barcode 위치에 대조한다. 파일 간 중복 ID가 있으면 그 ID의 CSV 좌표와 WKT geometry를 비교한다. 감사 모드에서는 H5 count 값과 집계 결과를 계산하지 않는다.
+
+`both`는 canonical count CSR과 EXP-010 C의 full float64 집계를 한 번 준비하고 기준 feature 열을 선택한다. `reference` 및 `full` 단독 모드도 제공한다. 기준 CSV는 256행씩 읽고 검증한다. 기준이 생략한 geometry 셀은 연결이 없을 때만 0행으로 처리한다. 전체 출력 검산은 개발 패치에서 모든 셀을 독립 직접 누적하고, 다른 패치에서는 geometry 행 순서에 균등 배치한 최대 64개 셀을 역방향 공간 조회와 직접 누적으로 검산한다.
+
+전체 실행은 아래 명령을 사용한다.
+
+```powershell
+& $python -B -m experiments.exp011.run --data-root $dataRoot --patch all --gene-mode both --output-root results/tmp/exp011-all
+```
+
+선정은 유효한 full 결과의 공유 bin 비율과 `M/C`를 각각 오름차순 정렬한 뒤 패치 ID로 동률을 해소하고 순위를 3등분한다. 두 기준을 명세 순서로, 각 기준의 strata는 저·중·고 순서로 처리한다. 각 strata에서 기존 지정 후보를 우선 재사용한다. 신규 개발 후보는 가용 최하위 순위, 신규 평가 후보는 가용 최상위 순위를 선택한다. 이미 개발·평가에 지정된 패치는 서로 겹치지 않게 하고, 알려진 두 패치는 평가 후보에서 제외한다. 빈 패치, 결측, 후보 부족과 검증 실패는 산출물에 기록한다.
+
+거리 단위는 원본 geometry 좌표 단위로 기록하고 물리 단위 환산은 보류한다. 거리는 polygon centroid 간 값이며 바이트 가중 quantile은 셀 쌍을 거리 순으로 정렬한 뒤 누적 payload가 해당 비율에 처음 도달하는 값이다. 일반 quantile은 선형 보간, CV는 모집단 표준편차를 평균으로 나눈 값이다. 분모가 0이면 CSV는 빈 값, JSON은 null로 기록한다.
+
+[전체 결과와 EXP-013 후보](../../results/exp011/README.md)
