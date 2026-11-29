@@ -1,4 +1,5 @@
 ﻿"""Targeted EXP-010 regression fixtures."""
+from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -9,10 +10,30 @@ from scipy import sparse
 from shapely import box
 
 from .assignment import assign
+from .run import assignment_hashes
 from .validation import independent_output, reference_output
 
 
 class AssignmentTests(unittest.TestCase):
+    def test_worker_output_hashes_compare_raw_csv_bytes(self):
+        runs = [("B", True), ("A", False)]
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            for worker in ("001-B", "002-A"):
+                (root / worker).mkdir()
+                (root / worker / "assignment.csv").write_bytes(b",gene\r\n0,7.0\r\n")
+            result = assignment_hashes(root, runs)
+            self.assertTrue(result["all_outputs_identical"])
+            self.assertEqual(result["runs"][0], {
+                "run_id": 1, "method": "B", "warmup": True,
+                "sha256": sha256(b",gene\r\n0,7.0\r\n").hexdigest(),
+                "matches_first_run": True,
+            })
+            (root / "002-A" / "assignment.csv").write_bytes(b",gene\n0,7.0\n")
+            result = assignment_hashes(root, runs)
+            self.assertFalse(result["all_outputs_identical"])
+            self.assertFalse(result["runs"][1]["matches_first_run"])
+
     def test_reference_omits_only_unconnected_cells(self):
         cells = pd.DataFrame({"id": ["unconnected", "connected"]})
         with TemporaryDirectory() as directory:

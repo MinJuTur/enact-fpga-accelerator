@@ -98,6 +98,20 @@ def summarize(results):
     ]
 
 
+def assignment_hashes(output_root, runs):
+    from hashlib import file_digest
+
+    entries = []
+    for run_id, (method, warmup) in enumerate(runs, 1):
+        path = output_root / f"{run_id:03d}-{method}" / "assignment.csv"
+        with path.open("rb") as stream:
+            sha256 = file_digest(stream, "sha256").hexdigest()
+        entries.append(dict(run_id=run_id, method=method, warmup=warmup, sha256=sha256,
+                            matches_first_run=not entries or sha256 == entries[0]["sha256"]))
+    return {"all_outputs_identical": all(entry["matches_first_run"] for entry in entries),
+            "runs": entries}
+
+
 def benchmark(args):
     runs = [(method, warmup) for warmup, count in ((True, args.warmup),
                                                    (False, args.repeats))
@@ -126,6 +140,12 @@ def benchmark(args):
                                 peak_working_set_bytes=report["peak_working_set_bytes"]))
         write_csv(args.output_root / "timing_runs.csv", results)
     write_csv(args.output_root / "summary.csv", summarize(results))
+    # Defer all hashing until after the last worker, so it cannot affect
+    # any worker's timing, peak working set, or file-cache conditions.
+    hashes = assignment_hashes(args.output_root, runs)
+    write_json(args.output_root / "assignment_hashes.json", hashes)
+    if not hashes["all_outputs_identical"]:
+        print("Worker CSV bytes differ. See assignment_hashes.json.", file=sys.stderr)
 
 
 def main():

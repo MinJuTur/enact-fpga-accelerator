@@ -74,6 +74,8 @@ Windows x64 Python 3.11.9 전용 환경에서 `requirements.txt`의 직접 의�
 
 `timing_runs.csv`는 단계별 나노초와 Windows 프로세스 전체 peak working set을 기록한다. `summary.csv`는 워밍업을 제외한 최소·중앙·최대 시간과 같은 단계의 A/B 대비 비율을 제공한다. `kernel`은 A/B의 AnnData 확장·희소 곱셈·누적, C의 W 생성·SpMM 단계 시간 합계다. C의 `spmm`에는 준비된 W로 곱셈을 수행하고 명시적 0을 제거하는 비용이 들어간다. 대형 CSV는 각 worker 디렉터리에만 저장한다.
 
+모든 worker가 종료된 뒤 `assignment_hashes.json`에 워밍업 및 본 측정 CSV의 SHA-256을 실행 번호·방법별로 기록한다. 첫 실행의 CSV를 바이트 비교 기준으로 삼는다. 해시가 다르면 경고를 출력하며 수치 허용 오차 검증 결과와 타이밍 기록은 보존한다. [최종 재현성 검증 기록](../../results/exp010/reproducibility/README.md).
+
 로컬 검증은 `exp/010-profiling`의 `80ed826` 위 미커밋 작업 트리에서 실행했다.
 
 | 검증 범위 | 결과 |

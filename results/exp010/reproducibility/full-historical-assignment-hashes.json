@@ -1,0 +1,89 @@
+{
+  "all_outputs_identical": true,
+  "runs": [
+    {
+      "run_id": 1,
+      "method": "A",
+      "warmup": true,
+      "sha256": "bfcf008950f618b00c51eb18a7c3d8dd1eb5f365708132ba3a5e00fef52030b9",
+      "matches_first_run": true
+    },
+    {
+      "run_id": 2,
+      "method": "C",
+      "warmup": true,
+      "sha256": "bfcf008950f618b00c51eb18a7c3d8dd1eb5f365708132ba3a5e00fef52030b9",
+      "matches_first_run": true
+    },
+    {
+      "run_id": 3,
+      "method": "B",
+      "warmup": true,
+      "sha256": "bfcf008950f618b00c51eb18a7c3d8dd1eb5f365708132ba3a5e00fef52030b9",
+      "matches_first_run": true
+    },
+    {
+      "run_id": 4,
+      "method": "C",
+      "warmup": false,
+      "sha256": "bfcf008950f618b00c51eb18a7c3d8dd1eb5f365708132ba3a5e00fef52030b9",
+      "matches_first_run": true
+    },
+    {
+      "run_id": 5,
+      "method": "A",
+      "warmup": false,
+      "sha256": "bfcf008950f618b00c51eb18a7c3d8dd1eb5f365708132ba3a5e00fef52030b9",
+      "matches_first_run": true
+    },
+    {
+      "run_id": 6,
+      "method": "B",
+      "warmup": false,
+      "sha256": "bfcf008950f618b00c51eb18a7c3d8dd1eb5f365708132ba3a5e00fef52030b9",
+      "matches_first_run": true
+    },
+    {
+      "run_id": 7,
+      "method": "C",
+      "warmup": false,
+      "sha256": "bfcf008950f618b00c51eb18a7c3d8dd1eb5f365708132ba3a5e00fef52030b9",
+      "matches_first_run": true
+    },
+    {
+      "run_id": 8,
+      "method": "C",
+      "warmup": false,
+      "sha256": "bfcf008950f618b00c51eb18a7c3d8dd1eb5f365708132ba3a5e00fef52030b9",
+      "matches_first_run": true
+    },
+    {
+      "run_id": 9,
+      "method": "A",
+      "warmup": false,
+      "sha256": "bfcf008950f618b00c51eb18a7c3d8dd1eb5f365708132ba3a5e00fef52030b9",
+      "matches_first_run": true
+    },
+    {
+      "run_id": 10,
+      "method": "B",
+      "warmup": false,
+      "sha256": "bfcf008950f618b00c51eb18a7c3d8dd1eb5f365708132ba3a5e00fef52030b9",
+      "matches_first_run": true
+    },
+    {
+      "run_id": 11,
+      "method": "B",
+      "warmup": false,
+      "sha256": "bfcf008950f618b00c51eb18a7c3d8dd1eb5f365708132ba3a5e00fef52030b9",
+      "matches_first_run": true
+    },
+    {
+      "run_id": 12,
+      "method": "A",
+      "warmup": false,
+      "sha256": "bfcf008950f618b00c51eb18a7c3d8dd1eb5f365708132ba3a5e00fef52030b9",
+      "matches_first_run": true
+    }
+  ]
+}
