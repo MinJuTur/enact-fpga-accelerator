@@ -52,30 +52,40 @@ def load_patch(args):
         if not np.array_equal(actual, lookup[col].to_numpy()):
             raise ValueError(f'Geometry/ENACT lookup mismatch: {col}')
     npz = args.counts_npz or root / f'{patch}_raw_counts.npz'
+    x, names = load_counts(npz, bins['index'])
+    xr = select_reference_features(x, names, ref.columns)
+    w = sparse.coo_matrix((weights, (ci, bi)), shape=(len(cells), len(bins))).tocsr()
+    return x, xr, w, degree, bi, ci, weights, ref
+
+
+def load_counts(npz, bin_ids):
     with np.load(npz, allow_pickle=False) as z:
         barcodes = pd.Index(z['barcodes'].astype(str))
         names = pd.Index(z['feature_names'].astype(str))
         if not barcodes.is_unique:
             raise ValueError('Ambiguous barcode')
-        if set(barcodes) != set(bins['index']):
+        if set(barcodes) != set(bin_ids):
             raise ValueError('NPZ and geometry barcode sets differ')
         x = sparse.csr_matrix((z['data'], z['indices'], z['indptr']), shape=tuple(z['shape']))
         x.check_format(full_check=True)
-        if x.shape != (len(barcodes), len(names)) or np.any(x.data < 0):
+        if (x.shape != (len(barcodes), len(names)) or
+                not np.isfinite(x.data).all() or np.any(x.data < 0)):
             raise ValueError('Invalid count matrix')
-        x = x[barcodes.get_indexer(bins['index'])].astype(np.float64)
+        x = x[barcodes.get_indexer(bin_ids)].astype(np.float64)
     x.sum_duplicates()
     x.eliminate_zeros()
+    return x, names
+
+
+def select_reference_features(x, names, columns):
     duplicates = names[names.duplicated(keep=False)]
-    if set(duplicates) & set(ref.columns):
+    if set(duplicates) & set(columns):
         raise ValueError('Ambiguous reference gene name')
     # Full matrix keeps distinct feature positions, even for repeated symbols.
-    cols = names.get_indexer_for(ref.columns)
+    cols = names.get_indexer_for(columns)
     if np.any(cols < 0):
         raise ValueError('Reference gene not found in original features')
-    xr = x[:, cols].tocsr()
-    w = sparse.coo_matrix((weights, (ci, bi)), shape=(len(cells), len(bins))).tocsr()
-    return x, xr, w, degree, bi, ci, weights, ref
+    return x[:, cols].tocsr()
 
 
 def aggregate(w, x):

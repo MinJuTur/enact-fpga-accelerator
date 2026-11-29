@@ -1,0 +1,45 @@
+{
+  "git_commit": "80ed82650b56c09df0bda865854c6a93ed25dd2d",
+  "git_dirty": true,
+  "patch": "patch_4_0",
+  "gene_mode": "reference",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "physical_cores": 12,
+  "logical_cores": 16,
+  "ram_bytes": 33898283008,
+  "geos": "3.11.4",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "shapely": "2.0.5",
+    "geopandas": "1.0.1",
+    "anndata": "0.10.8",
+    "h5py": "3.11.0",
+    "psutil": "7.2.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "input_sha256": {
+    "bins": "5d283149b559e009bc24ddcc89e39f38fe1fd3b9821dfc11a0b19d2511c58915",
+    "cells": "22eaa4b535de1d46ba68dd8f8775a6d6b20c6a0533f395d31b79742fdc596be8",
+    "lookup": "7b2437feee3818bff85e8a47a0fcacc89872a7a57e66b007af3e2cefcaed6e33",
+    "reference": "02414b9f40daa345f8266ecdc67bc79472cab6b3a8e58845774c3e5a88b436f2",
+    "counts": "a222746d356605a2e981973fa652f008b07544efdbee6f691c53c1b9716f4184"
+  },
+  "methods": [
+    "A",
+    "B",
+    "C"
+  ],
+  "measure": false,
+  "seed": 0,
+  "warmup": 1,
+  "repeats": 5
+}
