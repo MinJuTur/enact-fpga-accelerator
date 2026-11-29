@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "atol": 1e-07,
+  "gene_mode": "full",
+  "edge_count": 169733,
+  "shared_edge_count": 33363,
+  "zero_weight_edges": 0,
+  "first_connected_bin_area": 53.26451891209581,
+  "max_bin_area_difference": 1.3272938303998671e-11,
+  "bin_areas_equal_within_atol": true,
+  "max_weight_difference_vs_per_bin_denominator": 1.234568003383174e-13,
+  "comparisons": {
+    "A": {
+      "max_weight_error_vs_a": 0.0,
+      "area_evaluations": 169733,
+      "vs_a": {
+        "shape": [
+          11840,
+          18085
+        ],
+        "actual_nnz": 3837945,
+        "target_nnz": 3837945,
+        "actual_sum": 4086941.2044287543,
+        "target_sum": 4086941.2044287543,
+        "max_abs_error": 0.0,
+        "errors_above_atol": 0
+      },
+      "vs_target": {
+        "shape": [
+          11840,
+          18085
+        ],
+        "actual_nnz": 3837945,
+        "target_nnz": 3837945,
+        "actual_sum": 4086941.2044287543,
+        "target_sum": 4086941.2044287543,
+        "max_abs_error": 5.684341886080802e-14,
+        "errors_above_atol": 0
+      }
+    },
+    "B": {
+      "max_weight_error_vs_a": 0.0,
+      "area_evaluations": 33363,
+      "vs_a": {
+        "shape": [
+          11840,
+          18085
+        ],
+        "actual_nnz": 3837945,
+        "target_nnz": 3837945,
+        "actual_sum": 4086941.2044287543,
+        "target_sum": 4086941.2044287543,
+        "max_abs_error": 0.0,
+        "errors_above_atol": 0
+      },
+      "vs_target": {
+        "shape": [
+          11840,
+          18085
+        ],
+        "actual_nnz": 3837945,
+        "target_nnz": 3837945,
+        "actual_sum": 4086941.2044287543,
+        "target_sum": 4086941.2044287543,
+        "max_abs_error": 5.684341886080802e-14,
+        "errors_above_atol": 0
+      }
+    },
+    "C": {
+      "max_weight_error_vs_a": 0.0,
+      "area_evaluations": 33363,
+      "vs_a": {
+        "shape": [
+          11840,
+          18085
+        ],
+        "actual_nnz": 3837945,
+        "target_nnz": 3837945,
+        "actual_sum": 4086941.2044287543,
+        "target_sum": 4086941.2044287543,
+        "max_abs_error": 0.0,
+        "errors_above_atol": 0
+      },
+      "vs_target": {
+        "shape": [
+          11840,
+          18085
+        ],
+        "actual_nnz": 3837945,
+        "target_nnz": 3837945,
+        "actual_sum": 4086941.2044287543,
+        "target_sum": 4086941.2044287543,
+        "max_abs_error": 5.684341886080802e-14,
+        "errors_above_atol": 0
+      }
+    },
+    "B_vs_C": {
+      "shape": [
+        11840,
+        18085
+      ],
+      "actual_nnz": 3837945,
+      "target_nnz": 3837945,
+      "actual_sum": 4086941.2044287543,
+      "target_sum": 4086941.2044287543,
+      "max_abs_error": 0.0,
+      "errors_above_atol": 0
+    }
+  }
+}

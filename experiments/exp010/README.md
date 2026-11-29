@@ -1,6 +1,6 @@
 # EXP-010: ENACT 단계별 병목 분석 및 최적화 CPU 비교군 확립
 
-상태: 설계 명세 작성, 환경 및 구현/측정 미검증 (2026-11-29). 이 문서는 실행 지시서이며 결과가 아니다.
+상태: 전용 로컬 환경 및 A/B/C 구현 완료. `patch_3_2` 기준·전체 feature 정확성 및 반복 측정, `patch_4_0` 추가 정확성 검증 완료. [측정 결과](../../results/exp010/README.md).
 상위 계획: [실험 계획](../../docs/experiment-plan.md), [공통 지침](../../AGENTS.md), [재현 안내](../reproduction.md).
 
 ## 1. 목적과 가설
@@ -59,4 +59,29 @@ C (SciPy W@X): EXP-002 기반. vectorized Shapely WKT/STRtree intersects, degree
 
 ## 7. 현재 인수인계
 
-첫 작업은 단계 0이다. 환경 확인 및 설치 방안을 사용자에게 제시하고 승인 범위에서 실행한다. 기존 .venv 및 데이터 보존. 환경 검증 결과, 정확한 실행 명령, 변경 사항/실패 원인, 다음 단계 권고를 보고하고 중단한다. 실험 코드와 측정 결과는 아직 없다.
+Windows x64 Python 3.11.9 전용 환경에서 `requirements.txt`의 직접 의존성과 `pip check`를 검증했다. 저장소 루트에서 실행한다. `$python`, `$dataRoot`, `$countsNpz`에 로컬 경로를 지정한다.
+
+~~~powershell
+& $python -m unittest experiments.exp010.test_assignment -v
+& $python -m experiments.exp002.run --data-root $dataRoot --counts-npz $countsNpz
+& $python -m experiments.exp010.run --data-root $dataRoot --counts-npz $countsNpz --gene-mode reference --output-root results/tmp/exp010-patch_3_2-reference
+& $python -m experiments.exp010.run --data-root $dataRoot --counts-npz $countsNpz --gene-mode full --output-root results/tmp/exp010-patch_3_2-full
+~~~
+
+`--output-root`는 매 실행마다 새 디렉터리를 지정한다. 검증은 `metadata.json`과 `validation.json`을 기록한다. 기준 모드는 논문의 유전자 순서 및 lookup의 셀 ID·연결 수를 대조한다. 전체 모드는 NPZ feature 위치를 유지하고 셀별 직접 누적과 대조한다. A/B는 upstream의 복사·교차 면적·가중 곱셈·누적 순서를 독립적으로 재구성했다. 패치의 NPZ 입력과 출력 ID 정렬은 공통 adapter에서 처리한다. CSV 출력은 세포 순서로 정렬한 행 인덱스와 gene 열을 포함한다. lookup 저장은 측정 범위에서 제외한다.
+
+실제 성능 측정은 새 출력 경로에 `--measure --warmup 1 --repeats 5`를 추가해 실행한다. 정확성 검증을 먼저 통과해야 worker를 실행한다. 기본 순서 seed는 0이며 워밍업과 본 측정을 각각 섞는다. worker는 독립 프로세스에서 BLAS 1스레드로 동작한다. OS 파일 캐시는 유지한다. 실패 시 중단하며 새 디렉터리에서 전체 실행을 다시 시작한다.
+
+`timing_runs.csv`는 단계별 나노초와 Windows 프로세스 전체 peak working set을 기록한다. `summary.csv`는 워밍업을 제외한 최소·중앙·최대 시간과 같은 단계의 A/B 대비 비율을 제공한다. `kernel`은 A/B의 AnnData 확장·희소 곱셈·누적, C의 W 생성·SpMM 단계 시간 합계다. C의 `spmm`에는 준비된 W로 곱셈을 수행하고 명시적 0을 제거하는 비용이 들어간다. 대형 CSV는 각 worker 디렉터리에만 저장한다.
+
+로컬 검증은 `exp/010-profiling`의 `80ed826` 위 미커밋 작업 트리에서 실행했다.
+
+| 검증 범위 | 결과 |
+| --- | --- |
+| 합성 fixture | 서로 다른 bin 면적, 첫 연결 bin 분모, 경계 접촉의 0 가중치, 미연결 입력 통과 |
+| 기준 1,089개 gene | 11,840행, 72,166 nnz. 논문 기준과 최대 절대 오차 5.68e-14 |
+| 전체 18,085개 feature | 11,840행, 3,837,945 nnz. 셀별 독립 누적과 최대 절대 오차 5.68e-14 |
+| EXP-002 회귀 | 기준 결과와 최대 절대 오차 4.01e-13 |
+| 합성 benchmark CLI | 방법별 워밍업 1회와 반복 3회, 총 12개 독립 worker 및 CSV 출력 검증 |
+
+두 실제 입력 범위에서 A/B/C의 연결·가중치·출력은 일치했다. 전체 169,733개 연결 중 공유 bin 관련 연결은 33,363개였다. B에서 교차 면적 계산을 136,370회 생략했다. 첫 연결 bin 분모와 개별 bin 분모의 최대 가중치 차이는 1.23e-13이었다. 실제 반복 측정 및 추가 패치 검증 조건은 [결과 보고서](../../results/exp010/README.md)에 기록했다.

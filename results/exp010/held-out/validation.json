@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "atol": 1e-07,
+  "gene_mode": "reference",
+  "unconnected_cells_omitted_by_reference": 5,
+  "edge_count": 113745,
+  "shared_edge_count": 31156,
+  "zero_weight_edges": 0,
+  "first_connected_bin_area": 53.26451891209581,
+  "max_bin_area_difference": 3.318234575999668e-12,
+  "bin_areas_equal_within_atol": true,
+  "max_weight_difference_vs_per_bin_denominator": 2.5202062658991053e-14,
+  "comparisons": {
+    "A": {
+      "max_weight_error_vs_a": 0.0,
+      "area_evaluations": 113745,
+      "vs_a": {
+        "shape": [
+          9182,
+          1089
+        ],
+        "actual_nnz": 71800,
+        "target_nnz": 71800,
+        "actual_sum": 100928.4730708559,
+        "target_sum": 100928.4730708559,
+        "max_abs_error": 0.0,
+        "errors_above_atol": 0
+      },
+      "vs_target": {
+        "shape": [
+          9182,
+          1089
+        ],
+        "actual_nnz": 71800,
+        "target_nnz": 71800,
+        "actual_sum": 100928.4730708559,
+        "target_sum": 100928.4730708559,
+        "max_abs_error": 1.4210854715202004e-14,
+        "errors_above_atol": 0
+      }
+    },
+    "B": {
+      "max_weight_error_vs_a": 0.0,
+      "area_evaluations": 31156,
+      "vs_a": {
+        "shape": [
+          9182,
+          1089
+        ],
+        "actual_nnz": 71800,
+        "target_nnz": 71800,
+        "actual_sum": 100928.4730708559,
+        "target_sum": 100928.4730708559,
+        "max_abs_error": 0.0,
+        "errors_above_atol": 0
+      },
+      "vs_target": {
+        "shape": [
+          9182,
+          1089
+        ],
+        "actual_nnz": 71800,
+        "target_nnz": 71800,
+        "actual_sum": 100928.4730708559,
+        "target_sum": 100928.4730708559,
+        "max_abs_error": 1.4210854715202004e-14,
+        "errors_above_atol": 0
+      }
+    },
+    "C": {
+      "max_weight_error_vs_a": 0.0,
+      "area_evaluations": 31156,
+      "vs_a": {
+        "shape": [
+          9182,
+          1089
+        ],
+        "actual_nnz": 71800,
+        "target_nnz": 71800,
+        "actual_sum": 100928.4730708559,
+        "target_sum": 100928.4730708559,
+        "max_abs_error": 0.0,
+        "errors_above_atol": 0
+      },
+      "vs_target": {
+        "shape": [
+          9182,
+          1089
+        ],
+        "actual_nnz": 71800,
+        "target_nnz": 71800,
+        "actual_sum": 100928.4730708559,
+        "target_sum": 100928.4730708559,
+        "max_abs_error": 1.4210854715202004e-14,
+        "errors_above_atol": 0
+      }
+    },
+    "B_vs_C": {
+      "shape": [
+        9182,
+        1089
+      ],
+      "actual_nnz": 71800,
+      "target_nnz": 71800,
+      "actual_sum": 100928.4730708559,
+      "target_sum": 100928.4730708559,
+      "max_abs_error": 0.0,
+      "errors_above_atol": 0
+    }
+  }
+}

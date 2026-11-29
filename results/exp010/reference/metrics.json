@@ -1,0 +1,248 @@
+{
+  "A": {
+    "geometry_count_load": {
+      "median": 2.0454965,
+      "min": 1.7995541,
+      "max": 2.2388604
+    },
+    "anndata_input": {
+      "median": 0.0339127,
+      "min": 0.0280979,
+      "max": 0.0474179
+    },
+    "wkt_decode": {
+      "median": 4.5484347,
+      "min": 4.0902082,
+      "max": 5.9645321
+    },
+    "spatial_join": {
+      "median": 1.1432856,
+      "min": 0.9086691,
+      "max": 1.3258969
+    },
+    "anndata_expansion": {
+      "median": 0.0825927,
+      "min": 0.078222,
+      "max": 0.0911701
+    },
+    "area_weight": {
+      "median": 13.2558636,
+      "min": 12.1481387,
+      "max": 16.1357965
+    },
+    "sparse_multiply": {
+      "median": 0.0047929,
+      "min": 0.0044166,
+      "max": 0.0067979
+    },
+    "groupby_accumulation": {
+      "median": 2.5509906,
+      "min": 1.8577013,
+      "max": 2.9685423
+    },
+    "output_alignment": {
+      "median": 0.0026994,
+      "min": 0.0026485,
+      "max": 0.0044862
+    },
+    "dense_conversion": {
+      "median": 0.0274175,
+      "min": 0.0238467,
+      "max": 0.0507799
+    },
+    "csv_save": {
+      "median": 4.6670975,
+      "min": 4.4305965,
+      "max": 4.8939349
+    },
+    "kernel": {
+      "median": 2.6385558,
+      "min": 1.9433544,
+      "max": 3.0665103
+    },
+    "assignment_without_output": {
+      "median": 24.0670262,
+      "min": 22.5267726,
+      "max": 26.2883905
+    },
+    "assignment": {
+      "median": 28.785157,
+      "min": 26.9828823,
+      "max": 30.9423906
+    },
+    "unattributed": {
+      "median": 0.1389184,
+      "min": 0.1131985,
+      "max": 0.2420733
+    },
+    "rss_start_mib": {
+      "median": 100.90234375,
+      "min": 100.76953125,
+      "max": 101.25
+    },
+    "peak_working_set_mib": {
+      "median": 687.7265625,
+      "min": 687.59765625,
+      "max": 688.1328125
+    }
+  },
+  "B": {
+    "geometry_count_load": {
+      "median": 2.2062417,
+      "min": 1.7848005,
+      "max": 2.2106578
+    },
+    "anndata_input": {
+      "median": 0.0303909,
+      "min": 0.0258514,
+      "max": 0.0472037
+    },
+    "wkt_decode": {
+      "median": 4.3785621,
+      "min": 4.0475585,
+      "max": 4.8604884
+    },
+    "spatial_join": {
+      "median": 0.946962,
+      "min": 0.7949772,
+      "max": 1.0269222
+    },
+    "anndata_expansion": {
+      "median": 0.0783867,
+      "min": 0.0658403,
+      "max": 0.0907217
+    },
+    "area_weight": {
+      "median": 2.3376868,
+      "min": 2.2471851,
+      "max": 2.5995986
+    },
+    "sparse_multiply": {
+      "median": 0.0050856,
+      "min": 0.0048547,
+      "max": 0.005738
+    },
+    "groupby_accumulation": {
+      "median": 2.3754823,
+      "min": 2.1664058,
+      "max": 2.4727005
+    },
+    "output_alignment": {
+      "median": 0.0026188,
+      "min": 0.0024681,
+      "max": 0.0031841
+    },
+    "dense_conversion": {
+      "median": 0.0273955,
+      "min": 0.0255057,
+      "max": 0.0295869
+    },
+    "csv_save": {
+      "median": 4.5388496,
+      "min": 4.1173594,
+      "max": 4.7272509
+    },
+    "kernel": {
+      "median": 2.4501144,
+      "min": 2.2538473,
+      "max": 2.5561728
+    },
+    "assignment_without_output": {
+      "median": 12.4381025,
+      "min": 11.6386563,
+      "max": 13.187619
+    },
+    "assignment": {
+      "median": 17.0510636,
+      "min": 16.2039219,
+      "max": 17.7484614
+    },
+    "unattributed": {
+      "median": 0.1711314,
+      "min": 0.1452278,
+      "max": 0.2019311
+    },
+    "rss_start_mib": {
+      "median": 100.8125,
+      "min": 100.6015625,
+      "max": 101.0390625
+    },
+    "peak_working_set_mib": {
+      "median": 613.203125,
+      "min": 613.06640625,
+      "max": 613.421875
+    }
+  },
+  "C": {
+    "geometry_count_load": {
+      "median": 2.1838129,
+      "min": 1.7806425,
+      "max": 2.3825273
+    },
+    "wkt_decode": {
+      "median": 2.9638964,
+      "min": 2.5265796,
+      "max": 3.5051103
+    },
+    "spatial_join": {
+      "median": 0.7846759,
+      "min": 0.6103268,
+      "max": 0.9155495
+    },
+    "area_weight": {
+      "median": 1.1893647,
+      "min": 1.0142626,
+      "max": 1.2880799
+    },
+    "w_build": {
+      "median": 0.0046002,
+      "min": 0.0027573,
+      "max": 0.0086609
+    },
+    "spmm": {
+      "median": 0.0084232,
+      "min": 0.0066348,
+      "max": 0.0120026
+    },
+    "dense_conversion": {
+      "median": 0.0301658,
+      "min": 0.0277668,
+      "max": 0.0387354
+    },
+    "csv_save": {
+      "median": 4.4068306,
+      "min": 4.0957472,
+      "max": 4.6044532
+    },
+    "kernel": {
+      "median": 0.0131205,
+      "min": 0.0094194,
+      "max": 0.0206635
+    },
+    "assignment_without_output": {
+      "median": 7.4641892,
+      "min": 6.0121062,
+      "max": 7.8666933
+    },
+    "assignment": {
+      "median": 11.9761343,
+      "min": 10.136275,
+      "max": 12.2439985
+    },
+    "unattributed": {
+      "median": 0.0814751,
+      "min": 0.0682313,
+      "max": 0.0932241
+    },
+    "rss_start_mib": {
+      "median": 100.78515625,
+      "min": 100.69921875,
+      "max": 100.92578125
+    },
+    "peak_working_set_mib": {
+      "median": 482.31640625,
+      "min": 481.88671875,
+      "max": 482.64453125
+    }
+  }
+}
