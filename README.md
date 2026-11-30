@@ -6,8 +6,8 @@ CPU-FPGA heterogeneous accelerator for weighted bin-to-cell aggregation in spati
 
 ## 시작하기
 
-1. Windows의 프로젝트 전용 가상환경에서 Python 3.14.3 및 초기 분석 라이브러리 import 검증을 완료했다. ENACT 전체 실행 호환성은 아직 미확인이다. 필요하면 별도 Python 3.11 환경을 구성한다. [환경 및 데이터 안내](docs/environment-and-data.md)
-2. 저장소를 clone하고 가상환경을 생성한다.
+1. EXP-001~005용 기존 Python 3.14.3 `.venv`를 보존한다. EXP-010/011에서 Windows x64 Python 3.11.9 전용 환경을 검증했으며 EXP-012 이후에는 이 환경을 우선 재사용한다. ENACT 전체 CLI 및 HLS/FPGA 실행까지 검증한 것은 아니다. [환경 및 데이터 안내](docs/environment-and-data.md)
+2. 신규 환경이 필요한 경우에만 저장소를 clone하고 별도 가상환경을 생성한다. 기존 로컬 작업 및 검증된 환경은 보존한다. 아래는 초기 분석 환경의 예시다.
 
 ```bash
 git clone https://github.com/MinJuTur/enact-fpga-accelerator.git
@@ -15,10 +15,10 @@ cd enact-fpga-accelerator
 python -m venv .venv
 ```
 
-가상환경 활성화: Windows PowerShell은 `.venv\Scripts\Activate.ps1`, macOS/Linux는 `source .venv/bin/activate`. 이후 `python -m pip install -r requirements.txt`를 실행한다. 이 의존성 목록은 초기 분석용이며 ENACT 전체 실행 환경 또는 검증된 고정 버전 목록은 아니다.
+가상환경 활성화: Windows PowerShell은 `.venv\Scripts\Activate.ps1`, macOS/Linux는 `source .venv/bin/activate`. 이후 `python -m pip install -r requirements.txt`를 실행한다. 이 의존성 목록은 초기 분석용이며 ENACT 전체 실행 환경 또는 검증된 고정 버전 목록은 아니다. EXP-010/011의 직접 의존성은 [별도 고정 목록](experiments/exp010/requirements.txt)을 참고한다.
 
 3. 7GB 이상의 원본 데이터는 이동하거나 업로드할 필요 없이 기존 로컬 위치에 유지한다. 새로 데이터를 배치할 경우 `data/`를 직접 생성한다. 스크립트는 명시적인 데이터 경로를 입력받도록 작성한다.
-4. 파일 목록과 형식을 먼저 확인한다. EXP-001–005 실행 코드는 [재현 안내](experiments/reproduction.md)를 참고한다. 나머지 실험 폴더는 명세/자리 표시자 상태다.
+4. 로컬 데이터 경로와 fingerprint를 확인한다. EXP-001~005는 [재현 안내](experiments/reproduction.md), EXP-010과 EXP-011은 각 실험 README와 결과 기록을 참고한다. EXP-012는 [작업 브랜치의 명세](https://github.com/MinJuTur/enact-fpga-accelerator/blob/exp/012-memory-traffic/experiments/exp012/README.md)를 따른다.
 
 ## 구조
 
@@ -31,7 +31,15 @@ python -m venv .venv
 
 ## 연구 현황
 
-EXP-001–005는 기존 코드 원본 미확보 상태에서 재작성하여 실제 patch_3_2 데이터로 재현했으며, Windows 로컬 재현 검증도 완료했다(5/5, [PR #1 검증 기록](https://github.com/MinJuTur/enact-fpga-accelerator/pull/1#issuecomment-7240983805)). 공동 기록 대조는 남아 있다. EXP-006–009는 팀원 담당으로, 해당 코드는 아직 이 저장소에 통합되지 않았다. EXP-010–015는 예정 상태다.
+2026-11-30 기준 EXP-001~005는 patch_3_2 초기 분석/실험 및 Windows 로컬 재현 완료, EXP-010/011은 최종 재현성 검증 후 main 병합 완료, EXP-012는 명세 작성 완료·구현/실험 전이다. EXP-001~005의 기존 코드 원본은 미확보 상태로 재작성·검증했다([PR #1](https://github.com/MinJuTur/enact-fpga-accelerator/pull/1#issuecomment-7240983805)).
+
+| 실험 | 상태 및 근거 |
+| --- | --- |
+| EXP-010 | [CPU 기준 및 병목 분석](results/exp010/README.md), [최종 재현성](results/exp010/reproducibility/README.md), PR #2 병합. patch_3_2 성능 측정, patch_4_0 정확성 검증; 최적화 CPU의 full CSV 포함 전체 시간에서 커널 비중 0.145%. |
+| EXP-011 | [42개 패치 workload 분석](results/exp011/README.md), [최종 재현성](results/exp011/reproducibility/README.md), PR #3 병합. Full 기여 중 exact unity 77.77%, 입력 payload 재사용 상한 11.21%, 출력 희소성 97.52%. 모두 동일 조직의 패치이며 실제 FPGA 성능 아님. |
+| EXP-012 | 명세 작성 완료, 구현/실험 전. 기존 메모리 모델 재현 후 포맷·제어 비용 및 PCIe/DRAM 계층 분리. |
+| EXP-013~015 | 예정: 그룹 스케줄링, 전송 형식, 시스템 성능 모델. |
+| EXP-006~009, 016~018 | 팀원 담당, 공동 기록에 완료/초기 실험 결과가 등록됨. 팀원 코드의 저장소 통합 및 인터페이스 확정은 별도. |
 
 [실험 관리 문서](docs/experiment-plan.md) · [재현성 규칙](experiments/README.md) · [환경 및 데이터 안내](docs/environment-and-data.md)
 
