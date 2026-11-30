@@ -1,0 +1,31 @@
+{
+  "patches_audited": 42,
+  "patch_bin_rows": 8731400,
+  "patch_cell_rows": 320887,
+  "patch_lookup_rows": 317101,
+  "patch_reference_rows": 317101,
+  "geometry_cell_rows_absent_from_lookup": 3786,
+  "distinct_h5_barcode_positions_in_patches": 8731400,
+  "h5_barcode_count": 8731400,
+  "distinct_cell_id_strings": 320887,
+  "bins": {
+    "repeated_ids": 0,
+    "extra_occurrences": 0,
+    "coordinate_conflict_ids": 0,
+    "geometry_conflict_ids": 0,
+    "patches_with_repeated_ids": []
+  },
+  "cells": {
+    "repeated_ids": 0,
+    "extra_occurrences": 0,
+    "coordinate_conflict_ids": 0,
+    "geometry_conflict_ids": 0,
+    "patches_with_repeated_ids": []
+  },
+  "unexpected_file_counts": {
+    "bins": 0,
+    "cells": 0,
+    "reference": 0,
+    "lookup": 0
+  }
+}

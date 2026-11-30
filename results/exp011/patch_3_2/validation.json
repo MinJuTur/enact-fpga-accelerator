@@ -1,0 +1,118 @@
+{
+  "patch_3_2": {
+    "reference": {
+      "passed": true,
+      "comparisons": {
+        "enact_reference": {
+          "shape": [
+            11840,
+            1089
+          ],
+          "actual_nnz": 72166,
+          "target_nnz": 72166,
+          "actual_sum": 326366.3900023816,
+          "target_sum": 326366.3900023817,
+          "max_abs_error": 5.684341886080802e-14,
+          "errors_above_atol": 0,
+          "unconnected_cells_omitted": 0
+        }
+      },
+      "historical_checks": {
+        "edges": {
+          "expected": 169733,
+          "actual": 169733,
+          "passed": true
+        },
+        "shared_edges": {
+          "expected": 33363,
+          "actual": 33363,
+          "passed": true
+        },
+        "zero_weight_edges": {
+          "expected": 0,
+          "actual": 0,
+          "passed": true
+        },
+        "output_nnz": {
+          "expected": 72166,
+          "actual": 72166,
+          "passed": true
+        },
+        "contributions": {
+          "expected": 135075,
+          "actual": 135075,
+          "passed": true
+        },
+        "unique_bin_contributions": {
+          "expected": 107462,
+          "actual": 107462,
+          "passed": true
+        },
+        "unity_contributions": {
+          "expected": 107499,
+          "actual": 107499,
+          "passed": true
+        },
+        "exp010_c_output_sum": {
+          "expected": 326366.3900023816,
+          "actual": 326366.3900023816,
+          "passed": true
+        }
+      }
+    },
+    "full": {
+      "passed": true,
+      "comparisons": {
+        "independent_all_cells": {
+          "shape": [
+            11840,
+            18085
+          ],
+          "actual_nnz": 3837945,
+          "target_nnz": 3837945,
+          "actual_sum": 4086941.2044287543,
+          "target_sum": 4086941.2044287543,
+          "max_abs_error": 5.684341886080802e-14,
+          "errors_above_atol": 0
+        }
+      },
+      "historical_checks": {
+        "edges": {
+          "expected": 169733,
+          "actual": 169733,
+          "passed": true
+        },
+        "shared_edges": {
+          "expected": 33363,
+          "actual": 33363,
+          "passed": true
+        },
+        "zero_weight_edges": {
+          "expected": 0,
+          "actual": 0,
+          "passed": true
+        },
+        "output_nnz": {
+          "expected": 3837945,
+          "actual": 3837945,
+          "passed": true
+        },
+        "contributions": {
+          "expected": 4402740,
+          "actual": 4402740,
+          "passed": true
+        },
+        "unique_bin_contributions": {
+          "expected": 3496031,
+          "actual": 3496031,
+          "passed": true
+        },
+        "exp010_c_output_sum": {
+          "expected": 4086941.2044287543,
+          "actual": 4086941.2044287543,
+          "passed": true
+        }
+      }
+    }
+  }
+}

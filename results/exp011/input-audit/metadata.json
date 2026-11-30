@@ -1,0 +1,56 @@
+{
+  "git_branch": "exp/011-workload",
+  "git_commit": "ea9b704a4f191694cb5afd2352fdb1a33f1a7d92",
+  "git_dirty": true,
+  "source_sha256": {
+    "experiments/exp011/inputs.py": "c60bd474b80b461f0c2dac7473279c18b9c03f243315ed153cdf7749efab747d",
+    "experiments/exp011/run.py": "d27bb30e43d724c7901dafd4a93666d87f098960de2b0b0fe7ba87551e3bd491",
+    "experiments/exp011/summary.py": "0664031a428410fcda7a9664a797222c0ad888ea705542bcad8d412bc34e1a4b",
+    "experiments/exp011/test_workload.py": "ce21d4929a937b520004a3f7a62065859d887f928f85d03a97ce911b7f735465",
+    "experiments/exp011/validation.py": "656900ef029e709fab9df3f30631d4f070144f538fbb07b49c044078f72eee6b",
+    "experiments/exp011/workload.py": "729761b90cf6325f16ce7f6de2d2ca59c2878e312f8317c90601d56a2721aec3",
+    "src/extract_counts.py": "39a3d45e0ff1417e6e426d1942794a441ee9c25837d4755817527dc65d84478b",
+    "src/enact_data.py": "9e0b428cc3932f328d3b1ef012a409cda8e973b82b6c7b68318399c7220d4157",
+    "experiments/exp010/assignment.py": "bbf3a00b2d7ecd3b8e8dc82128941654eedad87a195c5efec77e3b5f64e39ae3",
+    "experiments/exp010/validation.py": "ed2c0cc7652a77b6527867f397f0cd0a87d6c81acec05270f08b5359c7ce07a4"
+  },
+  "command": "python -B -m experiments.exp011.run --data-root <data-root> --output-root <new-output-root> --patch patch_3_2 --gene-mode both --audit-only",
+  "python": "3.11.9",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "shapely": "2.0.5",
+    "geopandas": "1.0.1",
+    "anndata": "0.10.8",
+    "h5py": "3.11.0",
+    "psutil": "7.2.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "os": "Windows-10-10.0.26200-SP0",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "physical_cores": 12,
+  "logical_cores": 16,
+  "ram_bytes": 33898283008,
+  "thread_environment": {
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null
+  },
+  "threadpool_limit": 1,
+  "seed": null,
+  "atol": 1e-07,
+  "rtol": 0,
+  "h5_sha256": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+  "h5_shape_feature_by_barcode": [
+    18085,
+    8731400
+  ],
+  "h5_stored_entries": 250543220,
+  "h5_count_dtype": "int32",
+  "h5_index_dtype": "int64",
+  "duplicate_symbol_groups": 3,
+  "distance_unit": "native geometry coordinate unit (physical calibration unverified)",
+  "payload_model": "gene index and count entries only; excludes row pointers, weights, headers, outputs, partials, padding and DMA",
+  "upstream_enact_commit": "5cf6f2a3612589cecdfabaafd682005c5166f8f1"
+}

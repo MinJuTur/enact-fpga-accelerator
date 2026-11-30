@@ -1,0 +1,220 @@
+{
+  "baseline_commit": "325ba75b131ede9981dcded5392e33eed2d218b2",
+  "remote_commit_at_start": "325ba75b131ede9981dcded5392e33eed2d218b2",
+  "baseline_worktree_clean": true,
+  "python": "3.11.9",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "shapely": "2.0.5",
+    "geopandas": "1.0.1",
+    "anndata": "0.10.8",
+    "h5py": "3.11.0",
+    "psutil": "7.2.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "tests": {
+    "exp011_passed": 5,
+    "exp010_passed": 4,
+    "exit_code": 0
+  },
+  "regression": {
+    "patch_3_2": {
+      "reference": {
+        "passed": true,
+        "shape": [
+          11840,
+          1089
+        ],
+        "actual_nnz": 72166,
+        "target_nnz": 72166,
+        "actual_sum": 326366.3900023816,
+        "target_sum": 326366.3900023817,
+        "max_abs_error": 5.684341886080802e-14,
+        "errors_above_atol": 0,
+        "unconnected_cells_omitted": 0
+      },
+      "full": {
+        "passed": true,
+        "shape": [
+          11840,
+          18085
+        ],
+        "actual_nnz": 3837945,
+        "target_nnz": 3837945,
+        "actual_sum": 4086941.2044287543,
+        "target_sum": 4086941.2044287543,
+        "max_abs_error": 5.684341886080802e-14,
+        "errors_above_atol": 0
+      }
+    },
+    "validation_matches_historical_patch_and_full_run": true,
+    "metrics_and_distributions_match_historical_patch_and_full_run": true,
+    "exp002": {
+      "patch": "patch_3_2",
+      "git_commit": "325ba75b131ede9981dcded5392e33eed2d218b2",
+      "python": "3.11.9",
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "pandas": "2.2.2",
+      "shapely": "2.0.5",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "shape": [
+        11840,
+        1089
+      ],
+      "reference_nnz": 72166,
+      "reproduced_nnz": 72166,
+      "reference_sum": 326366.3900023819,
+      "reproduced_sum": 326366.3900023816,
+      "max_abs_error": 4.014566457044566e-13,
+      "atol": 1e-07,
+      "errors_above_atol": 0,
+      "passed": true
+    },
+    "exp002_matches_historical_except_git_commit": true
+  },
+  "full_run_repeated": false,
+  "source_sha256": {
+    "experiments/exp011/inputs.py": {
+      "recorded": "c60bd474b80b461f0c2dac7473279c18b9c03f243315ed153cdf7749efab747d",
+      "local": "c60bd474b80b461f0c2dac7473279c18b9c03f243315ed153cdf7749efab747d",
+      "git_blob": "88a8299ba18d435cbc27c8acc18a3c39def33bd268ec1b768368cdad420748d6",
+      "local_crlf_count": 1,
+      "utf8_bom": true,
+      "blob_diff": "CRLF to LF"
+    },
+    "experiments/exp011/run.py": {
+      "recorded": "d27bb30e43d724c7901dafd4a93666d87f098960de2b0b0fe7ba87551e3bd491",
+      "local": "d27bb30e43d724c7901dafd4a93666d87f098960de2b0b0fe7ba87551e3bd491",
+      "git_blob": "3cc14e5e09bf005a18e2bd1981825e3dd8e5706c8bdebf9919246d9ce18f17ce",
+      "local_crlf_count": 1,
+      "utf8_bom": true,
+      "blob_diff": "CRLF to LF"
+    },
+    "experiments/exp011/summary.py": {
+      "recorded": "0664031a428410fcda7a9664a797222c0ad888ea705542bcad8d412bc34e1a4b",
+      "local": "0664031a428410fcda7a9664a797222c0ad888ea705542bcad8d412bc34e1a4b",
+      "git_blob": "fa994aa72c48939348b319ff2b2add90ed80e227fbd9588e73bde93f9dcb65ee",
+      "local_crlf_count": 1,
+      "utf8_bom": true,
+      "blob_diff": "CRLF to LF"
+    },
+    "experiments/exp011/test_workload.py": {
+      "recorded": "ce21d4929a937b520004a3f7a62065859d887f928f85d03a97ce911b7f735465",
+      "local": "ce21d4929a937b520004a3f7a62065859d887f928f85d03a97ce911b7f735465",
+      "git_blob": "1ff1c0f81a2b25ff3fb537946bb00b55363066e303faa01880f1123afcf6d538",
+      "local_crlf_count": 1,
+      "utf8_bom": true,
+      "blob_diff": "CRLF to LF"
+    },
+    "experiments/exp011/validation.py": {
+      "recorded": "656900ef029e709fab9df3f30631d4f070144f538fbb07b49c044078f72eee6b",
+      "local": "656900ef029e709fab9df3f30631d4f070144f538fbb07b49c044078f72eee6b",
+      "git_blob": "f3bbd72ea7b5124f244d6d744787286a997784b4155a903c4cb1c1def20dffc8",
+      "local_crlf_count": 1,
+      "utf8_bom": true,
+      "blob_diff": "CRLF to LF"
+    },
+    "experiments/exp011/workload.py": {
+      "recorded": "729761b90cf6325f16ce7f6de2d2ca59c2878e312f8317c90601d56a2721aec3",
+      "local": "729761b90cf6325f16ce7f6de2d2ca59c2878e312f8317c90601d56a2721aec3",
+      "git_blob": "0deaa4bd2c1d80266fcfaf992438c2ea376ed79122059c8a33f5436c8875537c",
+      "local_crlf_count": 1,
+      "utf8_bom": true,
+      "blob_diff": "CRLF to LF"
+    },
+    "src/extract_counts.py": {
+      "recorded": "39a3d45e0ff1417e6e426d1942794a441ee9c25837d4755817527dc65d84478b",
+      "local": "39a3d45e0ff1417e6e426d1942794a441ee9c25837d4755817527dc65d84478b",
+      "git_blob": "e6de16464d77975184595eae3d66e4ebaa87aa4e122c4fa48ed5701c30cd80fd",
+      "local_crlf_count": 1,
+      "utf8_bom": true,
+      "blob_diff": "CRLF to LF"
+    },
+    "src/enact_data.py": {
+      "recorded": "9e0b428cc3932f328d3b1ef012a409cda8e973b82b6c7b68318399c7220d4157",
+      "local": "9e0b428cc3932f328d3b1ef012a409cda8e973b82b6c7b68318399c7220d4157",
+      "git_blob": "053ee6cc77e4360a9f7c0109855fd574e0f445a16f193a4dff58d6fc28e7bc45",
+      "local_crlf_count": 109,
+      "utf8_bom": false,
+      "blob_diff": "CRLF to LF"
+    },
+    "experiments/exp010/assignment.py": {
+      "recorded": "bbf3a00b2d7ecd3b8e8dc82128941654eedad87a195c5efec77e3b5f64e39ae3",
+      "local": "bbf3a00b2d7ecd3b8e8dc82128941654eedad87a195c5efec77e3b5f64e39ae3",
+      "git_blob": "9a25a9400a9106ea9b2220d901904899ce6371684ed9034eb291ca8e902edabe",
+      "local_crlf_count": 1,
+      "utf8_bom": false,
+      "blob_diff": "CRLF to LF"
+    },
+    "experiments/exp010/validation.py": {
+      "recorded": "ed2c0cc7652a77b6527867f397f0cd0a87d6c81acec05270f08b5359c7ce07a4",
+      "local": "ed2c0cc7652a77b6527867f397f0cd0a87d6c81acec05270f08b5359c7ce07a4",
+      "git_blob": "208ef108d27bca5bfa4a25ffcaa200e9a0253c29726d15f3e3fa2d9c6d98e4c2",
+      "local_crlf_count": 1,
+      "utf8_bom": true,
+      "blob_diff": "CRLF to LF"
+    }
+  },
+  "full_artifacts": {
+    "boundary_audit.json": {
+      "sha256": "0751bf3283b002011ba5eca703ef005c1da1d0abc2cdb9fc26855753becc7c15",
+      "matches_original_run": true,
+      "matches_git_blob_after_line_end_normalization": true
+    },
+    "distributions.csv": {
+      "sha256": "c16f6b6d0e427a0873cc6a670fcd1ce453d3613562a943060426be803230fd51",
+      "matches_original_run": true,
+      "matches_git_blob_after_line_end_normalization": true
+    },
+    "metadata.json": {
+      "sha256": "9a4eb922beb8f164ca727f2abec0d17a7ccd6218b90953587fc4945a6218042c",
+      "matches_original_run": true,
+      "matches_git_blob_after_line_end_normalization": true
+    },
+    "patch_manifest.csv": {
+      "sha256": "e5c5e420fb629ba75cd5b4f321ba46672504a0f075c4cb3c6cd7ed1dd72854e2",
+      "matches_original_run": true,
+      "matches_git_blob_after_line_end_normalization": true
+    },
+    "patch_metrics.csv": {
+      "sha256": "e0886f04ca14067e645b9173236d4ac8ad5db4aee1fb2ee66dc374a58d022927",
+      "matches_original_run": true,
+      "matches_git_blob_after_line_end_normalization": true
+    },
+    "selection.json": {
+      "sha256": "b8086c9c13fe9903ba7d735668bd05c57723012291700405802c250dab575008",
+      "matches_original_run": true,
+      "matches_git_blob_after_line_end_normalization": true
+    },
+    "summary.md": {
+      "sha256": "1e60a722eba6485249c7feebf57a53ec544e7695db94aac543f51c4e5550bd93",
+      "matches_original_run": true,
+      "matches_git_blob_after_line_end_normalization": true
+    },
+    "validation.json": {
+      "sha256": "2021fb57312f0316cf5f71cdfba286e4ffa8439fdfd470efa7bc9ca40b5f13ff",
+      "matches_original_run": true,
+      "matches_git_blob_after_line_end_normalization": true
+    },
+    "workload.svg": {
+      "sha256": "18d835fbcbeca617b0cd5ba72f0cf85d37e679678ad6eff4dd541dcd53f9fce7",
+      "matches_original_run": true,
+      "matches_git_blob_after_line_end_normalization": true
+    }
+  },
+  "input_fingerprints": {
+    "h5_sha256": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+    "patch_csv_count": 168,
+    "patch_csv_sizes_and_sha256_match": true
+  },
+  "full_coverage": {
+    "reference_passed": 42,
+    "full_passed": 42,
+    "metric_rows": 84,
+    "unconnected_omissions": 3786,
+    "payload_arithmetic_matches": true
+  }
+}
