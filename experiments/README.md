@@ -1,6 +1,6 @@
 # 실험 코드 및 재현 규칙
 
-EXP-001~005은 재작성하여 실제 patch_3_2 첨부 데이터에서 검증했다. [재현 안내](reproduction.md) 참고. Windows 로컬 재실행 및 공동 기록 대조는 남아 있다. EXP-006~009는 precision_pe/에서 팀원 코드를 합의 후 통합한다.
+2026-11-30 기준 EXP-001~005는 patch_3_2 초기 분석/실험 및 Windows 로컬 재현 완료, EXP-010/011은 최종 재현성 검증 후 main 병합 완료, EXP-012는 명세 작성 완료·구현/실험 전이다. [EXP-001~005 재현 안내](reproduction.md), [EXP-010](exp010/README.md), [EXP-011](exp011/README.md), [EXP-012 작업 명세](https://github.com/MinJuTur/enact-fpga-accelerator/blob/exp/012-memory-traffic/experiments/exp012/README.md)를 참고한다. EXP-006~009 및 EXP-016~018은 팀원 공동 기록을 참조하며 코드는 합의 후 통합한다.
 
 실험 구현 시 README에 목적, 가설, 입력 데이터/패치·유전자 집합·버전, 실행 명령, 의존성, 비교군·통제 조건, random seed(해당 시), 결과 파일과 검증 방법을 기록한다. 실제 실행 환경(CPU/RAM/OS/Python/라이브러리 버전, 스레드 수)과 Git commit SHA를 함께 남긴다.
 
