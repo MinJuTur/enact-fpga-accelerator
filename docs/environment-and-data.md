@@ -1,8 +1,22 @@
 # 개발 환경 및 ENACT 데이터
 
-2026-11-28 사용자 로컬 터미널 로그 기준. 신규 실험 실행 결과가 아니라 개발 환경 확인 기록이다.
+2026-11-30 갱신. 아래 최신 검증 환경과 데이터 감사는 EXP-010/011의 저장소 기록을 기준으로 하며, 2026-11-28 초기 환경 및 파일 목록 기록은 이력으로 보존한다.
 
-## 초기 분석 환경
+## 현재 검증 환경 (EXP-010/011)
+
+- Windows x64, Python 3.11.9 전용 가상환경, Intel Core i7-1360P, RAM 31.57 GiB. 기존 EXP-001~005용 Python 3.14.3 `.venv`는 보존한다.
+- 직접 의존성: NumPy 1.26.4, SciPy 1.13.1, pandas 2.2.2, Shapely 2.0.5, GeoPandas 1.0.1, AnnData 0.10.8, h5py 3.11.0, psutil 7.2.2, threadpoolctl 3.6.0. [고정 목록](../experiments/exp010/requirements.txt). GEOS 3.11.4 (EXP-010 기록).
+- EXP-010: BLAS 1스레드, patch_3_2 성능 측정 및 patch_4_0 정확성 검증. EXP-011: threadpool limit=1, 42개 패치 분석. [EXP-010 환경](../results/exp010/full/metadata.json), [EXP-011 환경](../results/exp011/all/metadata.json).
+- 최종 재현성 검증: [EXP-010](../results/exp010/reproducibility/README.md), [EXP-011](../results/exp011/reproducibility/README.md). 실제 데이터 성능/전체 42패치 재실행을 각각 수행한 것은 아니다. EXP-012는 동일 Python 3.11.9 환경을 우선 재사용하며 실제 실행 전 버전/경로를 다시 확인한다. 전체 ENACT CLI, HLS/FPGA 실행은 미검증.
+
+## 최신 데이터 감사 (EXP-011)
+
+- `public_data/human_colorectal`의 네 CSV 폴더 파일 집합 일치, 각각 42개, 총 168개. 원본 H5 및 모든 CSV SHA-256 확인 완료.
+- H5는 10x 희소 형식, feature×barcode 18,085×8,731,400, 저장 원소 250,543,220개. 원본 count int32, indices int64. Canonical count 최대 439로 u16 후보가 필요하며 u8 단독 저장은 불가.
+- 패치 간 bin/cell ID 중복 0. Geometry cell 320,887개 중 기준 출력/lookup 317,101개; 차이 3,786개는 미연결 셀이다. Reference 1,089개 gene 및 full 18,085 feature를 구분하며 중복 gene symbol 3종은 원본 feature 위치로 유지한다.
+- [입력 manifest](../results/exp011/all/patch_manifest.csv), [경계 감사](../results/exp011/all/boundary_audit.json), [전체 결과](../results/exp011/README.md). 같은 조직의 패치이며 여러 환자/조직 검증은 아니다.
+
+## 초기 분석 환경 (2026-11-28 이력)
 
 - OS: Windows, PowerShell
 - IDE: PyCharm 사용 예정 (IDE 인터프리터 설정 여부는 미확인)
@@ -21,9 +35,9 @@ python -c "import sys, numpy, scipy, pandas, psutil; print(sys.executable); prin
 
 requirements.txt는 초기 분석용 비고정 의존성 목록이다. 위 설치 버전은 관측값이며 다른 기기에서의 동일 버전 설치나 ENACT 호환성을 보장하지 않는다.
 
-## 로컬 데이터 구조
+## 로컬 데이터 구조 (초기 목록 및 현재 역할)
 
-사용자 제공 tree 및 PowerShell 파일 목록에서 아래 구조를 확인했다. 원본 조직 이미지 파일 하나가 11,098,424,743 bytes이므로 압축 해제된 데이터는 적어도 이보다 크다. 전체 합계는 미측정이다. 주요 네 개 패치 폴더에는 각각 파일 42개가 있다. 전체 파일명 집합의 일치 여부 및 CSV 스키마는 아직 미확인이다.
+사용자 제공 tree 및 PowerShell 파일 목록에서 아래 구조를 확인했다. 원본 조직 이미지 파일 하나가 11,098,424,743 bytes이므로 압축 해제된 데이터는 적어도 이보다 크다. 전체 합계는 미측정이다. 주요 네 개 패치 폴더에는 각각 파일 42개가 있으며 EXP-011에서 파일 집합과 연구에 필요한 스키마를 확인했다.
 
 ```text
 ENACT_supporting_files/
@@ -48,7 +62,7 @@ ENACT_supporting_files/
           eval_plots/
 ```
 
-위 트리는 핵심 폴더만 발췌했다. 연구 범위는 weighted_by_area 집계이며 다른 방식 및 downstream 결과는 필요한 경우에만 활용한다. input_files는 원본 입력 후보, bins_gdf/cells_gdf는 공간 geometry 후보, weighted_by_area/bin_to_cell_assign과 cell_ix_lookup은 기준 결과 및 인덱스 매핑 후보이다. 파일 내용을 확인한 뒤 역할을 확정한다.
+위 트리는 핵심 폴더만 발췌했다. 연구 범위는 weighted_by_area 집계이며 다른 방식 및 downstream 결과는 필요한 경우에만 활용한다. input_files의 H5는 원본 count 입력, bins_gdf/cells_gdf는 공간 geometry, weighted_by_area/bin_to_cell_assign과 cell_ix_lookup은 기준 결과 및 인덱스 매핑이다. EXP-010/011에서 해당 역할을 검증했다.
 
 ## 파일 목록 확인 결과
 
@@ -78,17 +92,17 @@ ENACT_supporting_files/
 
 확인된 설정 파일 예: weighted_by_area-cellassign.yaml, weighted_by_area-celltypist.yaml, naive-cellassign.yaml, naive-celltypist.yaml, weighted_by_cluster-cellassign.yaml.
 
-실험 시작 시 patch_3_2의 네 파일 존재 여부와 전체 패치명 집합 일치 여부를 검사한다. H5 내부 희소 행렬 구조와 CSV 헤더, geometry 표현, bin/cell/gene ID 및 좌표계를 실제로 확인한 다음 로더를 작성한다. 원본 이미지 전체를 로딩하거나 segmentation을 다시 실행하는 것은 집계 커널 실험에는 우선 불필요할 것으로 판단하나, 전체 ENACT 파이프라인 프로파일링 범위는 별도로 결정한다. H5 및 Parquet용 의존성은 데이터 스키마 확인과 Python 호환성 확인 후 추가한다. 패치 파일 크기만으로 공유 bin 비율이나 계산량을 확정하지 않는다.
+EXP-011에서 위 파일 집합과 H5/CSV 집계 입력 및 ID 매핑을 검증했다. 후속 실험은 기존 `src/extract_counts.py`의 CountSource 및 EXP-010/011 입력 로더를 재사용하고 fingerprint를 확인한다. 원본 이미지 재로딩 및 segmentation은 집계 실험 범위 밖이다. Parquet/이미지 전체 파이프라인 검증은 수행하지 않았다. Geometry 거리의 물리 단위 환산은 미검증이다. 패치 파일 크기만으로 공유 bin 비율이나 계산량을 확정하지 않는다.
 
 ## 데이터 경로 규칙
 
-원본 데이터는 저장소 외부에 그대로 유지한다. 각 실행 스크립트는 명시적 데이터 루트 경로를 받도록 설계한다. 공통 루트 후보는 public_data/human_colorectal 디렉터리다. 개인 사용자명, 절대 경로, 원본 데이터는 커밋하지 않는다. 공백이 포함된 Windows 경로는 따옴표로 감싼다.
+원본 데이터는 저장소 외부에 그대로 유지한다. 각 실행 스크립트는 명시적 데이터 루트 경로를 받도록 설계한다. 공통 루트는 public_data/human_colorectal 디렉터리다. 개인 사용자명, 절대 경로, 원본 데이터는 커밋하지 않는다. 공백이 포함된 Windows 경로는 따옴표로 감싼다.
 
 ## 실험 시작 전 확인
 
-- 전체 패치 파일명 집합 일치 및 patch_3_2 존재 여부
-- H5/CSV/Parquet 스키마, ID 매핑, geometry 및 설정 파일 내용 확인
-- 실제 파일 형식 및 ENACT 버전/실행 환경 확인
-- 기존 EXP-001~005의 입력·결과 재현 또는 차이 원인 기록
+- 작업 브랜치, HEAD, 기존 로컬 변경 보존 및 Python 3.11.9 인터프리터/의존성 확인
+- 입력 경로 및 기존 manifest/H5 fingerprint 대조, 변경 시 원인 확인
+- 실험별 README의 데이터/정밀도/모델 가정과 검증 범위 확인
+- EXP-012는 EXP-004/005의 legacy 회귀 및 EXP-011 개발 패치 재사용; 평가 패치는 튜닝 제외
 
 공식 실험 기록은 구글 드라이브 공동 실험 기록을 기준으로 한다.
