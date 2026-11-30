@@ -21,7 +21,7 @@
 - 공식 공동 기록은 [Google Drive 실험 기록](https://docs.google.com/spreadsheets/d/1h_ajsqVRgZDUoHta6z5Ul9aXK-RNBIIt4lev2ZhBpJU/edit). 접근이 없으면 사용자 또는 ChatGPT가 제공한 명세를 사용하고 최신 상태를 추측하지 않는다. 팀원 문서/코드는 승인 없이 수정하지 않는다.
 - ENACT 논문: https://doi.org/10.1093/bioinformatics/btaf094 ; upstream: https://github.com/Sanofi-Public/enact-pipeline. 비교한 upstream commit 및 수정 사항은 명시한다.
 
-2026-11-29 기준 main 2851e1b에서 EXP-001~005 patch_3_2 Windows 로컬 재현 완료 기록 확인(PR #1). 공동 기록 대조는 별도. EXP-010~015는 예정이며, 구현/실행 전 완료 처리하지 않는다. 이후 실제 Git 및 공동 기록 상태로 갱신한다.
+2026-11-30 기준 EXP-001~005는 patch_3_2 초기 분석/실험 및 Windows 로컬 재현 완료, EXP-010/011은 최종 재현성 검증 후 main 병합 완료, EXP-012는 명세 작성 완료·구현/실험 전이다. EXP-010 PR #2, EXP-011 PR #3(main 병합 기준 0ef039e). EXP-012 작업 브랜치는 exp/012-memory-traffic이며 해당 실험 README를 우선 읽는다. EXP-013~015는 예정. 팀원 EXP-006~009/016~018은 공동 기록을 참고하되 미통합 코드를 가정하지 않는다. 정밀도와 인터페이스의 최종 합의는 별도. 실제 Git 및 공동 기록 상태로 갱신하며 구현/실행 전 완료 처리하지 않는다.
 
 ## 3. ChatGPT–Codex 협업 절차
 
@@ -34,7 +34,7 @@
 
 ## 4. 로컬 환경 및 데이터 보호
 
-- Windows PowerShell, PyCharm. 기존 .venv (Python 3.14.3, EXP-001~005용)를 보존한다. 새 실험 환경은 분리하고 명시적 python.exe 또는 검증된 인터프리터를 사용한다.
+- Windows PowerShell, PyCharm. 기존 .venv (Python 3.14.3, EXP-001~005용)를 보존한다. EXP-010/011에서 검증된 별도 Python 3.11.9 환경을 EXP-012 이후 우선 재사용하고 명시적 python.exe 또는 검증된 인터프리터를 사용한다. 새로운 환경이 필요할 때만 별도로 구성한다.
 - 패키지 설치·다운로드, 시스템 Python 설치/삭제, 레지스트리/PATH 변경, 프로젝트 밖 파일 변경은 사전 승인 범위를 따른다. 관리자 권한, 강제 삭제, 환경 무단 변경 금지.
 - data-root, counts-npz, output 경로는 CLI/로컬 설정으로 받고 개인 PC의 절대 경로/사용자명/토큰을 하드코딩하지 않는다.
 - 전체 ENACT supporting files는 로컬에만 유지. 원본 H5/NPZ/CSV/이미지, 환자 식별 가능 정보, 대형 파생 데이터, 유료 PDF, 인증정보, 개인 경로, 가상환경은 커밋/업로드하지 않는다. .gitignore에만 의존하지 않는다.
@@ -44,7 +44,7 @@
 
 - 기존 실험과 src/ API를 최대한 재사용하되 동작을 깨는 리팩터링 금지. 공통 로더가 전처리/검증을 한 번에 수행하면 필요한 단계 경계를 분리하여 중복 계산을 피하고 기존 테스트로 호환성을 검증한다.
 - 동일 입력, ID 및 feature 위치, 가중치 규칙, dtype, 출력 범위, 환경을 통제한다. float64 기준을 먼저 검증하고 정수 PE는 합의된 비트 정확 기준을 사용한다. 입력 누락/중복/비정상 수치/기준 불일치를 숨기지 않는다.
-- 실행 명령, patch/gene 범위, 입력 fingerprint(원본 데이터 자체 제외), CPU/RAM/OS, Python/패키지 버전, 스레드 환경, seed(해당 시), Git SHA 및 working tree 상태를 기록한다.
+- 실행 명령, patch/gene 범위, 입력 fingerprint(원본 데이터 자체 제외), CPU/RAM/OS, Python/패키지 버전, 스레드 환경, seed(해당 시), Git SHA 및 working tree 상태를 기록한다. Windows working tree와 Git blob의 줄바꿈 차이는 구분하여 기록하고 기존 해시를 덮어쓰지 않는다.
 - 시간/메모리 측정값과 모델 예측을 분리. 반복별 원시 소형 측정과 집계 방법, 단위, 실패, 차이 원인을 남긴다. 수치를 억지로 기존 기록에 맞추거나 미실행 결과를 만들지 않는다.
 - 예상 이득이 작거나 가설이 기각되어도 결과를 그대로 보고한다. 알고리즘/비교 조건을 바꾸려면 근거를 정리하고 합의한다.
 
