@@ -12,7 +12,7 @@
 | EXP-006~009 | 수치 정밀도, 누적 폭, 순서 의존성, 비트 정확성 | 팀원 공동 기록상 EXP-006~008 초기 실험 완료, EXP-009 완료; 코드 미통합 |
 | EXP-010 | ENACT 단계별 병목 및 최적화 CPU 기준 | 완료; [결과](../results/exp010/README.md), [최종 검증](../results/exp010/reproducibility/README.md), PR #2 병합 |
 | EXP-011 | 다중 패치 특성 및 재사용 상한 | 완료; [결과](../results/exp011/README.md), [최종 검증](../results/exp011/reproducibility/README.md), PR #3 병합 |
-| EXP-012 | 메모리 계층별 트래픽 모델 및 검산 | [명세 작성 완료](https://github.com/MinJuTur/enact-fpga-accelerator/blob/exp/012-memory-traffic/experiments/exp012/README.md); 구현/실험 전(공동 기록: 예정) |
+| EXP-012 | 메모리 계층별 트래픽 모델 및 검산 | 실험·최종 재현성 검증 완료, GitHub 반영 검토 중. [실험 안내](../experiments/exp012/README.md) · [결과](../results/exp012/README.md) |
 | EXP-013 | 메모리 제약 기반 세포 그룹 스케줄링 | 예정 |
 | EXP-014 | 하드웨어 친화적 직렬화 및 무손실 압축 | 예정 |
 | EXP-015 | 비동기 스트리밍 및 전체 성능 모델 | 예정 |

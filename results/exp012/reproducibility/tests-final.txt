@@ -1,0 +1,48 @@
+test_only_host_timing_and_empty_audit_are_normalized (experiments.exp012.test_phase7.Phase7ComparisonTest.test_only_host_timing_and_empty_audit_are_normalized) ... ok
+test_required_matrix (experiments.exp012.test_phase5.Phase5Test.test_required_matrix) ... ok
+test_support_comparison_preserves_cell_ordinal (experiments.exp012.test_phase5.Phase5Test.test_support_comparison_preserves_cell_ordinal) ... ok
+test_fp32_value_validation_serializes_quantized_zero (experiments.exp012.test_phase4.Phase4Test.test_fp32_value_validation_serializes_quantized_zero) ... ok
+test_fifo_lru_victims_and_drain (experiments.exp012.test_model_c.KeySlotTest.test_fifo_lru_victims_and_drain) ... ok
+test_hand_ledger_and_exact_fit (experiments.exp012.test_model_c.KeySlotTest.test_hand_ledger_and_exact_fit) ... ok
+test_last_zero_and_ordinal_permutation (experiments.exp012.test_model_c.KeySlotTest.test_last_zero_and_ordinal_permutation) ... ok
+test_overflow_and_fixed_slot_limits (experiments.exp012.test_model_c.KeySlotTest.test_overflow_and_fixed_slot_limits) ... ok
+test_seeded_oracle_and_model_b (experiments.exp012.test_model_c.KeySlotTest.test_seeded_oracle_and_model_b) ... ok
+test_shared_input_staging_and_cli (experiments.exp012.test_model_c.KeySlotTest.test_shared_input_staging_and_cli) ... ok
+test_ablation (experiments.exp012.test_phase3b.Phase3BTest.test_ablation) ... ok
+test_cli_validation_interface (experiments.exp012.test_phase3b.Phase3BTest.test_cli_validation_interface) ... ok
+test_direct_rejections_and_empty (experiments.exp012.test_phase3b.Phase3BTest.test_direct_rejections_and_empty) ... ok
+test_ledger_boundaries (experiments.exp012.test_phase3b.Phase3BTest.test_ledger_boundaries) ... ok
+test_oracle_and_hashes (experiments.exp012.test_phase3b.Phase3BTest.test_oracle_and_hashes) ... ok
+test_ordered_direct (experiments.exp012.test_phase3b.Phase3BTest.test_ordered_direct) ... ok
+test_patch_fingerprints (experiments.exp012.test_phase3b.Phase3BTest.test_patch_fingerprints) ... ok
+test_seeded_legacy_compatibility (experiments.exp012.test_phase3b.Phase3BTest.test_seeded_legacy_compatibility) ... ok
+test_seeded_oracle (experiments.exp012.test_phase3b.Phase3BTest.test_seeded_oracle) ... ok
+test_arithmetic_bound_and_pack (experiments.exp012.test_model_b.FormatsTest.test_arithmetic_bound_and_pack) ... ok
+test_layouts_and_capacity (experiments.exp012.test_model_b.FormatsTest.test_layouts_and_capacity) ... ok
+test_quantization_and_zero (experiments.exp012.test_model_b.FormatsTest.test_quantization_and_zero) ... ok
+test_b1_width_ablation_and_b2_reclassification (experiments.exp012.test_model_b.LedgerTest.test_b1_width_ablation_and_b2_reclassification) ... ok
+test_cache_hit_lru (experiments.exp012.test_model_b.LedgerTest.test_cache_hit_lru) ... ok
+test_direct_preconditions_and_regions (experiments.exp012.test_model_b.LedgerTest.test_direct_preconditions_and_regions) ... ok
+test_empty_zero_reorder_and_drain (experiments.exp012.test_model_b.LedgerTest.test_empty_zero_reorder_and_drain) ... ok
+test_f23_and_fp32_b3_layouts (experiments.exp012.test_model_b.LedgerTest.test_f23_and_fp32_b3_layouts) ... ok
+test_oversized_input_and_accumulator (experiments.exp012.test_model_b.LedgerTest.test_oversized_input_and_accumulator) ... ok
+test_representative_ledger_and_occupancy (experiments.exp012.test_model_b.LedgerTest.test_representative_ledger_and_occupancy) ... ok
+test_spill_preserves_overflow (experiments.exp012.test_model_b.LedgerTest.test_spill_preserves_overflow) ... ok
+test_boundary_conflicts_distinguish_coordinates_and_geometry (experiments.exp011.test_workload.WorkloadTests.test_boundary_conflicts_distinguish_coordinates_and_geometry) ... ok
+test_duplicate_symbols_keep_distinct_full_columns (experiments.exp011.test_workload.WorkloadTests.test_duplicate_symbols_keep_distinct_full_columns) ... ok
+test_reference_omits_only_unconnected_cells (experiments.exp011.test_workload.WorkloadTests.test_reference_omits_only_unconnected_cells) ... ok
+test_selection_breaks_ties_and_excludes_known_patches_from_evaluation (experiments.exp011.test_workload.WorkloadTests.test_selection_breaks_ties_and_excludes_known_patches_from_evaluation) ... ok
+test_shared_contact_and_empty_rows (experiments.exp011.test_workload.WorkloadTests.test_shared_contact_and_empty_rows) ... ok
+test_no_connected_bins (experiments.exp010.test_assignment.AssignmentTests.test_no_connected_bins) ... ok
+test_reference_omits_only_unconnected_cells (experiments.exp010.test_assignment.AssignmentTests.test_reference_omits_only_unconnected_cells) ... ok
+test_unequal_areas_and_boundary_touch (experiments.exp010.test_assignment.AssignmentTests.test_unequal_areas_and_boundary_touch) ... anndata/_core/anndata.py:1818: UserWarning: Observation names are not unique. To make them unique, call `.obs_names_make_unique`.
+  utils.warn_names_duplicates("obs")
+anndata/_core/anndata.py:1818: UserWarning: Observation names are not unique. To make them unique, call `.obs_names_make_unique`.
+  utils.warn_names_duplicates("obs")
+ok
+test_worker_output_hashes_compare_raw_csv_bytes (experiments.exp010.test_assignment.AssignmentTests.test_worker_output_hashes_compare_raw_csv_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 1.344s
+
+OK

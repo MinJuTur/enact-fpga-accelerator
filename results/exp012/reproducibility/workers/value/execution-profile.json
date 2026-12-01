@@ -1,0 +1,114 @@
+[
+  {
+    "case": "patch",
+    "phase": "fingerprint",
+    "seconds": 0.6694432000003872,
+    "rss_start_bytes": 104513536,
+    "sampled_peak_rss_bytes": 104554496
+  },
+  {
+    "case": "patch",
+    "phase": "load_assignment_c",
+    "seconds": 28.034052499999234,
+    "rss_start_bytes": 104550400,
+    "sampled_peak_rss_bytes": 1683836928
+  },
+  {
+    "case": "patch",
+    "phase": "input_audit",
+    "seconds": 0.12324049999733688,
+    "rss_start_bytes": 192622592,
+    "sampled_peak_rss_bytes": 204361728
+  },
+  {
+    "case": "value-b",
+    "phase": "schedule",
+    "seconds": 0.18300359999921056,
+    "rss_start_bytes": 192974848,
+    "sampled_peak_rss_bytes": 200962048
+  },
+  {
+    "case": "value-b",
+    "phase": "simulate",
+    "seconds": 57.26000500000009,
+    "rss_start_bytes": 198631424,
+    "sampled_peak_rss_bytes": 843632640
+  },
+  {
+    "case": "value-b",
+    "phase": "independent_csr",
+    "seconds": 10.081395199998951,
+    "rss_start_bytes": 836497408,
+    "sampled_peak_rss_bytes": 1162256384
+  },
+  {
+    "case": "value-b",
+    "phase": "save",
+    "seconds": 0.0016308999984175898,
+    "rss_start_bytes": 913317888,
+    "sampled_peak_rss_bytes": 913317888
+  },
+  {
+    "case": "value-c",
+    "phase": "schedule",
+    "seconds": 0.0002046999979938846,
+    "rss_start_bytes": 913297408,
+    "sampled_peak_rss_bytes": 913317888
+  },
+  {
+    "case": "value-c",
+    "phase": "symbolic_plan",
+    "seconds": 8.946486000000732,
+    "rss_start_bytes": 913305600,
+    "sampled_peak_rss_bytes": 1859088384
+  },
+  {
+    "case": "value-c",
+    "phase": "simulate",
+    "seconds": 73.74271180000142,
+    "rss_start_bytes": 1340211200,
+    "sampled_peak_rss_bytes": 1664102400
+  },
+  {
+    "case": "value-c",
+    "phase": "independent_csr",
+    "seconds": 2.5340513000010105,
+    "rss_start_bytes": 1439358976,
+    "sampled_peak_rss_bytes": 1477746688
+  },
+  {
+    "case": "value-c",
+    "phase": "save",
+    "seconds": 0.003028499999345513,
+    "rss_start_bytes": 1347248128,
+    "sampled_peak_rss_bytes": 1347248128
+  },
+  {
+    "case": "value-direct",
+    "phase": "schedule",
+    "seconds": 0.18760159999874304,
+    "rss_start_bytes": 1347231744,
+    "sampled_peak_rss_bytes": 1365569536
+  },
+  {
+    "case": "value-direct",
+    "phase": "simulate",
+    "seconds": 37.53107359999922,
+    "rss_start_bytes": 1348882432,
+    "sampled_peak_rss_bytes": 1510825984
+  },
+  {
+    "case": "value-direct",
+    "phase": "independent_csr",
+    "seconds": 8.700253200000589,
+    "rss_start_bytes": 1510789120,
+    "sampled_peak_rss_bytes": 1667629056
+  },
+  {
+    "case": "value-direct",
+    "phase": "save",
+    "seconds": 0.012471399997593835,
+    "rss_start_bytes": 1417940992,
+    "sampled_peak_rss_bytes": 1417940992
+  }
+]

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="392" viewBox="0 0 920 392">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#152333" font-size="12">
+<text x="18" y="25" font-size="19" font-weight="700">Minimum kernel DRAM by budget on patch_3_2</text>
+<text x="18" y="45">Full F18 support, packed and linked X, early finish · Phase 4 basic matrix</text>
+<rect x="18" y="61" width="11" height="11" fill="#287987"/>
+<text x="34" y="71">B3 Temp</text>
+<rect x="324" y="61" width="11" height="11" fill="#ad573b"/>
+<text x="340" y="71">B3 Ordered direct</text>
+<rect x="630" y="61" width="11" height="11" fill="#65789b"/>
+<text x="646" y="71">C FIFO</text>
+<text x="18" y="101">64 KiB</text>
+<rect x="228.00" y="89" width="368.44" height="15" fill="#287987"/>
+<text x="602.44" y="101">123.77 MB</text>
+<rect x="228.00" y="109" width="185.55" height="15" fill="#ad573b"/>
+<text x="419.55" y="121">62.33 MB</text>
+<rect x="228.00" y="129" width="600.00" height="15" fill="#65789b"/>
+<text x="834.00" y="141">201.56 MB</text>
+<text x="18" y="170">128 KiB</text>
+<rect x="228.00" y="158" width="363.36" height="15" fill="#287987"/>
+<text x="597.36" y="170">122.07 MB</text>
+<rect x="228.00" y="178" width="185.51" height="15" fill="#ad573b"/>
+<text x="419.51" y="190">62.32 MB</text>
+<rect x="228.00" y="198" width="600.00" height="15" fill="#65789b"/>
+<text x="834.00" y="210">201.56 MB</text>
+<text x="18" y="239">256 KiB</text>
+<rect x="228.00" y="227" width="361.16" height="15" fill="#287987"/>
+<text x="595.16" y="239">121.33 MB</text>
+<rect x="228.00" y="247" width="185.43" height="15" fill="#ad573b"/>
+<text x="419.43" y="259">62.29 MB</text>
+<rect x="228.00" y="267" width="600.00" height="15" fill="#65789b"/>
+<text x="834.00" y="279">201.56 MB</text>
+<text x="18" y="308">512 KiB</text>
+<rect x="228.00" y="296" width="361.16" height="15" fill="#287987"/>
+<text x="595.16" y="308">121.33 MB</text>
+<rect x="228.00" y="316" width="185.29" height="15" fill="#ad573b"/>
+<text x="419.29" y="328">62.25 MB</text>
+<rect x="228.00" y="336" width="600.00" height="15" fill="#65789b"/>
+<text x="834.00" y="348">201.56 MB</text>
+</g></svg>

@@ -1,0 +1,2 @@
+# Preserve historical result bytes, including Windows line endings.
+* -text

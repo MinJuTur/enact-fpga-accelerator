@@ -1,0 +1,127 @@
+{
+  "compared": 20,
+  "byte_identical": 20,
+  "exact_non_raster": true,
+  "files": [
+    {
+      "file": "baseline-selection.json",
+      "original_sha256": "fee40c0dd8370877b35c0e15381816b445c1b2bc5d968849ca6f3b95259a5ccc",
+      "regenerated_sha256": "fee40c0dd8370877b35c0e15381816b445c1b2bc5d968849ca6f3b95259a5ccc",
+      "byte_identical": true
+    },
+    {
+      "file": "development-comparison.csv",
+      "original_sha256": "e895c3ca1f4abc65ba92d3bdda7ea9a3b606a043b82f0975f577207c56d8e9dd",
+      "regenerated_sha256": "e895c3ca1f4abc65ba92d3bdda7ea9a3b606a043b82f0975f577207c56d8e9dd",
+      "byte_identical": true
+    },
+    {
+      "file": "development-workloads.csv",
+      "original_sha256": "3f879180ca62843aa185d505b50abb40033e661290dcda8d763278236d272f94",
+      "regenerated_sha256": "3f879180ca62843aa185d505b50abb40033e661290dcda8d763278236d272f94",
+      "byte_identical": true
+    },
+    {
+      "file": "failed-attempts.json",
+      "original_sha256": "e27915cb15c453cf539f566fa9b421bd655ae78dee26367690640706b2bc8f5c",
+      "regenerated_sha256": "e27915cb15c453cf539f566fa9b421bd655ae78dee26367690640706b2bc8f5c",
+      "byte_identical": true
+    },
+    {
+      "file": "fig1-patch32-model-min.png",
+      "original_sha256": "24ea3131a1a540ad0b836ac99bdf43cbe1e6eb925adedbf7e99389a55bb25099",
+      "regenerated_sha256": "24ea3131a1a540ad0b836ac99bdf43cbe1e6eb925adedbf7e99389a55bb25099",
+      "byte_identical": true
+    },
+    {
+      "file": "fig1-patch32-model-min.svg",
+      "original_sha256": "de3605a2e59777ac1c971e98fe4a0157258255c72c8c94f67a8b7d07416478c5",
+      "regenerated_sha256": "de3605a2e59777ac1c971e98fe4a0157258255c72c8c94f67a8b7d07416478c5",
+      "byte_identical": true
+    },
+    {
+      "file": "fig2-development-normalized.png",
+      "original_sha256": "57f98fe0acb2a91af213f7dd67c6a4c56ddcbd20cd2fb74a297c578df99d8c06",
+      "regenerated_sha256": "57f98fe0acb2a91af213f7dd67c6a4c56ddcbd20cd2fb74a297c578df99d8c06",
+      "byte_identical": true
+    },
+    {
+      "file": "fig2-development-normalized.svg",
+      "original_sha256": "2ef1ad777f7305ee07ba8c268468bc7a8b4629ae6dd51528e29f361c8a191ab2",
+      "regenerated_sha256": "2ef1ad777f7305ee07ba8c268468bc7a8b4629ae6dd51528e29f361c8a191ab2",
+      "byte_identical": true
+    },
+    {
+      "file": "fig3-row-stack.png",
+      "original_sha256": "07a4e951638fe8db5f7e19adb99629e3123d105d2dff5553df5a19f315344a40",
+      "regenerated_sha256": "07a4e951638fe8db5f7e19adb99629e3123d105d2dff5553df5a19f315344a40",
+      "byte_identical": true
+    },
+    {
+      "file": "fig3-row-stack.svg",
+      "original_sha256": "a18cc89abee4c3e523fd7d5285d1ff94eef0383a789337cb1a16d125b334b436",
+      "regenerated_sha256": "a18cc89abee4c3e523fd7d5285d1ff94eef0383a789337cb1a16d125b334b436",
+      "byte_identical": true
+    },
+    {
+      "file": "fig4-temp-partial.png",
+      "original_sha256": "595103ae31504bbbb7ec8376183f59677294cba17e39697880579d190574811a",
+      "regenerated_sha256": "595103ae31504bbbb7ec8376183f59677294cba17e39697880579d190574811a",
+      "byte_identical": true
+    },
+    {
+      "file": "fig4-temp-partial.svg",
+      "original_sha256": "6ac24089d42ba316ffd9c82d31bcad97169c0ec0ebb765cee7b748b6dbf96b6a",
+      "regenerated_sha256": "6ac24089d42ba316ffd9c82d31bcad97169c0ec0ebb765cee7b748b6dbf96b6a",
+      "byte_identical": true
+    },
+    {
+      "file": "fig5-input-headroom.png",
+      "original_sha256": "f8b26d5b9e8e07702c8115430a43e0ff29484abc0e8ac29ae6264b069179e380",
+      "regenerated_sha256": "f8b26d5b9e8e07702c8115430a43e0ff29484abc0e8ac29ae6264b069179e380",
+      "byte_identical": true
+    },
+    {
+      "file": "fig5-input-headroom.svg",
+      "original_sha256": "fc61289e586042ca94048ee10385a6396f49649bcbd8ec75746fff6551965dce",
+      "regenerated_sha256": "fc61289e586042ca94048ee10385a6396f49649bcbd8ec75746fff6551965dce",
+      "byte_identical": true
+    },
+    {
+      "file": "format-ablation.csv",
+      "original_sha256": "740a99e569af895bca371781d34a32ea09968d4f793fe111b390dc0c2a1ccc82",
+      "regenerated_sha256": "740a99e569af895bca371781d34a32ea09968d4f793fe111b390dc0c2a1ccc82",
+      "byte_identical": true
+    },
+    {
+      "file": "full-f18-value.json",
+      "original_sha256": "4f82c1606287a87f71063f900c27395b71731c41229e8a73cf716181bf251469",
+      "regenerated_sha256": "4f82c1606287a87f71063f900c27395b71731c41229e8a73cf716181bf251469",
+      "byte_identical": true
+    },
+    {
+      "file": "input-reuse-headroom.csv",
+      "original_sha256": "30b0bd11f021cf4668579ecb9d76755dbe5c11e21eceeed69a9af7072b0f2341",
+      "regenerated_sha256": "30b0bd11f021cf4668579ecb9d76755dbe5c11e21eceeed69a9af7072b0f2341",
+      "byte_identical": true
+    },
+    {
+      "file": "integrated-results.csv",
+      "original_sha256": "75478402127a198e33a0dae335a158eeb27b25400178dbaa0d816adf5c8b9a81",
+      "regenerated_sha256": "75478402127a198e33a0dae335a158eeb27b25400178dbaa0d816adf5c8b9a81",
+      "byte_identical": true
+    },
+    {
+      "file": "source-hashes.json",
+      "original_sha256": "fc38ac8815b988b6ea33ac7f1ee32240fd6827dfa91181d67c7433fc77780a55",
+      "regenerated_sha256": "fc38ac8815b988b6ea33ac7f1ee32240fd6827dfa91181d67c7433fc77780a55",
+      "byte_identical": true
+    },
+    {
+      "file": "unique-settings.json",
+      "original_sha256": "4f3691d3421df1ce92871c17acccaa192fa1e1112781d1824f1c2fc895adff7c",
+      "regenerated_sha256": "4f3691d3421df1ce92871c17acccaa192fa1e1112781d1824f1c2fc895adff7c",
+      "byte_identical": true
+    }
+  ]
+}

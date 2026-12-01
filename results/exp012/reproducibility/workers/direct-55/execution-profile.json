@@ -1,0 +1,51 @@
+[
+  {
+    "case": "patch",
+    "phase": "fingerprint",
+    "seconds": 0.6108607999995002,
+    "rss_start_bytes": 104136704,
+    "sampled_peak_rss_bytes": 104198144
+  },
+  {
+    "case": "patch",
+    "phase": "load_assignment_c",
+    "seconds": 24.330956000001606,
+    "rss_start_bytes": 104194048,
+    "sampled_peak_rss_bytes": 1572466688
+  },
+  {
+    "case": "patch",
+    "phase": "input_audit",
+    "seconds": 0.10984800000005635,
+    "rss_start_bytes": 192045056,
+    "sampled_peak_rss_bytes": 225021952
+  },
+  {
+    "case": "direct-55",
+    "phase": "schedule",
+    "seconds": 0.12199359999794979,
+    "rss_start_bytes": 191389696,
+    "sampled_peak_rss_bytes": 225398784
+  },
+  {
+    "case": "direct-55",
+    "phase": "simulate",
+    "seconds": 22.659753699997964,
+    "rss_start_bytes": 196644864,
+    "sampled_peak_rss_bytes": 370737152
+  },
+  {
+    "case": "direct-55",
+    "phase": "independent_csr",
+    "seconds": 4.8574394999996,
+    "rss_start_bytes": 370737152,
+    "sampled_peak_rss_bytes": 713113600
+  },
+  {
+    "case": "direct-55",
+    "phase": "save",
+    "seconds": 0.001652500002819579,
+    "rss_start_bytes": 503336960,
+    "sampled_peak_rss_bytes": 503336960
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "id": "row-b",
+      "patch": "patch_3_2",
+      "original": "results/tmp/exp012-phase4-38ef0939/case-007.json",
+      "original_sha256": "3795c8cb1c315edbb66315109a70bf6de79bbf02591c3044c098d98b10e57c10",
+      "current": "results/tmp/exp012-phase7-38ef0939/workers/row/case-row-b.json",
+      "current_sha256": "be655d95ed672cd1c1ee74953deea92f65a14047553a35f59baebd4139671e90",
+      "passed": true,
+      "differences": [],
+      "kernel_dram_bytes": 231587444,
+      "csr_hashes": {
+        "indptr": "b86c121c6011c60888a06f557a28c856574d2fe2b527043a51022c655973c53a",
+        "indices": "2260014a25bf08beae9fe83b9f4a0dd641367c4b967599028c6b1b434a1950d4"
+      }
+    },
+    {
+      "id": "row-c",
+      "patch": "patch_3_2",
+      "original": "results/tmp/exp012-phase4-38ef0939/case-008.json",
+      "original_sha256": "b9358a3749467611571d4020efcfb44d3d8969b7ebdfa0e5c841601c3373fb22",
+      "current": "results/tmp/exp012-phase7-38ef0939/workers/row/case-row-c.json",
+      "current_sha256": "a51a25192282d884e157863d650cc135ec1d13f47b663b11cde147b46f8af3f3",
+      "passed": true,
+      "differences": [],
+      "kernel_dram_bytes": 201566240,
+      "csr_hashes": {
+        "indptr": "b86c121c6011c60888a06f557a28c856574d2fe2b527043a51022c655973c53a",
+        "indices": "2260014a25bf08beae9fe83b9f4a0dd641367c4b967599028c6b1b434a1950d4"
+      }
+    }
+  ],
+  "excluded_from_decisive_comparison": [
+    "host timing/RSS",
+    "schedule/plan/oracle reuse flags"
+  ]
+}

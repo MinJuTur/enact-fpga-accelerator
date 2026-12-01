@@ -1,0 +1,93 @@
+{
+  "case": {
+    "id": "079",
+    "group": "sensitivity",
+    "model": "direct",
+    "order": "cell",
+    "budget": 64,
+    "scope": "reference",
+    "arithmetic": "value",
+    "mode": "FP32",
+    "finish": true,
+    "cache": null,
+    "aligned": false,
+    "linked": true,
+    "staging": null,
+    "fifo": null,
+    "ablation": null,
+    "reason": "Quantized support and value"
+  },
+  "configuration": {
+    "stage": "B3",
+    "capacity": {
+      "total": 65536,
+      "cache": 0,
+      "accumulator": 63936,
+      "staging": 1024,
+      "fifo": 256,
+      "io": 128,
+      "control": 128,
+      "pe": 64
+    },
+    "layout": {
+      "mode": "FP32",
+      "aligned_x": false,
+      "aligned_edges": false
+    },
+    "finish": true,
+    "linked": true,
+    "arithmetic": "value",
+    "legacy_widths": false,
+    "x_width": null,
+    "partial_width": null,
+    "output_width": null,
+    "ablation": null,
+    "finalization": "ordered_direct_csr"
+  },
+  "input": {
+    "shape": [
+      300206,
+      1089
+    ],
+    "identities": {
+      "bin_ids": "29c10205f4949c70770f949da159165ffdb55a8c059addc8aeb2fa056a437b57",
+      "cell_ids": "ece0f5399756e4e122593f150713383face0eb15e9c45b0ea41f418feb778b0d",
+      "feature_position_id_name": "2f5c0148e2cb14dd61a49956def12ffe4d9e79f8cd0a86b7e17c80be43725581"
+    },
+    "canonical_csr_sha256": {
+      "indptr": "873b04446fa1882bc507b347e73ced775adea417ad4ad8e6ce0affc142157be2",
+      "indices": "751025e3df601f991357efea5d105f9f982318edd66d3622a30cb31997c0f99f",
+      "counts": "cb8209276475bd0a5ae7089de3bdc9aa1022df9070132656c343139341bc6b71"
+    },
+    "edge_sha256": {
+      "bin": "496861f11282dd2144eb0c2b5db03c351aa56a6f0b80d1fc3760f2901ec8d2e2",
+      "cell": "9d22de15e8f7abe815a21ef1eff9d99030f13b7f10eb8c8f3c448b97337bb353",
+      "weight": "f13c6cb2c50753bf2a547a3a95ef0fd7211d60a76246629484cfe101562ab0be"
+    },
+    "schedule_sha256": {
+      "permutation": "c9b52749051a4b100c60399893b5f41d194333679773033d649846fc09addd81",
+      "last": "335f20abaf4ac4bdef95d1345791130d7cc7f8179fc69601826a8a08ef2ecfd0"
+    },
+    "raw_contributions": 135075
+  },
+  "schedule_reused": false,
+  "oracle_reused": false,
+  "validation": {
+    "passed": true,
+    "canonical": true,
+    "arithmetic_mode": "value",
+    "output_nnz": 72166,
+    "sha256": {
+      "indptr": "da0fbe9efcb68edfb79f14b247f7bbada9b90775553739ac48dfbccc36f348ec",
+      "indices": "4fa18e23ded31aa55435864e8a04d12a23cb8ba0962777378fe3cffd44348105",
+      "values": "bcfe5801c37187348d053469aaadf5d2e7578e938a743fd8a9e1ac0b0f922059",
+      "overflow": "55703153762194162ac54ec899ba6f6813e0b40bc8ad85308fa2ae7e5a36fea0"
+    },
+    "support_mismatches": 0,
+    "value_mismatches": 0,
+    "overflow_mismatches": 0,
+    "max_abs_error": 0,
+    "output_overflow_count": 0,
+    "reference_statistics": {
+      "zero_weight": 0,
+      "quantized_zero": 

@@ -1,0 +1,153 @@
+{
+  "git_head": "38ef093901eaecfe61838f0aeb1ff6b68f5a9c94",
+  "git_status": "## exp/012-memory-traffic...origin/exp/012-memory-traffic\n?? experiments/exp012/formats.json\n?? experiments/exp012/formats.py\n?? experiments/exp012/key_slot.py\n?? experiments/exp012/ledger.py\n?? experiments/exp012/phase2-design.md\n?? experiments/exp012/phase2-formats.json\n?? experiments/exp012/phase3b-design.md\n?? experiments/exp012/phase3b2-design.md\n?? experiments/exp012/phase4.py\n?? experiments/exp012/phase4_report.py\n?? experiments/exp012/phase5.py\n?? experiments/exp012/phase5_report.py\n?? experiments/exp012/phase6.py\n?? experiments/exp012/phase7.py\n?? experiments/exp012/run.py\n?? experiments/exp012/test_model_b.py\n?? experiments/exp012/test_model_c.py\n?? experiments/exp012/test_phase3b.py\n?? experiments/exp012/test_phase4.py\n?? experiments/exp012/test_phase5.py\n?? experiments/exp012/validation.py\n?? experiments/exp012/whole_cell.py\n?? experiments/exp012/workload.py",
+  "python": "3.11.9",
+  "interpreter": "enact-exp010",
+  "os": "Windows-10-10.0.26200-SP0",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cores": 12,
+  "logical_cpus": 16,
+  "ram_bytes": 33898283008,
+  "threads": [
+    {
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.23.dev"
+    },
+    {
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.27"
+    }
+  ],
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": null
+  },
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "shapely": "2.0.5",
+    "h5py": "3.11.0",
+    "anndata": "0.10.8",
+    "geopandas": "1.0.1",
+    "psutil": "7.2.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "source_hashes": {
+    "experiments/exp012/formats.py": {
+      "working_tree_sha256": "f8c21135bb913a055a11b4ad80f486a3479dbaadcf7aa43cce431abc50f6f3c0"
+    },
+    "experiments/exp012/key_slot.py": {
+      "working_tree_sha256": "1eb042fc8abf24543319a48a144891965b8b2d4d45a2405d24ed9b07e24dc8ec"
+    },
+    "experiments/exp012/ledger.py": {
+      "working_tree_sha256": "30766b295cd216b0083c9fa2efebb0a1b5f10e130c4d20e7b0492c5cc9abd4be"
+    },
+    "experiments/exp012/phase4.py": {
+      "working_tree_sha256": "4935df93ab409853f5bbb087d694eeb7fa229fb3d78c32808554fc9fb073582d"
+    },
+    "experiments/exp012/phase4_report.py": {
+      "working_tree_sha256": "faff7bbaa53460313d64bdb7626a30c212d43372289524b700f25934f7cb0e1b"
+    },
+    "experiments/exp012/phase5.py": {
+      "working_tree_sha256": "eae58ff41cc794a0c43cfcba610b856bd503bf8d58530820619eb968773c00ba"
+    },
+    "experiments/exp012/phase5_report.py": {
+      "working_tree_sha256": "6166a1ecc63d21826ccc49fcc0e4eb80cabb0b72b582e98555161c1bf6fe0e5b"
+    },
+    "experiments/exp012/phase6.py": {
+      "working_tree_sha256": "9516938d403f7d756f4907abebabd52792fb8d59cc76db564e16e1881d2ca6ff"
+    },
+    "experiments/exp012/phase7.py": {
+      "working_tree_sha256": "bc38084a78d9121817d2c23f712fbefdc8ebff0784af093e6d08b03e345eb756"
+    },
+    "experiments/exp012/run.py": {
+      "working_tree_sha256": "b49faedbcd1f19dcdb02b884e92d20c5571cb16f45510114353778eeb2a63f33"
+    },
+    "experiments/exp012/test_model_b.py": {
+      "working_tree_sha256": "c3b405e2231ccad5262fa02e23159106023604c576f99c035b24d9a492b60b3f"
+    },
+    "experiments/exp012/test_model_c.py": {
+      "working_tree_sha256": "ea065bc2fd19246100358cb6ba9ee4e2bda432fab8d479ef7f12e9a36818ada3"
+    },
+    "experiments/exp012/test_phase3b.py": {
+      "working_tree_sha256": "a1abc691ebd4e319bd96e46c645af7dfe95646ccaedd4c04965088687f48da7d"
+    },
+    "experiments/exp012/test_phase4.py": {
+      "working_tree_sha256": "c4da823cd73f90a315980b666288e5c688679ef24ac733471a59284aee0a5bd8"
+    },
+    "experiments/exp012/test_phase5.py": {
+      "working_tree_sha256": "070bc8bd1052777b35010c58f969e2644af60a9e058215c4dbe2b27ae23826d4"
+    },
+    "experiments/exp012/validation.py": {
+      "working_tree_sha256": "b13cb5aa8dfb2e02fb051a8840750c747812f89cbea8a7b0356bded82b51e7ca"
+    },
+    "experiments/exp012/whole_cell.py": {
+      "working_tree_sha256": "36e83bcc5f8eccb53baab1ce03707ac35b03d545e99cb7e3b27b0bab2e82200b"
+    },
+    "experiments/exp012/workload.py": {
+      "working_tree_sha256": "aaf32f67b5c5b6a8d414c3701ae116d8329c7a568237861b517789167e94422d"
+    },
+    "experiments/exp012/formats.json": {
+      "working_tree_sha256": "f55a0a6621f7e42e8f0afe3d9083586ea7e7f09e9429a0c106465c6e4bc52cda"
+    },
+    "experiments/exp012/phase2-formats.json": {
+      "working_tree_sha256": "1afa88befa09ec2d57bddd99424c541f32ad1dcde73041815a9b3adbb6c1d4bc"
+    },
+    "src/memory_model.py": {
+      "working_tree_sha256": "cfc13acc900af426aabf1a52cbbc7fbdc820024292c31cda08417f22e957bc5a",
+      "git_blob_sha256": "8294e743745a1bb435e610e9780067e6e0b4c63e59ad8943a4b37e4849fe0cac",
+      "equals_git_blob_after_crlf_to_lf": true
+    },
+    "src/enact_data.py": {
+      "working_tree_sha256": "9e0b428cc3932f328d3b1ef012a409cda8e973b82b6c7b68318399c7220d4157",
+      "git_blob_sha256": "053ee6cc77e4360a9f7c0109855fd574e0f445a16f193a4dff58d6fc28e7bc45",
+      "equals_git_blob_after_crlf_to_lf": true
+    },
+    "src/extract_counts.py": {
+      "working_tree_sha256": "39a3d45e0ff1417e6e426d1942794a441ee9c25837d4755817527dc65d84478b",
+      "git_blob_sha256": "e6de16464d77975184595eae3d66e4ebaa87aa4e122c4fa48ed5701c30cd80fd",
+      "equals_git_blob_after_crlf_to_lf": true
+    },
+    "experiments/exp010/assignment.py": {
+      "working_tree_sha256": "bbf3a00b2d7ecd3b8e8dc82128941654eedad87a195c5efec77e3b5f64e39ae3",
+      "git_blob_sha256": "9a25a9400a9106ea9b2220d901904899ce6371684ed9034eb291ca8e902edabe",
+      "equals_git_blob_after_crlf_to_lf": true
+    },
+    "experiments/exp010/validation.py": {
+      "working_tree_sha256": "ed2c0cc7652a77b6527867f397f0cd0a87d6c81acec05270f08b5359c7ce07a4",
+      "git_blob_sha256": "208ef108d27bca5bfa4a25ffcaa200e9a0253c29726d15f3e3fa2d9c6d98e4c2",
+      "equals_git_blob_after_crlf_to_lf": true
+    },
+    "experiments/exp011/inputs.py": {
+      "working_tree_sha256": "c60bd474b80b461f0c2dac7473279c18b9c03f243315ed153cdf7749efab747d",
+      "git_blob_sha256": "88a8299ba18d435cbc27c8acc18a3c39def33bd268ec1b768368cdad420748d6",
+      "equals_git_blob_after_crlf_to_lf": true
+    }
+  },
+  "seed": null,
+  "command": [
+    "python",
+    "-B",
+    "-m",
+    "experiments.exp012.phase7",
+    "--data-root",
+    "<human_colorectal>",
+    "--previous-root",
+    "<prior-results-root>",
+    "--output",
+    "<fresh-directory>",
+    "--batch",
+    "direct-55"
+  ],
+  "patch": "patch_5_5",
+  "groups": [
+    "7-replay"
+  ],
+  "rss_interval_seconds": 0.05,
+  "time_scope": "Host Python wall-clock; RSS is stage peak sampled every 50 ms"
+}

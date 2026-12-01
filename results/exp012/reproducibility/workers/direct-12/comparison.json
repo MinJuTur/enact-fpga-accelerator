@@ -1,0 +1,29 @@
+{
+  "passed": false,
+  "rows": [
+    {
+      "id": "direct-12",
+      "patch": "patch_1_2",
+      "original": "results/tmp/exp012-phase5-38ef0939/workers/patch_1_2-64/case-035.json",
+      "original_sha256": "2b1e5b27ea801493572d3381548ee80cb056c4a3f27363b6905c4848049f2829",
+      "current": "results/tmp/exp012-phase7-38ef0939/workers/direct-12/case-direct-12.json",
+      "current_sha256": "8b3cca9785401141ba705d91dce1f3226302b5812896af5f14ef9641f3af4396",
+      "passed": false,
+      "differences": [
+        {
+          "field": "/output_audit",
+          "reason": "missing key"
+        }
+      ],
+      "kernel_dram_bytes": 47951670,
+      "csr_hashes": {
+        "indptr": "33a24d134cbb96b6d6e0cf1e8a9ee746cb904d469ab8c1436c8b6bd161dbcc5f",
+        "indices": "7d89b1875445dcbb5f1df69f6f7e186773775b5e43d5c0907b38e89cc953bf41"
+      }
+    }
+  ],
+  "excluded_from_decisive_comparison": [
+    "host timing/RSS",
+    "schedule/plan/oracle reuse flags"
+  ]
+}

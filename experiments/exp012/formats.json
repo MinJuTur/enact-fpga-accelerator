@@ -1,0 +1,95 @@
+{
+  "status": "design_candidate",
+  "schema_version": 1,
+  "byte_order": "little",
+  "address_unit": "byte",
+  "formats": {
+    "x": {
+      "gene_bits": 32,
+      "count_bits": 16,
+      "packed_entry_bytes": 6,
+      "aligned_entry_bytes": 8,
+      "row_pointer_bits": 64,
+      "linked_bin_map_entry_bits": 32
+    },
+    "schedule": {
+      "bin_bits": 32,
+      "cell_bits": 32,
+      "fixed_packed_q_bytes": 3,
+      "aligned_weight_bytes": 4,
+      "flags_bytes": 1,
+      "flags": {"exact_unity": 0, "rounded_unity": 1, "last_edge": 2},
+      "fixed_packed_edge_bytes": 12,
+      "aligned_edge_bytes": 16,
+      "patch_header_bytes": 64
+    },
+    "value_modes": {
+      "F18": {"fraction_bits": 18, "integer_bits": 11, "accumulator_bits": 29, "overflow_bits": 1, "external_value_bytes": 4},
+      "F23": {"fraction_bits": 23, "integer_bits": 11, "accumulator_bits": 34, "overflow_bits": 1, "external_value_bytes": 8},
+      "FP32": {"weight_bits": 32, "accumulator_bits": 32, "overflow_bits": 0, "external_value_bytes": 4}
+    },
+    "pe_word": {
+      "x_bits": 16,
+      "flags": ["exact_unity", "rounded_unity", "last_contribution", "valid"],
+      "slot_address_bits": "max(1, ceil(log2(accumulator_slot_count)))",
+      "transport": "internal_only"
+    },
+    "spill": {
+      "index_entry_bytes": 16,
+      "index_address_bits": 64,
+      "index_length_bits": 32,
+      "index_state_bits": 8,
+      "row_header_bytes": 8,
+      "row_base_alignment_bytes": 8,
+      "gene_bits": 32,
+      "f23_value_array_alignment_bytes": 8
+    },
+    "output": {
+      "header_bytes": 64,
+      "row_pointer_bits": 64,
+      "gene_bits": 32,
+      "value_layout": "separate_contiguous_array"
+    }
+  },
+  "scenario_axes": {
+    "budget_kib": [64, 128, 256, 512],
+    "schedules": ["row", "tile16", "tile32", "tile64", "cell", "cell_cached"],
+    "cache_usable_fractions": ["0", "1/8", "1/4", "1/2"],
+    "x_placement": ["linked", "full"],
+    "x_entry_storage": ["packed", "aligned"],
+    "finish_early": [false, true],
+    "finalization": ["legacy_reclassify", "temp_rows_then_csr", "ordered_direct_csr", "direct_if_proven"]
+  },
+  "capacity": {
+    "input_cache_row_descriptor_bytes": 16,
+    "input_cache_on_chip_entry_bytes": 6,
+    "accumulator_row_descriptor_bytes": 16,
+    "accumulator_gene_bits": 32,
+    "fixed_reserve_bytes": {
+      "current_bin_staging": 1024,
+      "output_fifo": 256,
+      "io_scratch": 128,
+      "control_address_last": 128,
+      "pe_pack_scratch": 64
+    },
+    "reserve_sensitivity_bytes": {
+      "current_bin_staging": [512, 1024, 2048],
+      "output_fifo": [128, 256, 512]
+    }
+  },
+  "model_b_candidate": {
+    "implemented_finalization": ["temp_rows_then_csr", "ordered_direct_csr"],
+    "analysis_only_ablation": ["B2a", "B2b", "B2c"],
+    "arithmetic_confirmation": "pending_team_review",
+    "rounding": "nearest_even",
+    "out_of_range_weight": "reject_and_record",
+    "accumulator_overflow": "saturate_with_sticky_flag",
+    "unity_encoding": "separate_exact_and_rounded_flags",
+    "zero_contribution": "skip_x_read_and_keep_edge_last",
+    "replacement": "whole_cell_lru",
+    "oversized_input": "cache_if_fit_else_stream_and_replay_if_unstaged",
+    "oversized_accumulator": "infeasible",
+    "finalization": "temp_rows_then_csr",
+    "direct_finalization_default": false
+  }
+}

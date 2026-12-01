@@ -1,0 +1,9 @@
+[
+  {
+    "source": "results/tmp/exp012-phase4-38ef0939/workers/sensitivity-05/case-079.json",
+    "log": "results/tmp/exp012-phase4-38ef0939/workers/sensitivity-05.log",
+    "status": "failed_json_serialization",
+    "successful_retry": "P4-079",
+    "included_in_normal_records": false
+  }
+]

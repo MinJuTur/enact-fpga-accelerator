@@ -1,0 +1,74 @@
+{
+  "analysis_exit_code": 0,
+  "verification_exit_code": 0,
+  "initial_syntax_error_exit_code": 1,
+  "png_renderer_exit_code": 0,
+  "python": "3.11.9",
+  "os": "Windows-10-10.0.26200-SP0",
+  "normal_records": 125,
+  "unique_settings": 120,
+  "duplicate_groups": [
+    [
+      "P4-003",
+      "P4-012",
+      "P4-069"
+    ],
+    [
+      "P4-004",
+      "P4-008"
+    ],
+    [
+      "P4-007",
+      "P4-068"
+    ],
+    [
+      "P4-015",
+      "P4-071"
+    ]
+  ],
+  "verified_source_paths": 166,
+  "renderer_source_sha256": "d9d9f889b1d5ad19f51caebd3fb350b51fe307c4593414d62604c4e6f243e746",
+  "figures": {
+    "fig1-patch32-model-min": {
+      "svg_sha256": "de3605a2e59777ac1c971e98fe4a0157258255c72c8c94f67a8b7d07416478c5",
+      "png_sha256": "24ea3131a1a540ad0b836ac99bdf43cbe1e6eb925adedbf7e99389a55bb25099",
+      "png_dimensions": [
+        1840,
+        784
+      ]
+    },
+    "fig2-development-normalized": {
+      "svg_sha256": "2ef1ad777f7305ee07ba8c268468bc7a8b4629ae6dd51528e29f361c8a191ab2",
+      "png_sha256": "57f98fe0acb2a91af213f7dd67c6a4c56ddcbd20cd2fb74a297c578df99d8c06",
+      "png_dimensions": [
+        1840,
+        1336
+      ]
+    },
+    "fig3-row-stack": {
+      "svg_sha256": "a18cc89abee4c3e523fd7d5285d1ff94eef0383a789337cb1a16d125b334b436",
+      "png_sha256": "07a4e951638fe8db5f7e19adb99629e3123d105d2dff5553df5a19f315344a40",
+      "png_dimensions": [
+        1840,
+        696
+      ]
+    },
+    "fig4-temp-partial": {
+      "svg_sha256": "6ac24089d42ba316ffd9c82d31bcad97169c0ec0ebb765cee7b748b6dbf96b6a",
+      "png_sha256": "595103ae31504bbbb7ec8376183f59677294cba17e39697880579d190574811a",
+      "png_dimensions": [
+        1840,
+        944
+      ]
+    },
+    "fig5-input-headroom": {
+      "svg_sha256": "fc61289e586042ca94048ee10385a6396f49649bcbd8ec75746fff6551965dce",
+      "png_sha256": "f8b26d5b9e8e07702c8115430a43e0ff29484abc0e8ac29ae6264b069179e380",
+      "png_dimensions": [
+        1840,
+        784
+      ]
+    }
+  },
+  "validation_scope": "Saved records only. No model execution or biological input opened."
+}
