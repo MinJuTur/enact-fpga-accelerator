@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="472" viewBox="0 0 920 472">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#152333" font-size="12">
+<text x="18" y="25" font-size="19" font-weight="700">B3 Temp partial read + write at 64 KiB</text>
+<text x="18" y="45">Full F18 support, packed and linked X, early finish · four schedules, decimal MB · all shown policies had 0 B at 512 KiB</text>
+<rect x="18" y="61" width="11" height="11" fill="#287987"/>
+<text x="34" y="71">Row</text>
+<rect x="248" y="61" width="11" height="11" fill="#ad573b"/>
+<text x="264" y="71">Tile32</text>
+<rect x="478" y="61" width="11" height="11" fill="#65789b"/>
+<text x="494" y="71">Tile64</text>
+<rect x="708" y="61" width="11" height="11" fill="#d19c35"/>
+<text x="724" y="71">Cell-cached</text>
+<text x="18" y="101">patch_3_2</text>
+<rect x="228.00" y="89" width="528.62" height="15" fill="#287987"/>
+<text x="762.62" y="101">108.63 MB</text>
+<rect x="228.00" y="109" width="16.35" height="15" fill="#ad573b"/>
+<text x="250.35" y="121">3.36 MB</text>
+<rect x="228.00" y="129" width="11.73" height="15" fill="#65789b"/>
+<text x="245.73" y="141">2.41 MB</text>
+<rect x="228.00" y="149" width="0.00" height="15" fill="#d19c35"/>
+<text x="234.00" y="161">0.00 MB</text>
+<text x="18" y="190">patch_3_5</text>
+<rect x="228.00" y="178" width="17.52" height="15" fill="#287987"/>
+<text x="251.52" y="190">3.60 MB</text>
+<rect x="228.00" y="198" width="1.64" height="15" fill="#ad573b"/>
+<text x="235.64" y="210">0.34 MB</text>
+<rect x="228.00" y="218" width="1.15" height="15" fill="#65789b"/>
+<text x="235.15" y="230">0.24 MB</text>
+<rect x="228.00" y="238" width="0.00" height="15" fill="#d19c35"/>
+<text x="234.00" y="250">0.00 MB</text>
+<text x="18" y="279">patch_5_5</text>
+<rect x="228.00" y="267" width="600.00" height="15" fill="#287987"/>
+<text x="834.00" y="279">123.30 MB</text>
+<rect x="228.00" y="287" width="25.65" height="15" fill="#ad573b"/>
+<text x="259.65" y="299">5.27 MB</text>
+<rect x="228.00" y="307" width="37.30" height="15" fill="#65789b"/>
+<text x="271.30" y="319">7.66 MB</text>
+<rect x="228.00" y="327" width="0.00" height="15" fill="#d19c35"/>
+<text x="234.00" y="339">0.00 MB</text>
+<text x="18" y="368">patch_1_2</text>
+<rect x="228.00" y="356" width="310.67" height="15" fill="#287987"/>
+<text x="544.67" y="368">63.84 MB</text>
+<rect x="228.00" y="376" width="11.52" height="15" fill="#ad573b"/>
+<text x="245.52" y="388">2.37 MB</text>
+<rect x="228.00" y="396" width="11.26" height="15" fill="#65789b"/>
+<text x="245.26" y="408">2.31 MB</text>
+<rect x="228.00" y="416" width="0.00" height="15" fill="#d19c35"/>
+<text x="234.00" y="428">0.00 MB</text>
+</g></svg>

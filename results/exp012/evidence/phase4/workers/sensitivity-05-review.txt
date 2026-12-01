@@ -1,0 +1,32 @@
+Input audit passed; weights={'minimum': 2.233177610384287e-09, 'maximum': 1.0, 'above_one': 0}
+067 sensitivity all temp/row/64: ok 
+071 sensitivity all direct/cell/64: ok 
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "phase4.py", line 255, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "phase4.py", line 251, in main
+    return run(args)
+           ^^^^^^^^^
+  File "phase4.py", line 227, in run
+    write_json(output/f"case-{identity}.json", result)
+  File "phase4.py", line 80, in write_json
+    json.dump(obj, stream, ensure_ascii=False, indent=2, allow_nan=False)
+  File "__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int32 is not JSON serializable

@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "original_sha256": "61f6a322a5c1a7313e1e28a1f84e8dd64ac96d1f521d640f78a549e1d02cf235",
+    "corrected_sha256": "0e555b242871ce42c1499eae20172806edbae75cdb59c6c92409ab6b782fd524",
+    "before_path": "results/tmp/exp012-phase7-38ef0939/phase6-Summary-before.md",
+    "corrected_path": "results/tmp/exp012-phase6-38ef0939/Summary.md",
+    "old": "1,701,326–3,567,902 B",
+    "new": "920,262–3,567,902 B",
+    "reason": "Minimum is patch_3_5 at 920,262 B in input-reuse-headroom.csv."
+  },
+  "fp32_failure_log": {
+    "path": "results/tmp/exp012-phase4-38ef0939/workers/sensitivity-05.log",
+    "original_sha256": "38e3df0470313b2afe8c573ef62a7842fe128b9d2cca2a1dd44ab2a9ddc70c9a",
+    "review_zip_sha256": "b18ea77d1d07626a40589e41d53c987e1343e97f4f2d748dcae9eda69560f43a",
+    "review_archive": "results/tmp/exp012-phase4-review/exp012-phase4-review.zip",
+    "redacted_traceback_paths": 11,
+    "newline_normalized": true,
+    "normalization_and_redaction_exact_match": true
+  },
+  "exp011_patch_metrics": {
+    "working_tree_sha256": "e0886f04ca14067e645b9173236d4ac8ad5db4aee1fb2ee66dc374a58d022927",
+    "git_blob_sha256": "4ac88ed9fb3f1fcd1683693dec9efce8a3e8e908cc3293db4de42b60816e0b75",
+    "lf_equivalent": true,
+    "git_lf_to_crlf_exact_match": true
+  }
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "case": "patch",
+    "phase": "fingerprint",
+    "seconds": 0.6562666999998328,
+    "rss_start_bytes": 103915520,
+    "sampled_peak_rss_bytes": 103960576
+  },
+  {
+    "case": "patch",
+    "phase": "load_assignment_c",
+    "seconds": 27.97810119999849,
+    "rss_start_bytes": 103956480,
+    "sampled_peak_rss_bytes": 1684353024
+  },
+  {
+    "case": "patch",
+    "phase": "input_audit",
+    "seconds": 0.14895410000099218,
+    "rss_start_bytes": 193232896,
+    "sampled_peak_rss_bytes": 249937920
+  },
+  {
+    "case": "direct-32",
+    "phase": "schedule",
+    "seconds": 0.1697996000002604,
+    "rss_start_bytes": 192704512,
+    "sampled_peak_rss_bytes": 208285696
+  },
+  {
+    "case": "direct-32",
+    "phase": "simulate",
+    "seconds": 21.100210299999162,
+    "rss_start_bytes": 196526080,
+    "sampled_peak_rss_bytes": 343461888
+  },
+  {
+    "case": "direct-32",
+    "phase": "independent_csr",
+    "seconds": 4.273769999999786,
+    "rss_start_bytes": 343461888,
+    "sampled_peak_rss_bytes": 638038016
+  },
+  {
+    "case": "direct-32",
+    "phase": "save",
+    "seconds": 0.0014620999972976279,
+    "rss_start_bytes": 457580544,
+    "sampled_peak_rss_bytes": 457637888
+  }
+]

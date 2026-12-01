@@ -1,0 +1,86 @@
+[
+  {
+    "case": "patch",
+    "phase": "fingerprint",
+    "seconds": 0.6589325000022654,
+    "rss_start_bytes": 104263680,
+    "sampled_peak_rss_bytes": 104304640
+  },
+  {
+    "case": "patch",
+    "phase": "load_assignment_c",
+    "seconds": 27.6783224000028,
+    "rss_start_bytes": 104300544,
+    "sampled_peak_rss_bytes": 1669554176
+  },
+  {
+    "case": "patch",
+    "phase": "input_audit",
+    "seconds": 0.12994160000016564,
+    "rss_start_bytes": 193216512,
+    "sampled_peak_rss_bytes": 249925632
+  },
+  {
+    "case": "row-b",
+    "phase": "schedule",
+    "seconds": 0.166569699998945,
+    "rss_start_bytes": 193155072,
+    "sampled_peak_rss_bytes": 251490304
+  },
+  {
+    "case": "row-b",
+    "phase": "simulate",
+    "seconds": 23.257946900001116,
+    "rss_start_bytes": 197996544,
+    "sampled_peak_rss_bytes": 347373568
+  },
+  {
+    "case": "row-b",
+    "phase": "independent_csr",
+    "seconds": 4.252465400000801,
+    "rss_start_bytes": 335323136,
+    "sampled_peak_rss_bytes": 637448192
+  },
+  {
+    "case": "row-b",
+    "phase": "save",
+    "seconds": 0.011304999999993015,
+    "rss_start_bytes": 458031104,
+    "sampled_peak_rss_bytes": 458039296
+  },
+  {
+    "case": "row-c",
+    "phase": "schedule",
+    "seconds": 0.0002542999973229598,
+    "rss_start_bytes": 458018816,
+    "sampled_peak_rss_bytes": 458039296
+  },
+  {
+    "case": "row-c",
+    "phase": "symbolic_plan",
+    "seconds": 7.271110300000146,
+    "rss_start_bytes": 458039296,
+    "sampled_peak_rss_bytes": 1497395200
+  },
+  {
+    "case": "row-c",
+    "phase": "simulate",
+    "seconds": 58.36753549999776,
+    "rss_start_bytes": 979898368,
+    "sampled_peak_rss_bytes": 1039802368
+  },
+  {
+    "case": "row-c",
+    "phase": "independent_csr",
+    "seconds": 0.9359654999971099,
+    "rss_start_bytes": 1012367360,
+    "sampled_peak_rss_bytes": 1027727360
+  },
+  {
+    "case": "row-c",
+    "phase": "save",
+    "seconds": 0.0018115999992005527,
+    "rss_start_bytes": 981626880,
+    "sampled_peak_rss_bytes": 981630976
+  }
+]

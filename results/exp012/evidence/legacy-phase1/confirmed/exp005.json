@@ -1,0 +1,298 @@
+{
+  "patch": "patch_3_2",
+  "git_commit": "38ef093901eaecfe61838f0aeb1ff6b68f5a9c94",
+  "python": "3.11.9",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "pandas": "2.2.2",
+  "shapely": "2.0.5",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "bytes_per_entry": 8,
+  "finish_early": false,
+  "results": {
+    "all": [
+      {
+        "mode": "row",
+        "budget_kib": 64,
+        "cache_bytes": 0,
+        "input_read": 31570016,
+        "partial_read": 57078152,
+        "partial_write": 57078152,
+        "final_write": 30703560,
+        "total": 176429880
+      },
+      {
+        "mode": "tile32",
+        "budget_kib": 64,
+        "cache_bytes": 0,
+        "input_read": 31570016,
+        "partial_read": 3350664,
+        "partial_write": 3350664,
+        "final_write": 30703560,
+        "total": 68974904
+      },
+      {
+        "mode": "cell",
+        "budget_kib": 64,
+        "cache_bytes": 0,
+        "input_read": 35221840,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 30703560,
+        "total": 65925400
+      },
+      {
+        "mode": "cell_cached",
+        "budget_kib": 64,
+        "cache_bytes": 16384,
+        "input_read": 35208536,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 30703560,
+        "total": 65912096
+      },
+      {
+        "mode": "row",
+        "budget_kib": 256,
+        "cache_bytes": 0,
+        "input_read": 31570016,
+        "partial_read": 5436704,
+        "partial_write": 5436704,
+        "final_write": 30703560,
+        "total": 73146984
+      },
+      {
+        "mode": "tile32",
+        "budget_kib": 256,
+        "cache_bytes": 0,
+        "input_read": 31570016,
+        "partial_read": 1792720,
+        "partial_write": 1792720,
+        "final_write": 30703560,
+        "total": 65859016
+      },
+      {
+        "mode": "cell",
+        "budget_kib": 256,
+        "cache_bytes": 0,
+        "input_read": 35221840,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 30703560,
+        "total": 65925400
+      },
+      {
+        "mode": "cell_cached",
+        "budget_kib": 256,
+        "cache_bytes": 65536,
+        "input_read": 35168200,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 30703560,
+        "total": 65871760
+      },
+      {
+        "mode": "row",
+        "budget_kib": 512,
+        "cache_bytes": 0,
+        "input_read": 31570016,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 30703560,
+        "total": 62273576
+      },
+      {
+        "mode": "tile32",
+        "budget_kib": 512,
+        "cache_bytes": 0,
+        "input_read": 31570016,
+        "partial_read": 1649504,
+        "partial_write": 1649504,
+        "final_write": 30703560,
+        "total": 65572584
+      },
+      {
+        "mode": "cell",
+        "budget_kib": 512,
+        "cache_bytes": 0,
+        "input_read": 35221840,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 30703560,
+        "total": 65925400
+      },
+      {
+        "mode": "cell_cached",
+        "budget_kib": 512,
+        "cache_bytes": 131072,
+        "input_read": 35115712,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 30703560,
+        "total": 65819272
+      }
+    ],
+    "reference": [
+      {
+        "mode": "row",
+        "budget_kib": 4,
+        "cache_bytes": 0,
+        "input_read": 969352,
+        "partial_read": 34832,
+        "partial_write": 34832,
+        "final_write": 577328,
+        "total": 1616344
+      },
+      {
+        "mode": "tile32",
+        "budget_kib": 4,
+        "cache_bytes": 0,
+        "input_read": 969352,
+        "partial_read": 32896,
+        "partial_write": 32896,
+        "final_write": 577328,
+        "total": 1612472
+      },
+      {
+        "mode": "cell",
+        "budget_kib": 4,
+        "cache_bytes": 0,
+        "input_read": 1080600,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 577328,
+        "total": 1657928
+      },
+      {
+        "mode": "cell_cached",
+        "budget_kib": 4,
+        "cache_bytes": 1024,
+        "input_read": 1079736,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 577328,
+        "total": 1657064
+      },
+      {
+        "mode": "row",
+        "budget_kib": 8,
+        "cache_bytes": 0,
+        "input_read": 969352,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 577328,
+        "total": 1546680
+      },
+      {
+        "mode": "tile32",
+        "budget_kib": 8,
+        "cache_bytes": 0,
+        "input_read": 969352,
+        "partial_read": 32136,
+        "partial_write": 32136,
+        "final_write": 577328,
+        "total": 1610952
+      },
+      {
+        "mode": "cell",
+        "budget_kib": 8,
+        "cache_bytes": 0,
+        "input_read": 1080600,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 577328,
+        "total": 1657928
+      },
+      {
+        "mode": "cell_cached",
+        "budget_kib": 8,
+        "cache_bytes": 2048,
+        "input_read": 1078960,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 577328,
+        "total": 1656288
+      },
+      {
+        "mode": "row",
+        "budget_kib": 16,
+        "cache_bytes": 0,
+        "input_read": 969352,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 577328,
+        "total": 1546680
+      },
+      {
+        "mode": "tile32",
+        "budget_kib": 16,
+        "cache_bytes": 0,
+        "input_read": 969352,
+        "partial_read": 31504,
+        "partial_write": 31504,
+        "final_write": 577328,
+        "total": 1609688
+      },
+      {
+        "mode": "cell",
+        "budget_kib": 16,
+        "cache_bytes": 0,
+        "input_read": 1080600,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 577328,
+        "total": 1657928
+      },
+      {
+        "mode": "cell_cached",
+        "budget_kib": 16,
+        "cache_bytes": 4096,
+        "input_read": 1077592,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 577328,
+        "total": 1654920
+      },
+      {
+        "mode": "row",
+        "budget_kib": 32,
+        "cache_bytes": 0,
+        "input_read": 969352,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 577328,
+        "total": 1546680
+      },
+      {
+        "mode": "tile32",
+        "budget_kib": 32,
+        "cache_bytes": 0,
+        "input_read": 969352,
+        "partial_read": 18040,
+        "partial_write": 18040,
+        "final_write": 577328,
+        "total": 1582760
+      },
+      {
+        "mode": "cell",
+        "budget_kib": 32,
+        "cache_bytes": 0,
+        "input_read": 1080600,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 577328,
+        "total": 1657928
+      },
+      {
+        "mode": "cell_cached",
+        "budget_kib": 32,
+        "cache_bytes": 8192,
+        "input_read": 1074632,
+        "partial_read": 0,
+        "partial_write": 0,
+        "final_write": 577328,
+        "total": 1651960
+      }
+    ]
+  }
+}

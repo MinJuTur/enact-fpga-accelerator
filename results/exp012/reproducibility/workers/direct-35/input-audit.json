@@ -1,0 +1,67 @@
+{
+  "files": {
+    "sha256": {
+      "bins": "50bd57f50bb7599188e08b45c8defa55d76bbb6712eadd5c82227ee65f899286",
+      "cells": "bcc047b637862df7d9274500d2a9392bf307791635ee96593530fd2e18726caf",
+      "reference": "c62559b01ff3ff99a1466508912a3550bec74baa5911f707bf4796d439803e2f",
+      "lookup": "5f92084daab2d6dec9432e61aa3fd74dc81948126ff2caf35b0732b8fa9deecd",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+    },
+    "exp011_match": true,
+    "manifest_sha256": "e5c5e420fb629ba75cd5b4f321ba46672504a0f075c4cb3c6cd7ed1dd72854e2",
+    "metadata_sha256": "9a4eb922beb8f164ca727f2abec0d17a7ccd6218b90953587fc4945a6218042c"
+  },
+  "exp011": {
+    "all": {
+      "input_metrics": {
+        "bins": 192679,
+        "cells": 5431,
+        "features": 18085,
+        "edges": 62664,
+        "input_nnz": 2053959,
+        "contributions": 1176767,
+        "zero_weight_edges": 0,
+        "unity_edges": 50297
+      },
+      "expected_float64_output_nnz": 1052406,
+      "metrics_sha256": "e0886f04ca14067e645b9173236d4ac8ad5db4aee1fb2ee66dc374a58d022927"
+    },
+    "reference": {
+      "input_metrics": {
+        "bins": 192679,
+        "cells": 5431,
+        "features": 1089,
+        "edges": 62664,
+        "input_nnz": 87543,
+        "contributions": 46267,
+        "zero_weight_edges": 0,
+        "unity_edges": 50297
+      },
+      "expected_float64_output_nnz": 28288,
+      "metrics_sha256": "e0886f04ca14067e645b9173236d4ac8ad5db4aee1fb2ee66dc374a58d022927"
+    }
+  },
+  "weights": {
+    "minimum": 9.970556884854023e-09,
+    "maximum": 1.0,
+    "above_one": 0
+  },
+  "selection_sha256": "b8086c9c13fe9903ba7d735668bd05c57723012291700405802c250dab575008",
+  "bin_sharing": {
+    "linked_bins": 56417,
+    "shared_bins": 6120,
+    "shared_fraction_linked": 0.10847794104613857
+  },
+  "identities": {
+    "all": {
+      "bin_ids": "bbd32d39099fc2227020c1abe8877c48b133ccc5e231c92f6ca36294fc03e97b",
+      "cell_ids": "c94cc0a6d1c475056797b2b1ec53399700a927bbdce594872f8c225289b88514",
+      "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+    },
+    "reference": {
+      "bin_ids": "bbd32d39099fc2227020c1abe8877c48b133ccc5e231c92f6ca36294fc03e97b",
+      "cell_ids": "c94cc0a6d1c475056797b2b1ec53399700a927bbdce594872f8c225289b88514",
+      "feature_position_id_name": "2f5c0148e2cb14dd61a49956def12ffe4d9e79f8cd0a86b7e17c80be43725581"
+    }
+  }
+}

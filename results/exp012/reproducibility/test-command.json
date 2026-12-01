@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "-m",
+    "unittest",
+    "experiments.exp012.test_phase5",
+    "experiments.exp012.test_phase4",
+    "experiments.exp012.test_model_c",
+    "experiments.exp012.test_phase3b",
+    "experiments.exp012.test_model_b",
+    "experiments.exp011.test_workload",
+    "experiments.exp010.test_assignment",
+    "-v"
+  ],
+  "exit_code": 0
+}

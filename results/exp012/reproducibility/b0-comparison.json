@@ -1,0 +1,574 @@
+{
+  "passed": true,
+  "actual_rerun": true,
+  "conditions": 28,
+  "matching_metrics_vs_phase1": 140,
+  "matching_metrics_vs_phase3a": 140,
+  "records": [
+    {
+      "scope": "all",
+      "budget_kib": 64,
+      "mode": "row",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 65536,
+        "reserved": 13200,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 65536,
+        "total": 65536
+      },
+      "capacity_checks": 461001
+    },
+    {
+      "scope": "all",
+      "budget_kib": 64,
+      "mode": "tile32",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 65536,
+        "reserved": 10312,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 65536,
+        "total": 65536
+      },
+      "capacity_checks": 355002
+    },
+    {
+      "scope": "all",
+      "budget_kib": 64,
+      "mode": "cell",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 65536,
+        "reserved": 2440,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 65536,
+        "total": 65536
+      },
+      "capacity_checks": 348913
+    },
+    {
+      "scope": "all",
+      "budget_kib": 64,
+      "mode": "cell_cached",
+      "cache_bytes": 16384,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 16384,
+        "resident": 49152,
+        "reserved": 2440,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 49152,
+        "total": 65536
+      },
+      "capacity_checks": 685829
+    },
+    {
+      "scope": "all",
+      "budget_kib": 256,
+      "mode": "row",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 262144,
+        "reserved": 11584,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 262144,
+        "total": 262144
+      },
+      "capacity_checks": 355137
+    },
+    {
+      "scope": "all",
+      "budget_kib": 256,
+      "mode": "tile32",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 262144,
+        "reserved": 10312,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 262144,
+        "total": 262144
+      },
+      "capacity_checks": 352477
+    },
+    {
+      "scope": "all",
+      "budget_kib": 256,
+      "mode": "cell",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 262144,
+        "reserved": 2440,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 262144,
+        "total": 262144
+      },
+      "capacity_checks": 348815
+    },
+    {
+      "scope": "all",
+      "budget_kib": 256,
+      "mode": "cell_cached",
+      "cache_bytes": 65536,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 65536,
+        "resident": 196608,
+        "reserved": 2440,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 196608,
+        "total": 262144
+      },
+      "capacity_checks": 685115
+    },
+    {
+      "scope": "all",
+      "budget_kib": 512,
+      "mode": "row",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 524288,
+        "reserved": 2440,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 524288,
+        "total": 524288
+      },
+      "capacity_checks": 348810
+    },
+    {
+      "scope": "all",
+      "budget_kib": 512,
+      "mode": "tile32",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 524288,
+        "reserved": 8760,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 524288,
+        "total": 524288
+      },
+      "capacity_checks": 352310
+    },
+    {
+      "scope": "all",
+      "budget_kib": 512,
+      "mode": "cell",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 524288,
+        "reserved": 2440,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 524288,
+        "total": 524288
+      },
+      "capacity_checks": 348669
+    },
+    {
+      "scope": "all",
+      "budget_kib": 512,
+      "mode": "cell_cached",
+      "cache_bytes": 131072,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 131072,
+        "resident": 393216,
+        "reserved": 2440,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 393216,
+        "total": 524288
+      },
+      "capacity_checks": 684142
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 4,
+      "mode": "row",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 4096,
+        "reserved": 128,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 4096,
+        "total": 4096
+      },
+      "capacity_checks": 196425
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 4,
+      "mode": "tile32",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 4096,
+        "reserved": 160,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 4096,
+        "total": 4096
+      },
+      "capacity_checks": 195952
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 4,
+      "mode": "cell",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 4096,
+        "reserved": 56,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 4096,
+        "total": 4096
+      },
+      "capacity_checks": 192939
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 4,
+      "mode": "cell_cached",
+      "cache_bytes": 1024,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 1024,
+        "resident": 3072,
+        "reserved": 56,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 3072,
+        "total": 4096
+      },
+      "capacity_checks": 374223
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 8,
+      "mode": "row",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 8192,
+        "reserved": 56,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 8192,
+        "total": 8192
+      },
+      "capacity_checks": 192872
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 8,
+      "mode": "tile32",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 8192,
+        "reserved": 160,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 8192,
+        "total": 8192
+      },
+      "capacity_checks": 195824
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 8,
+      "mode": "cell",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 8192,
+        "reserved": 56,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 8192,
+        "total": 8192
+      },
+      "capacity_checks": 192848
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 8,
+      "mode": "cell_cached",
+      "cache_bytes": 2048,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 2048,
+        "resident": 6144,
+        "reserved": 56,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 6144,
+        "total": 8192
+      },
+      "capacity_checks": 373948
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 16,
+      "mode": "row",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 16384,
+        "reserved": 56,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 16384,
+        "total": 16384
+      },
+      "capacity_checks": 192713
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 16,
+      "mode": "tile32",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 16384,
+        "reserved": 160,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 16384,
+        "total": 16384
+      },
+      "capacity_checks": 195578
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 16,
+      "mode": "cell",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 16384,
+        "reserved": 56,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 16384,
+        "total": 16384
+      },
+      "capacity_checks": 192674
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 16,
+      "mode": "cell_cached",
+      "cache_bytes": 4096,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 4096,
+        "resident": 12288,
+        "reserved": 56,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 12288,
+        "total": 16384
+      },
+      "capacity_checks": 373420
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 32,
+      "mode": "row",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 32768,
+        "reserved": 56,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 32768,
+        "total": 32768
+      },
+      "capacity_checks": 192399
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 32,
+      "mode": "tile32",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 32768,
+        "reserved": 112,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 32768,
+        "total": 32768
+      },
+      "capacity_checks": 194086
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 32,
+      "mode": "cell",
+      "cache_bytes": 0,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 0,
+        "resident": 32768,
+        "reserved": 56,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 32768,
+        "total": 32768
+      },
+      "capacity_checks": 192363
+    },
+    {
+      "scope": "reference",
+      "budget_kib": 32,
+      "mode": "cell_cached",
+      "cache_bytes": 8192,
+      "metrics_match_with_both": 5,
+      "peak": {
+        "cache": 8192,
+        "resident": 24576,
+        "reserved": 56,
+        "staging": 0,
+        "fifo": 0,
+        "io": 0,
+        "control": 0,
+        "pe": 0,
+        "accumulator": 24576,
+        "total": 32768
+      },
+      "capacity_checks": 372325
+    }
+  ],
+  "file_sha256": {
+    "results/tmp/exp012-phase1-38ef0939/confirmed/exp005.json": "b5d6a0762d9653e148d112b5e10cd3a1ed9d1169b0e38871825f8a64fded76ff",
+    "results/tmp/exp012-phase3a-38ef0939/verified/b0-regression.json": "f13bcb0bd88aa2312c2c8031616bbc4ec564ad2bad54355a00141b7582e68d0a",
+    "results/tmp/exp012-phase7-38ef0939/b0-regression.json": "cfa00b9d3f1ad0a606381109a4d13cd1b8d403ed5c8186d6be203d4dd968be59"
+  }
+}

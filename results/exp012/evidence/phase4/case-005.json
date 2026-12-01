@@ -1,0 +1,320 @@
+{
+  "case": {
+    "id": "005",
+    "group": "4A",
+    "model": "temp",
+    "order": "row",
+    "budget": 64,
+    "scope": "reference",
+    "arithmetic": "value",
+    "mode": "F18",
+    "finish": true,
+    "cache": null,
+    "aligned": false,
+    "linked": true,
+    "staging": null,
+    "fifo": null,
+    "ablation": null,
+    "reason": "Actual patch numerical smoke"
+  },
+  "configuration": {
+    "stage": "B3",
+    "capacity": {
+      "total": 65536,
+      "cache": 0,
+      "accumulator": 63936,
+      "staging": 1024,
+      "fifo": 256,
+      "io": 128,
+      "control": 128,
+      "pe": 64
+    },
+    "layout": {
+      "mode": "F18",
+      "aligned_x": false,
+      "aligned_edges": false
+    },
+    "finish": true,
+    "linked": true,
+    "arithmetic": "value",
+    "legacy_widths": false,
+    "x_width": null,
+    "partial_width": null,
+    "output_width": null,
+    "ablation": null,
+    "finalization": "temp_rows_then_csr"
+  },
+  "input": {
+    "shape": [
+      300206,
+      1089
+    ],
+    "identities": {
+      "bin_ids": "29c10205f4949c70770f949da159165ffdb55a8c059addc8aeb2fa056a437b57",
+      "cell_ids": "ece0f5399756e4e122593f150713383face0eb15e9c45b0ea41f418feb778b0d",
+      "feature_position_id_name": "2f5c0148e2cb14dd61a49956def12ffe4d9e79f8cd0a86b7e17c80be43725581"
+    },
+    "canonical_csr_sha256": {
+      "indptr": "873b04446fa1882bc507b347e73ced775adea417ad4ad8e6ce0affc142157be2",
+      "indices": "751025e3df601f991357efea5d105f9f982318edd66d3622a30cb31997c0f99f",
+      "counts": "cb8209276475bd0a5ae7089de3bdc9aa1022df9070132656c343139341bc6b71"
+    },
+    "edge_sha256": {
+      "bin": "496861f11282dd2144eb0c2b5db03c351aa56a6f0b80d1fc3760f2901ec8d2e2",
+      "cell": "9d22de15e8f7abe815a21ef1eff9d99030f13b7f10eb8c8f3c448b97337bb353",
+      "weight": "f13c6cb2c50753bf2a547a3a95ef0fd7211d60a76246629484cfe101562ab0be"
+    },
+    "schedule_sha256": {
+      "permutation": "cfc90db28bd641f23bfd3a7ec0eeaa51463c1513132f0f9a944eebb83c8a5577",
+      "last": "da29023136e6bb816b75492b281b45dcf1fcfc029ac1860c96162168642853cf"
+    },
+    "raw_contributions": 135075
+  },
+  "schedule_reused": true,
+  "oracle_reused": false,
+  "validation": {
+    "passed": true,
+    "canonical": true,
+    "arithmetic_mode": "value",
+    "output_nnz": 72139,
+    "sha256": {
+      "indptr": "0490441a9bf32a2e7b47f7666ca5fa2d541d52f9a603e42040f0329ce54ffb33",
+      "indices": "a37e6aa66aa6eb1481f5e5cf507233d24fb3c9e490ab41b2ee1fcf061499d4e3",
+      "values": "b354bf5be5cc3200f8cfa65e3fcabc5bd982209ef4d31cde28e20d241270bfbf",
+      "overflow": "f44da366c079409ac19347c129e23b73686173927eada6193743e79c1a933238"
+    },
+    "support_mismatches": 0,
+    "value_mismatches": 0,
+    "overflow_mismatches": 0,
+    "max_abs_error": 0,
+    "output_overflow_count": 0,
+    "reference_statistics": {
+      "zero_weight": 0,
+      "quantized_zero": 54,
+      "exact_unity": 136398,
+      "rounded_unity": 0,
+      "active_contributions": 135013,
+      "overflowed_keys": 0
+    },
+    "statistics_match": true
+  },
+  "result": {
+    "schema_version": 2,
+    "pcie": {
+      "h2d_x": 2562182,
+      "h2d_schedule": 2036860,
+      "d2h": 671904
+    },
+    "dma_dram": {
+      "dma_preload": 4599042,
+      "dma_readback": 671904
+    },
+    "accounted_kernel_bytes": 7979250,
+    "kernel_payload_bytes": 1592682,
+    "kernel_metadata_bytes": 6386568,
+    "events": {
+      "h2d_x": {
+        "count": 1,
+        "payload": 727014,
+        "metadata": 1835168,
+        "entries": 121169
+      },
+      "h2d_schedule": {
+        "count": 1,
+        "payload": 0,
+        "metadata": 2036860,
+        "entries": 0
+      },
+      "dma_preload": {
+        "count": 1,
+        "payload": 727014,
+        "metadata": 3872028,
+        "entries": 0
+      },
+      "kernel_header": {
+        "count": 1,
+        "payload": 0,
+        "metadata": 64,
+        "entries": 0
+      },
+      "index_init": {
+        "count": 11840,
+        "payload": 0,
+        "metadata": 189440,
+        "entries": 0
+      },
+      "schedule_read": {
+        "count": 169733,
+        "payload": 0,
+        "metadata": 2036796,
+        "entries": 0
+      },
+      "x_pointer_read": {
+        "count": 152930,
+        "payload": 0,
+        "metadata": 2446880,
+        "entries": 0
+      },
+      "input_read": {
+        "count": 152930,
+        "payload": 727014,
+        "metadata": 0,
+        "entries": 121169
+      },
+      "index_read": {
+        "count": 23680,
+        "payload": 0,
+        "metadata": 378880,
+        "entries": 0
+      },
+      "index_update": {
+        "count": 11840,
+        "payload": 0,
+        "metadata": 189440,
+        "entries": 0
+      },
+      "cell_finalized": {
+        "count": 11840,
+        "payload": 0,
+        "metadata": 0,
+        "entries": 0
+      },
+      "temp_write": {
+        "count": 11538,
+        "payload": 288556,
+        "metadata": 380860,
+        "entries": 72139
+      },
+      "adjacent_hit": {
+        "count": 16749,
+        "payload": 0,
+        "metadata": 0,
+        "entries": 0
+      },
+      "zero_edge_skip": {
+        "count": 54,
+        "payload": 0,
+        "metadata": 0,
+        "entries": 0
+      },
+      "temp_read": {
+        "count": 11538,
+        "payload": 288556,
+        "metadata": 380860,
+        "entries": 72139
+      },
+      "final_write": {
+        "count": 11539,
+        "payload": 288556,
+        "metadata": 383348,
+        "entries": 72139
+      },
+      "d2h": {
+        "count": 1,
+        "payload": 288556,
+        "metadata": 383348,
+        "entries": 72139
+      },
+      "dma_readback": {
+        "count": 1,
+        "payload": 288556,
+        "metadata": 383348,
+        "entries": 72139
+      }
+    },
+    "trace": null,
+    "kernel_dram_total_bytes": 7979250,
+    "status": "ok",
+    "capacity": {
+      "total": 65536,
+      "cache": 0,
+      "accumulator": 63936,
+      "staging": 1024,
+      "fifo": 256,
+      "io": 128,
+      "control": 128,
+      "pe": 64
+    },
+    "peak": {
+      "cache": 0,
+      "resident": 4556,
+      "reserved": 24,
+      "staging": 48,
+      "fifo": 16,
+      "io": 16,
+      "control": 128,
+      "pe": 16,
+      "accumulator": 4556,
+      "total": 4710
+    },
+    "capacity_checks": 1703241,
+    "occupancy_trace": null,
+    "live": {
+      "resident": 0,
+      "spilled": 0,
+      "temporary": 0
+    },
+    "address_regions": {
+      "index": 4599048,
+      "spill": 4788488,
+      "temp": 1484860248,
+      "output": 1588105048,
+      "pointers": 1588105112,
+      "indices": 1588199840,
+      "values": 1639774880,
+      "end": 1691349920
+    },
+    "dram_high_water": {
+      "spill": 0,
+      "temp": 669416
+    },
+    "dram_capacity": {
+      "reserved_address_span_bytes": 1691349920,
+      "append_high_water_bytes": {
+        "spill": 0,
+        "temp": 669416
+      },
+      "live_bytes_at_end": {
+        "input": 4599042,
+        "index": 189440,
+        "spill": 0,
+        "temp": 0,
+        "output": 671904
+      },
+      "live_peak_bytes": {
+        "input": 4599042,
+        "index": 189440,
+        "spill": 0,
+        "temp": 669416,
+        "output": 671904,
+        "total": 5460450
+      },
+      "compact_region_footprint_bytes": 6129812,
+      "reserved_minus_compact_footprint_bytes": 1685220108,
+      "input_bytes": 4599042,
+      "index_bytes": 189440,
+      "final_csr_bytes": 671904,
+      "compact_csr_alignment_bytes": 4,
+      "peak_rows": {
+        "resident": 90,
+        "spilled": 0,
+        "temporary": 11538
+      }
+    },
+    "spill_reload": {
+      "spilled_unique_rows": 0,
+      "read_back_unique_rows": 0,
+      "spill_events": 0,
+      "read_back_events": 0
+    },
+    "arithmetic_statistics": {
+      "zero_weight": 0,
+      "quantized_zero": 54,
+      "exact_unity": 136398,
+      "rounded_unity": 0,
+      "active_contributions": 135013,
+      "overflowed_keys": 0
+    }
+  },
+  "status": "ok"
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="392" viewBox="0 0 920 392">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#152333" font-size="12">
+<text x="18" y="25" font-size="19" font-weight="700">Input reuse headroom relative to ordered direct</text>
+<text x="18" y="45">64 KiB, same output and other costs · share of baseline kernel DRAM</text>
+<rect x="18" y="61" width="11" height="11" fill="#287987"/>
+<text x="34" y="71">Observed row</text>
+<rect x="324" y="61" width="11" height="11" fill="#ad573b"/>
+<text x="340" y="71">Linked once + 2 pointers/bin</text>
+<rect x="630" y="61" width="11" height="11" fill="#65789b"/>
+<text x="646" y="71">Linked once + distinct pointers</text>
+<text x="18" y="101">patch_3_2</text>
+<rect x="228.00" y="89" width="364.75" height="15" fill="#287987"/>
+<text x="598.75" y="101">4.78 %</text>
+<rect x="228.00" y="109" width="366.65" height="15" fill="#ad573b"/>
+<text x="600.65" y="121">4.80 %</text>
+<rect x="228.00" y="129" width="516.42" height="15" fill="#65789b"/>
+<text x="750.42" y="141">6.77 %</text>
+<text x="18" y="170">patch_3_5</text>
+<rect x="228.00" y="158" width="402.57" height="15" fill="#287987"/>
+<text x="636.57" y="170">5.28 %</text>
+<rect x="228.00" y="178" width="402.57" height="15" fill="#ad573b"/>
+<text x="636.57" y="190">5.28 %</text>
+<rect x="228.00" y="198" width="600.00" height="15" fill="#65789b"/>
+<text x="834.00" y="210">7.86 %</text>
+<text x="18" y="239">patch_5_5</text>
+<rect x="228.00" y="227" width="385.69" height="15" fill="#287987"/>
+<text x="619.69" y="239">5.05 %</text>
+<rect x="228.00" y="247" width="406.73" height="15" fill="#ad573b"/>
+<text x="640.73" y="259">5.33 %</text>
+<rect x="228.00" y="267" width="485.17" height="15" fill="#65789b"/>
+<text x="719.17" y="279">6.36 %</text>
+<text x="18" y="308">patch_1_2</text>
+<rect x="228.00" y="296" width="270.75" height="15" fill="#287987"/>
+<text x="504.75" y="308">3.55 %</text>
+<rect x="228.00" y="316" width="273.92" height="15" fill="#ad573b"/>
+<text x="507.92" y="328">3.59 %</text>
+<rect x="228.00" y="336" width="420.40" height="15" fill="#65789b"/>
+<text x="654.40" y="348">5.51 %</text>
+</g></svg>

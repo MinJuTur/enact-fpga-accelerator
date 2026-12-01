@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="348" viewBox="0 0 920 348">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#152333" font-size="12">
+<text x="18" y="25" font-size="19" font-weight="700">Row kernel DRAM breakdown at 64 KiB</text>
+<text x="18" y="45">Full F18 support, packed and linked X, early finish · B3 Temp and C FIFO, decimal MB</text>
+<rect x="18" y="61" width="11" height="11" fill="#287987"/>
+<text x="34" y="71">X / edges</text>
+<rect x="202" y="61" width="11" height="11" fill="#ad573b"/>
+<text x="218" y="71">Contribution</text>
+<rect x="386" y="61" width="11" height="11" fill="#65789b"/>
+<text x="402" y="71">Directory</text>
+<rect x="570" y="61" width="11" height="11" fill="#d19c35"/>
+<text x="586" y="71">Partial</text>
+<rect x="754" y="61" width="11" height="11" fill="#677c4a"/>
+<text x="770" y="71">Output</text>
+<text x="18" y="101">patch_3_2 · B3 Temp</text>
+<rect x="228.00" y="89" width="64.16" height="15" fill="#287987"/>
+<rect x="292.16" y="89" width="0.00" height="15" fill="#ad573b"/>
+<rect x="292.16" y="89" width="5.44" height="15" fill="#65789b"/>
+<rect x="297.60" y="89" width="247.37" height="15" fill="#d19c35"/>
+<rect x="544.97" y="89" width="210.40" height="15" fill="#677c4a"/>
+<text x="761.37" y="101">231.59 MB</text>
+<text x="18" y="130">patch_3_2 · C FIFO</text>
+<rect x="228.00" y="118" width="64.16" height="15" fill="#287987"/>
+<rect x="292.16" y="118" width="80.21" height="15" fill="#ad573b"/>
+<rect x="372.37" y="118" width="279.67" height="15" fill="#65789b"/>
+<rect x="652.05" y="118" width="0.00" height="15" fill="#d19c35"/>
+<rect x="652.05" y="118" width="34.96" height="15" fill="#677c4a"/>
+<text x="693.01" y="130">201.57 MB</text>
+<text x="18" y="159">patch_3_5 · B3 Temp</text>
+<rect x="228.00" y="147" width="17.97" height="15" fill="#287987"/>
+<rect x="245.97" y="147" width="0.00" height="15" fill="#ad573b"/>
+<rect x="245.97" y="147" width="0.92" height="15" fill="#65789b"/>
+<rect x="246.89" y="147" width="8.20" height="15" fill="#d19c35"/>
+<rect x="255.09" y="147" width="57.81" height="15" fill="#677c4a"/>
+<text x="318.90" y="159">37.28 MB</text>
+<text x="18" y="188">patch_3_5 · C FIFO</text>
+<rect x="228.00" y="176" width="17.97" height="15" fill="#287987"/>
+<rect x="245.97" y="176" width="21.44" height="15" fill="#ad573b"/>
+<rect x="267.41" y="176" width="76.69" height="15" fill="#65789b"/>
+<rect x="344.10" y="176" width="0.00" height="15" fill="#d19c35"/>
+<rect x="344.10" y="176" width="9.59" height="15" fill="#677c4a"/>
+<text x="359.68" y="188">55.19 MB</text>
+<text x="18" y="217">patch_5_5 · B3 Temp</text>
+<rect x="228.00" y="205" width="70.25" height="15" fill="#287987"/>
+<rect x="298.25" y="205" width="0.00" height="15" fill="#ad573b"/>
+<rect x="298.25" y="205" width="3.58" height="15" fill="#65789b"/>
+<rect x="301.83" y="205" width="280.77" height="15" fill="#d19c35"/>
+<rect x="582.60" y="205" width="245.40" height="15" fill="#677c4a"/>
+<text x="834.00" y="217">263.48 MB</text>
+<text x="18" y="246">patch_5_5 · C FIFO</text>
+<rect x="228.00" y="234" width="70.25" height="15" fill="#287987"/>
+<rect x="298.25" y="234" width="95.79" height="15" fill="#ad573b"/>
+<rect x="394.05" y="234" width="334.80" height="15" fill="#65789b"/>
+<rect x="728.85" y="234" width="4.09" height="15" fill="#d19c35"/>
+<rect x="732.94" y="234" width="40.83" height="15" fill="#677c4a"/>
+<text x="779.77" y="246">239.67 MB</text>
+<text x="18" y="275">patch_1_2 · B3 Temp</text>
+<rect x="228.00" y="263" width="50.70" height="15" fill="#287987"/>
+<rect x="278.70" y="263" width="0.00" height="15" fill="#ad573b"/>
+<rect x="278.70" y="263" width="2.68" height="15" fill="#65789b"/>
+<rect x="281.38" y="263" width="145.38" height="15" fill="#d19c35"/>
+<rect x="426.76" y="263" width="161.91" height="15" fill="#677c4a"/>
+<text x="594.67" y="275">158.38 MB</text>
+<text x="18" y="304">patch_1_2 · C FIFO</text>
+<rect x="228.00" y="292" width="50.70" height="15" fill="#287987"/>
+<rect x="278.70" y="292" width="62.22" height="15" fill="#ad573b"/>
+<rect x="340.92" y="292" width="216.26" height="15" fill="#65789b"/>
+<rect x="557.19" y="292" width="0.52" height="15" fill="#d19c35"/>
+<rect x="557.70" y="292" width="26.90" height="15" fill="#677c4a"/>
+<text x="590.61" y="304">156.60 MB</text>
+</g></svg>

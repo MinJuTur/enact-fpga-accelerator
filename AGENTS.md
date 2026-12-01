@@ -21,7 +21,7 @@
 - 공식 공동 기록은 [Google Drive 실험 기록](https://docs.google.com/spreadsheets/d/1h_ajsqVRgZDUoHta6z5Ul9aXK-RNBIIt4lev2ZhBpJU/edit). 접근이 없으면 사용자 또는 ChatGPT가 제공한 명세를 사용하고 최신 상태를 추측하지 않는다. 팀원 문서/코드는 승인 없이 수정하지 않는다.
 - ENACT 논문: https://doi.org/10.1093/bioinformatics/btaf094 ; upstream: https://github.com/Sanofi-Public/enact-pipeline. 비교한 upstream commit 및 수정 사항은 명시한다.
 
-2026-11-30 기준 EXP-001~005는 patch_3_2 초기 분석/실험 및 Windows 로컬 재현 완료, EXP-010/011은 최종 재현성 검증 후 main 병합 완료, EXP-012는 명세 작성 완료·구현/실험 전이다. EXP-010 PR #2, EXP-011 PR #3(main 병합 기준 0ef039e). EXP-012 작업 브랜치는 exp/012-memory-traffic이며 해당 실험 README를 우선 읽는다. EXP-013~015는 예정. 팀원 EXP-006~009/016~018은 공동 기록을 참고하되 미통합 코드를 가정하지 않는다. 정밀도와 인터페이스의 최종 합의는 별도. 실제 Git 및 공동 기록 상태로 갱신하며 구현/실행 전 완료 처리하지 않는다.
+EXP-001~005는 patch_3_2 초기 분석/실험 및 Windows 로컬 재현 완료, EXP-010/011은 최종 재현성 검증 후 main 병합 완료 상태다. EXP-010 PR #2, EXP-011 PR #3(main 병합 기준 0ef039e). EXP-012는 실험·최종 재현성 검증 완료, GitHub 반영 검토 중이며 작업 브랜치는 exp/012-memory-traffic이다. [실험 안내](experiments/exp012/README.md)와 [결과](results/exp012/README.md)를 참고한다. EXP-013~015는 예정. 팀원 EXP-006~009/016~018은 공동 기록을 참고하되 미통합 코드를 가정하지 않는다. 정밀도와 인터페이스의 최종 합의는 별도. 실제 Git 및 공동 기록 상태로 갱신하며 구현/실행 전 완료 처리하지 않는다.
 
 ## 3. ChatGPT–Codex 협업 절차
 

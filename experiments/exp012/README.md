@@ -1,6 +1,36 @@
 # EXP-012: Memory traffic model validation and format-aware accounting
 
-상태: 명세 작성, 구현/측정 미실행. 기반 EXP-011 merge 0ef039e. AGENTS.md 준수. EXP-004/005 및 EXP-011 확장, EXP-013 비교 기반 구축.
+상태는 실험·최종 재현성 검증 완료, GitHub 반영 검토 중이다. EXP-011 병합 기준은 0ef039e이며 Phase 7 기준 HEAD는 38ef0939다. [결과 안내](../../results/exp012/README.md)
+
+## 최종 구현과 실행 범위
+
+EXP-012는 row·tile의 입력 재사용이 partial spill을 상쇄하는 예산, whole-cell과 key-slot의 트래픽, 순차 CSR 출력의 효과를 비교했다. PCIe H2D/D2H, kernel DRAM, 두 DMA 구간은 각각 집계한다.
+
+- **Legacy A/B0**는 EXP-004/005의 8 B/entry, whole-cell LRU, 연속 bin 재사용, terminal spill 재분류를 재현한다. A는 기존 실험, B0는 독립 재현이다. 최신 코드의 실제 검증은 patch_3_2의 28조건, finish=False다.
+- **Format-aware B**는 whole-cell LRU다. B1/B2는 synthetic ablation이고 B3는 명시적 출력 비용과 kernel DRAM을 집계한다. Temp와 cell ordinal 순서의 Ordered direct CSR 두 경로를 검증했다.
+- **Format-aware C**는 24 B key-slot의 FIFO/LRU와 contribution별 last를 사용한다. Host symbolic scatter에서 8 B contribution word, spill directory와 CSR 사전 적재 비용을 계상한다.
+- 기본은 Full 18,085 feature, F18/I11, packed 6 B X, linked X, finish=True, reserve 1,600 B다. 비교 예산은 64/128/256/512 KiB다. Cell-cached의 cache는 usable memory의 25%, 다른 기본 순서는 0%다. 다중 패치 실험은 64/512 KiB다.
+- 개발 패치는 patch_3_2, patch_3_5, patch_5_5, patch_1_2다. [EXP-011 선정 결과](../../results/exp011/all/selection.json)의 held-out 패치는 평가나 튜닝에 사용하지 않았다. Reference 1,089 feature는 회귀와 대표 민감도에 사용했다.
+- 독립 CSR support·정수값·overflow flag, 입력과 순서 해시, capacity peak와 전이 불변조건을 검증했다. Full F18 value는 patch_3_2의 세 대표 조건에서 검증했다. F18은 후보 정밀도다. 팀원 PE 및 EXP-018과의 수치 정책·비트 동일성은 미검증이다.
+- 순차 접근, compaction, slot 탐색 및 DRAM 주소·정렬은 논리 모델로 계상했다. 실제 FPGA 실행 시간·전력, BRAM 물리 배치, 랜덤 접근의 transaction amplification, port conflict는 측정하지 않았다.
+
+## 재현 진입점
+
+저장소 루트에서 기존 Windows Python 3.11.9 EXP-010 환경을 사용한다. [의존성](../exp010/requirements.txt)과 Phase 7 환경 기록을 참고한다. 모델 실행은 로컬의 ENACT H5·patch CSV 또는 legacy 샘플 CSV·NPZ를 사용하며 결과는 새 경로에 저장한다.
+
+    & $python -B -m experiments.exp012.run --stage B0 --data-root $sample --phase1 results/exp012/evidence/legacy-phase1 --output "$out/b0.json"
+    & $python -B -m experiments.exp012.run --stage B3 --data-root $dataRoot --patch patch_3_2 --schedule cell_cached --finalization ordered_direct_csr --budget-kib 64 --finish-early --output "$out/direct.json"
+    & $python -B -m experiments.exp012.run --stage C --data-root $dataRoot --patch patch_3_2 --schedule row --slot-policy fifo --budget-kib 64 --finish-early --value --output "$out/c-value.json"
+
+소형 근거에서 통합 분석과 SVG를 재생성한다. 이전 검토 ZIP, results/tmp, 원본 생물학 데이터가 필요 없다.
+
+    & $python -B -m experiments.exp012.phase6 --evidence results/exp012/evidence --output "$out/analysis"
+
+Phase 4–7의 역사적 배치 명령과 Phase 7 테스트 39개·실제 재실행 37개의 기록은 [재현성 기록](../../results/exp012/reproducibility/README.md)에 있다.
+
+## 최초 실험 명세
+
+아래는 구현 전 설계·후보를 보존한 기록이다. 실제 실행 범위는 위 최종 구현 설명과 결과 파일에 따른다.
 
 ## 1. 연구 질문
 제한된 FPGA 내부 메모리에서 bin 중심 row/tile 순서와 cell 중심 순서의 입력 재사용 이점이 partial spill/reload에 의해 상쇄되는지 확인한다. EXP-011의 11.2092%는 전체 패치의 4+2B input payload replay 대비 이상적 절감 상한이며 전체 DRAM/PCIe 절감률이 아니다. EXP-010의 CSV 병목과 별개로 희소 출력을 동일하게 비교한다. 실제 FPGA 시간/전력/BRAM 배치 측정 아님.

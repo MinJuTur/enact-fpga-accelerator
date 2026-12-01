@@ -1,0 +1,67 @@
+{
+  "files": {
+    "sha256": {
+      "bins": "d06f49d6aeb85deec980e804e9f20817702577153752cf9ff21a3abbd7492f25",
+      "cells": "1ea7de653d1cb55c4fc55b41612509cc123d8e1822744b74a87ef25734b57de8",
+      "reference": "a5acd9db6386d9ebd4fccd9ebf5b0575d3904ca77e7637ebea6e3c8ee39b504e",
+      "lookup": "1a7c75b03967b96afef8704edd1862dbebbd0a3e5506d704eb3dc207098479d6",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+    },
+    "exp011_match": true,
+    "manifest_sha256": "e5c5e420fb629ba75cd5b4f321ba46672504a0f075c4cb3c6cd7ed1dd72854e2",
+    "metadata_sha256": "9a4eb922beb8f164ca727f2abec0d17a7ccd6218b90953587fc4945a6218042c"
+  },
+  "exp011": {
+    "all": {
+      "input_metrics": {
+        "bins": 300334,
+        "cells": 8929,
+        "features": 18085,
+        "edges": 124307,
+        "input_nnz": 6576232,
+        "contributions": 3415553,
+        "zero_weight_edges": 0,
+        "unity_edges": 105923
+      },
+      "expected_float64_output_nnz": 2953600,
+      "metrics_sha256": "e0886f04ca14067e645b9173236d4ac8ad5db4aee1fb2ee66dc374a58d022927"
+    },
+    "reference": {
+      "input_metrics": {
+        "bins": 300334,
+        "cells": 8929,
+        "features": 1089,
+        "edges": 124307,
+        "input_nnz": 209103,
+        "contributions": 92769,
+        "zero_weight_edges": 0,
+        "unity_edges": 105923
+      },
+      "expected_float64_output_nnz": 50176,
+      "metrics_sha256": "e0886f04ca14067e645b9173236d4ac8ad5db4aee1fb2ee66dc374a58d022927"
+    }
+  },
+  "weights": {
+    "minimum": 2.8222425760484754e-09,
+    "maximum": 1.0,
+    "above_one": 0
+  },
+  "selection_sha256": "b8086c9c13fe9903ba7d735668bd05c57723012291700405802c250dab575008",
+  "bin_sharing": {
+    "linked_bins": 115057,
+    "shared_bins": 9142,
+    "shared_fraction_linked": 0.07945626950120376
+  },
+  "identities": {
+    "all": {
+      "bin_ids": "3c3f76f652eb429a0bcb894cc02429e08846d2268510f8924904f36eac5ac5e5",
+      "cell_ids": "d888f56a0781cbf35f3a92aef2e83ce5ed9d4c7d62a13fa88bd3285ac2bd123c",
+      "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+    },
+    "reference": {
+      "bin_ids": "3c3f76f652eb429a0bcb894cc02429e08846d2268510f8924904f36eac5ac5e5",
+      "cell_ids": "d888f56a0781cbf35f3a92aef2e83ce5ed9d4c7d62a13fa88bd3285ac2bd123c",
+      "feature_position_id_name": "2f5c0148e2cb14dd61a49956def12ffe4d9e79f8cd0a86b7e17c80be43725581"
+    }
+  }
+}

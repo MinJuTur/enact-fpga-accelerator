@@ -1,0 +1,453 @@
+{
+  "development": [
+    {
+      "patch": "patch_3_2",
+      "budget_kib": 64,
+      "models": {
+        "temp": {
+          "bytes": 123773492,
+          "ids": [
+            "P4-029"
+          ],
+          "orders": [
+            "tile64"
+          ]
+        },
+        "direct": {
+          "bytes": 62333446,
+          "ids": [
+            "P4-015"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "fifo": {
+          "bytes": 201566240,
+          "ids": [
+            "P4-008"
+          ],
+          "orders": [
+            "row"
+          ]
+        }
+      },
+      "winning_model": "direct"
+    },
+    {
+      "patch": "patch_3_2",
+      "budget_kib": 512,
+      "models": {
+        "temp": {
+          "bytes": 121329380,
+          "ids": [
+            "P4-017",
+            "P4-019",
+            "P4-061"
+          ],
+          "orders": [
+            "row",
+            "tile32",
+            "tile64"
+          ]
+        },
+        "direct": {
+          "bytes": 62246364,
+          "ids": [
+            "P4-025"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "fifo": {
+          "bytes": 201564728,
+          "ids": [
+            "P4-018"
+          ],
+          "orders": [
+            "row"
+          ]
+        }
+      },
+      "winning_model": "direct"
+    },
+    {
+      "patch": "patch_3_5",
+      "budget_kib": 64,
+      "models": {
+        "temp": {
+          "bytes": 33856622,
+          "ids": [
+            "P5-007"
+          ],
+          "orders": [
+            "tile64"
+          ]
+        },
+        "direct": {
+          "bytes": 17444148,
+          "ids": [
+            "P5-009"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "fifo": {
+          "bytes": 55191950,
+          "ids": [
+            "P5-005"
+          ],
+          "orders": [
+            "row"
+          ]
+        }
+      },
+      "winning_model": "direct"
+    },
+    {
+      "patch": "patch_3_5",
+      "budget_kib": 512,
+      "models": {
+        "temp": {
+          "bytes": 33615454,
+          "ids": [
+            "P5-010",
+            "P5-012",
+            "P5-013"
+          ],
+          "orders": [
+            "row",
+            "tile32",
+            "tile64"
+          ]
+        },
+        "direct": {
+          "bytes": 17395010,
+          "ids": [
+            "P5-015"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "fifo": {
+          "bytes": 55191950,
+          "ids": [
+            "P5-011"
+          ],
+          "orders": [
+            "row"
+          ]
+        }
+      },
+      "winning_model": "direct"
+    },
+    {
+      "patch": "patch_5_5",
+      "budget_kib": 64,
+      "models": {
+        "temp": {
+          "bytes": 142683238,
+          "ids": [
+            "P5-021"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "direct": {
+          "bytes": 70590534,
+          "ids": [
+            "P5-022"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "fifo": {
+          "bytes": 239666676,
+          "ids": [
+            "P5-018"
+          ],
+          "orders": [
+            "row"
+          ]
+        }
+      },
+      "winning_model": "direct"
+    },
+    {
+      "patch": "patch_5_5",
+      "budget_kib": 512,
+      "models": {
+        "temp": {
+          "bytes": 139115336,
+          "ids": [
+            "P5-023",
+            "P5-025",
+            "P5-026"
+          ],
+          "orders": [
+            "row",
+            "tile32",
+            "tile64"
+          ]
+        },
+        "direct": {
+          "bytes": 70535426,
+          "ids": [
+            "P5-028"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "fifo": {
+          "bytes": 234280716,
+          "ids": [
+            "P5-024"
+          ],
+          "orders": [
+            "row"
+          ]
+        }
+      },
+      "winning_model": "direct"
+    },
+    {
+      "patch": "patch_1_2",
+      "budget_kib": 64,
+      "models": {
+        "temp": {
+          "bytes": 95637862,
+          "ids": [
+            "P5-034"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "direct": {
+          "bytes": 47951670,
+          "ids": [
+            "P5-035"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "fifo": {
+          "bytes": 156599880,
+          "ids": [
+            "P5-031"
+          ],
+          "orders": [
+            "row"
+          ]
+        }
+      },
+      "winning_model": "direct"
+    },
+    {
+      "patch": "patch_1_2",
+      "budget_kib": 512,
+      "models": {
+        "temp": {
+          "bytes": 93936536,
+          "ids": [
+            "P5-036",
+            "P5-038",
+            "P5-039"
+          ],
+          "orders": [
+            "row",
+            "tile32",
+            "tile64"
+          ]
+        },
+        "direct": {
+          "bytes": 47887510,
+          "ids": [
+            "P5-041"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "fifo": {
+          "bytes": 155918400,
+          "ids": [
+            "P5-037"
+          ],
+          "orders": [
+            "row"
+          ]
+        }
+      },
+      "winning_model": "direct"
+    }
+  ],
+  "phase4_basic": [
+    {
+      "budget_kib": 64,
+      "models": {
+        "temp": {
+          "bytes": 123773492,
+          "ids": [
+            "P4-029"
+          ],
+          "orders": [
+            "tile64"
+          ]
+        },
+        "direct": {
+          "bytes": 62333446,
+          "ids": [
+            "P4-015"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "fifo": {
+          "bytes": 201564728,
+          "ids": [
+            "P4-028"
+          ],
+          "orders": [
+            "tile16"
+          ]
+        }
+      }
+    },
+    {
+      "budget_kib": 128,
+      "models": {
+        "temp": {
+          "bytes": 122067220,
+          "ids": [
+            "P4-037"
+          ],
+          "orders": [
+            "tile64"
+          ]
+        },
+        "direct": {
+          "bytes": 62321340,
+          "ids": [
+            "P4-043"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "fifo": {
+          "bytes": 201564728,
+          "ids": [
+            "P4-032",
+            "P4-034",
+            "P4-036",
+            "P4-038"
+          ],
+          "orders": [
+            "row",
+            "tile16",
+            "tile32",
+            "tile64"
+          ]
+        }
+      }
+    },
+    {
+      "budget_kib": 256,
+      "models": {
+        "temp": {
+          "bytes": 121329380,
+          "ids": [
+            "P4-045",
+            "P4-047",
+            "P4-049",
+            "P4-051"
+          ],
+          "orders": [
+            "row",
+            "tile16",
+            "tile32",
+            "tile64"
+          ]
+        },
+        "direct": {
+          "bytes": 62292564,
+          "ids": [
+            "P4-057"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "fifo": {
+          "bytes": 201564728,
+          "ids": [
+            "P4-046",
+            "P4-048",
+            "P4-050",
+            "P4-052"
+          ],
+          "orders": [
+            "row",
+            "tile16",
+            "tile32",
+            "tile64"
+          ]
+        }
+      }
+    },
+    {
+      "budget_kib": 512,
+      "models": {
+        "temp": {
+          "bytes": 121329380,
+          "ids": [
+            "P4-017",
+            "P4-019",
+            "P4-059",
+            "P4-061"
+          ],
+          "orders": [
+            "row",
+            "tile32",
+            "tile16",
+            "tile64"
+          ]
+        },
+        "direct": {
+          "bytes": 62246364,
+          "ids": [
+            "P4-025"
+          ],
+          "orders": [
+            "cell_cached"
+          ]
+        },
+        "fifo": {
+          "bytes": 201564728,
+          "ids": [
+            "P4-018",
+            "P4-020",
+            "P4-060",
+            "P4-062"
+          ],
+          "orders": [
+            "row",
+            "tile32",
+            "tile16",
+            "tile64"
+          ]
+        }
+      }
+    }
+  ],
+  "c_lru_scope": "Phase 4 sensitivity only: P4-074, patch_3_2 row 64 KiB"
+}

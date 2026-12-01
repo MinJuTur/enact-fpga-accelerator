@@ -1,0 +1,319 @@
+{
+  "case": {
+    "id": "015",
+    "group": "4B-core",
+    "model": "direct",
+    "order": "cell_cached",
+    "budget": 64,
+    "scope": "all",
+    "arithmetic": "support",
+    "mode": "F18",
+    "finish": true,
+    "cache": null,
+    "aligned": false,
+    "linked": true,
+    "staging": null,
+    "fifo": null,
+    "ablation": null,
+    "reason": ""
+  },
+  "configuration": {
+    "stage": "B3",
+    "capacity": {
+      "total": 65536,
+      "cache": 15984,
+      "accumulator": 47952,
+      "staging": 1024,
+      "fifo": 256,
+      "io": 128,
+      "control": 128,
+      "pe": 64
+    },
+    "layout": {
+      "mode": "F18",
+      "aligned_x": false,
+      "aligned_edges": false
+    },
+    "finish": true,
+    "linked": true,
+    "arithmetic": "support",
+    "legacy_widths": false,
+    "x_width": null,
+    "partial_width": null,
+    "output_width": null,
+    "ablation": null,
+    "finalization": "ordered_direct_csr"
+  },
+  "input": {
+    "shape": [
+      300206,
+      18085
+    ],
+    "identities": {
+      "bin_ids": "29c10205f4949c70770f949da159165ffdb55a8c059addc8aeb2fa056a437b57",
+      "cell_ids": "ece0f5399756e4e122593f150713383face0eb15e9c45b0ea41f418feb778b0d",
+      "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+    },
+    "canonical_csr_sha256": {
+      "indptr": "848bf697724e7ce4274f0e64f6daa1753885e6efb586c8440db1329bdd166aae",
+      "indices": "7be00e53a8c2edc1e8fbb1e73d898632312c993138112dd9ebcffbc59ace0d75",
+      "counts": "0cfb50cf826908eafc6934dc7d39c8db1a70e4dcf5b5ffe37d1f353064a9700e"
+    },
+    "edge_sha256": {
+      "bin": "496861f11282dd2144eb0c2b5db03c351aa56a6f0b80d1fc3760f2901ec8d2e2",
+      "cell": "9d22de15e8f7abe815a21ef1eff9d99030f13b7f10eb8c8f3c448b97337bb353",
+      "weight": "f13c6cb2c50753bf2a547a3a95ef0fd7211d60a76246629484cfe101562ab0be"
+    },
+    "schedule_sha256": {
+      "permutation": "c9b52749051a4b100c60399893b5f41d194333679773033d649846fc09addd81",
+      "last": "335f20abaf4ac4bdef95d1345791130d7cc7f8179fc69601826a8a08ef2ecfd0"
+    },
+    "raw_contributions": 4402740
+  },
+  "schedule_reused": true,
+  "oracle_reused": true,
+  "validation": {
+    "passed": true,
+    "canonical": true,
+    "arithmetic_mode": "support",
+    "output_nnz": 3837945,
+    "sha256": {
+      "indptr": "b86c121c6011c60888a06f557a28c856574d2fe2b527043a51022c655973c53a",
+      "indices": "2260014a25bf08beae9fe83b9f4a0dd641367c4b967599028c6b1b434a1950d4"
+    },
+    "support_mismatches": 0,
+    "value_mismatches": null,
+    "overflow_mismatches": null,
+    "max_abs_error": null,
+    "output_overflow_count": null,
+    "reference_statistics": {
+      "zero_weight": 0,
+      "quantized_zero": 0,
+      "exact_unity": 136398,
+      "rounded_unity": 0,
+      "active_contributions": 4402740,
+      "overflowed_keys": 0
+    },
+    "statistics_match": true,
+    "matches_exp011_float64_nnz": true
+  },
+  "result": {
+    "schema_version": 2,
+    "pcie": {
+      "h2d_x": 25512680,
+      "h2d_schedule": 2036860,
+      "d2h": 30798352
+    },
+    "dma_dram": {
+      "dma_preload": 27549540,
+      "dma_readback": 30798352
+    },
+    "accounted_kernel_bytes": 62333446,
+    "kernel_payload_bytes": 41756718,
+    "kernel_metadata_bytes": 20576728,
+    "events": {
+      "h2d_x": {
+        "count": 1,
+        "payload": 23677512,
+        "metadata": 1835168,
+        "entries": 3946252
+      },
+      "h2d_schedule": {
+        "count": 1,
+        "payload": 0,
+        "metadata": 2036860,
+        "entries": 0
+      },
+      "dma_preload": {
+        "count": 1,
+        "payload": 23677512,
+        "metadata": 3872028,
+        "entries": 0
+      },
+      "kernel_header": {
+        "count": 1,
+        "payload": 0,
+        "metadata": 64,
+        "entries": 0
+      },
+      "index_init": {
+        "count": 11840,
+        "payload": 0,
+        "metadata": 189440,
+        "entries": 0
+      },
+      "schedule_read": {
+        "count": 169733,
+        "payload": 0,
+        "metadata": 2036796,
+        "entries": 0
+      },
+      "x_pointer_read": {
+        "count": 169651,
+        "payload": 0,
+        "metadata": 2714416,
+        "entries": 0
+      },
+      "cache_fill": {
+        "count": 168475,
+        "payload": 0,
+        "metadata": 0,
+        "entries": 0
+      },
+      "input_read": {
+        "count": 169651,
+        "payload": 26404938,
+        "metadata": 0,
+        "entries": 4400823
+      },
+      "index_read": {
+        "count": 11840,
+        "payload": 0,
+        "metadata": 189440,
+        "entries": 0
+      },
+      "final_write": {
+        "count": 11840,
+        "payload": 15351780,
+        "metadata": 15446572,
+        "entries": 3837945
+      },
+      "cell_finalized": {
+        "count": 11840,
+        "payload": 0,
+        "metadata": 0,
+        "entries": 0
+      },
+      "cache_evict": {
+        "count": 168389,
+        "payload": 0,
+        "metadata": 0,
+        "entries": 0
+      },
+      "streamed_edge": {
+        "count": 118,
+        "payload": 0,
+        "metadata": 0,
+        "entries": 0
+      },
+      "cache_hit": {
+        "count": 81,
+        "payload": 0,
+        "metadata": 0,
+        "entries": 0
+      },
+      "adjacent_hit": {
+        "count": 1,
+        "payload": 0,
+        "metadata": 0,
+        "entries": 0
+      },
+      "d2h": {
+        "count": 1,
+        "payload": 15351780,
+        "metadata": 15446572,
+        "entries": 3837945
+      },
+      "dma_readback": {
+        "count": 1,
+        "payload": 15351780,
+        "metadata": 15446572,
+        "entries": 3837945
+      }
+    },
+    "trace": null,
+    "kernel_dram_total_bytes": 62333446,
+    "status": "ok",
+    "capacity": {
+      "total": 65536,
+      "cache": 15984,
+      "accumulator": 47952,
+      "staging": 1024,
+      "fifo": 256,
+      "io": 128,
+      "control": 128,
+      "pe": 64
+    },
+    "peak": {
+      "cache": 15984,
+      "resident": 13990,
+      "reserved": 24,
+      "staging": 1020,
+      "fifo": 16,
+      "io": 16,
+      "control": 128,
+      "pe": 0,
+      "accumulator": 13990,
+      "total": 30247
+    },
+    "capacity_checks": 9427021,
+    "occupancy_trace": null,
+    "live": {
+      "resident": 0,
+      "spilled": 0,
+      "temporary": 0
+    },
+    "address_regions": {
+      "index": 27549544,
+      "spill": 27738984,
+      "temp": 24586067288,
+      "output": 26299173208,
+      "pointers": 26299173272,
+      "indices": 26299268000,
+      "values": 27155773600,
+      "end": 28012279200
+    },
+    "dram_high_water": {
+      "spill": 0,
+      "temp": 0
+    },
+    "dram_capacity": {
+      "reserved_address_span_bytes": 28012279200,
+      "append_high_water_bytes": {
+        "spill": 0,
+        "temp": 0
+      },
+      "live_bytes_at_end": {
+        "input": 27549540,
+        "index": 189440,
+        "spill": 0,
+        "temp": 0,
+        "output": 30798352
+      },
+      "live_peak_bytes": {
+        "input": 27549540,
+        "index": 189440,
+        "spill": 0,
+        "temp": 0,
+        "output": 30798352,
+        "total": 58537332
+      },
+      "compact_region_footprint_bytes": 58537340,
+      "reserved_minus_compact_footprint_bytes": 27953741860,
+      "input_bytes": 27549540,
+      "index_bytes": 189440,
+      "final_csr_bytes": 30798352,
+      "compact_csr_alignment_bytes": 4,
+      "peak_rows": {
+        "resident": 1,
+        "spilled": 0,
+        "temporary": 0
+      }
+    },
+    "spill_reload": {
+      "spilled_unique_rows": 0,
+      "read_back_unique_rows": 0,
+      "spill_events": 0,
+      "read_back_events": 0
+    },
+    "arithmetic_statistics": {
+      "zero_weight": 0,
+      "quantized_zero": 0,
+      "exact_unity": 136398,
+      "rounded_unity": 0,
+      "active_contributions": 4402740,
+      "overflowed_keys": 0
+    }
+  },
+  "status": "ok"
+}
