@@ -1,6 +1,6 @@
 # EXP-001–005 재현 안내
 
-EXP-012의 최종 재현성 검증과 소형 근거는 [EXP-012 실험 안내](exp012/README.md)와 [결과 안내](../results/exp012/README.md)에 있다. 최신 코드의 legacy B0 재실행 범위는 patch_3_2의 28개 조건이다.
+EXP-012는 PR #6 main 병합(667af4f)까지 완료했다. 최종 재현성 검증과 소형 근거는 [EXP-012 실험 안내](exp012/README.md)와 [결과 안내](../results/exp012/README.md)에 있다. 최신 코드의 legacy B0 재실행 범위는 patch_3_2의 28개 조건이다.
 
 2026-11-30 갱신: 아래 초기 Linux 재현 수치와 가정은 원래 기록으로 보존한다. 이후 [PR #1](https://github.com/MinJuTur/enact-fpga-accelerator/pull/1#issuecomment-7240983805)에서 patch_3_2 Windows 로컬 재현을 완료했고, 공동 기록에는 EXP-001~005 초기 분석/실험 완료로 등록되어 있다. EXP-010/011에서 실제 H5 입력 추출 및 집계 검증을 완료했다. EXP-004/005 legacy 모델 자체의 다중 패치 및 finish-early 실험은 EXP-012에서 검증할 대상이다.
 

@@ -1,6 +1,6 @@
 # EXP-012 결과와 재현 근거
 
-실험·최종 재현성 검증 완료, GitHub 반영 검토 중이다. **125개 완료 기록과 120개 고유 설정**을 보존한다. 완료 기록 중 **121개**는 명시적 kernel ledger이고 **4개**는 B1/B2 합성 계상이다. Phase 5가 인용한 Phase 4 support 13개와 Phase 7 재실행 37개는 새로운 연구 설정으로 집계하지 않았다.
+실험·최종 재현성 검증 완료, [PR #6](https://github.com/MinJuTur/enact-fpga-accelerator/pull/6) main 병합 완료(667af4f)이다. **125개 완료 기록과 120개 고유 설정**을 보존한다. 완료 기록 중 **121개**는 명시적 kernel ledger이고 **4개**는 B1/B2 합성 계상이다. Phase 5가 인용한 Phase 4 support 13개와 Phase 7 재실행 37개는 새로운 연구 설정으로 집계하지 않았다.
 
 | 근거 | 위치 |
 | --- | --- |

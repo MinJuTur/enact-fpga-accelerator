@@ -1,6 +1,6 @@
 # EXP-012: Memory traffic model validation and format-aware accounting
 
-상태는 실험·최종 재현성 검증 완료, GitHub 반영 검토 중이다. EXP-011 병합 기준은 0ef039e이며 Phase 7 기준 HEAD는 38ef0939다. [결과 안내](../../results/exp012/README.md)
+상태는 실험·최종 재현성 검증 완료, [PR #6](https://github.com/MinJuTur/enact-fpga-accelerator/pull/6) main 병합 완료(667af4f)이다. EXP-011 병합 기준은 0ef039e이며 Phase 7 기준 HEAD는 38ef0939다. [결과 안내](../../results/exp012/README.md)
 
 ## 최종 구현과 실행 범위
 
