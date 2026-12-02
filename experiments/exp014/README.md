@@ -8,6 +8,8 @@ Phase 3의 X1/X3 및 S1/S2/S3 wire 규약과 검증 조건은 [Phase 3 명세](p
 
 Phase 4의 전체 개발 비교·동일 총예산 검증·기본 형식 선정은 [Phase 4 명세](phase4.md)와 [Phase 4 보고서](../../results/exp014/phase4/README.md)에 있다. 보류 평가는 [고정 프로토콜](evaluation-protocol.json)을 따른다.
 
+Phase 5의 보류 평가 절차, 실행 범위와 검증 보완은 [Phase 5 명세](phase5.md)에 있고, 조건별 결과와 다음 감사 근거는 [Phase 5 보고서](../../results/exp014/phase5/README.md)에 있다.
+
 ## 연구 질문과 가설
 
 이미 양자화된 입력을 무손실로 표현하면서 B3의 순서와 정수 출력을 보존하고, 메타데이터와 복원 비용을 포함한 경계별 바이트를 줄일 수 있는가? Exact/rounded unity의 빈도 및 cell ordinal의 연속성이 schedule 절감의 근거다. X는 H2D와 kernel 읽기에서 더 큰 비중을 차지하므로 행 단위 압축의 잠재량도 확인한다. 바이트 순절감이 없거나 복원 자원·host 비용이 이득을 상쇄하면 기준 형식 A를 유지한다.
