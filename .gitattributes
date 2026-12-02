@@ -1,0 +1,18 @@
+# Preserve Phase 1–7 evidence, protocol, source and local hash snapshots byte-for-byte.
+/experiments/exp013/** -text
+/results/exp013/** -text
+
+# Reproduce the checkout bytes recorded by EXP-013 without changing existing blobs.
+/experiments/exp012/*.py text eol=lf
+/experiments/exp012/formats.json text eol=lf
+/experiments/exp012/phase2-formats.json text eol=lf
+/src/memory_model.py text eol=crlf
+/src/enact_data.py text eol=crlf
+# These four historical hashes require mixed line endings. Restore the one
+# recorded CRLF line with the scoped EXP-013 evidence tool after checkout.
+/src/extract_counts.py text eol=lf
+/experiments/exp010/assignment.py text eol=lf
+/experiments/exp010/validation.py text eol=lf
+/experiments/exp011/inputs.py text eol=lf
+/results/exp011/all/selection.json text eol=crlf
+/results/exp011/all/patch_metrics.csv text eol=crlf

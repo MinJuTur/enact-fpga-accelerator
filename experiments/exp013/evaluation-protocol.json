@@ -1,0 +1,542 @@
+{
+  "schema_version": 1,
+  "experiment": "EXP-013",
+  "phase": 5,
+  "execution_phase": 6,
+  "status": "frozen_before_held_out_execution",
+  "development_git_base_head": "21545031ba896d3aba25edb445950bf12387db37",
+  "selection_source": {
+    "path": "experiments/exp013/selection.json",
+    "sha256": "0c528e033daf65411d73035ca7e71c492f8b12bf0a058b5d556198b933f7f851",
+    "original_exp011": "results/exp011/all/selection.json",
+    "additional_patch": "patch_2_4"
+  },
+  "development_audit": {
+    "path": "experiments/exp013/development-audit.json",
+    "sha256": "55a9b2eac27a1e44270dd1794b46354e195df72d1c20ac9ea83cfa48037c2812"
+  },
+  "selected_final_schedule": "B3 Ordered direct Cell-cached",
+  "evaluation_patches": [
+    "patch_6_0",
+    "patch_4_5",
+    "patch_5_0",
+    "patch_1_3",
+    "patch_2_4"
+  ],
+  "budget_kib": [
+    64,
+    512
+  ],
+  "policies": [
+    "cell_cached",
+    "fixed8",
+    "fixed16",
+    "shared_count",
+    "shared_bytes"
+  ],
+  "policy_rationale": {
+    "cell_cached": "Selected development baseline",
+    "fixed8": "Best grouped case at patch_5_5 / 64 KiB",
+    "fixed16": "Best grouped case in the other seven development patch-budget combinations",
+    "shared_count": "Tests locality from the number of shared bins",
+    "shared_bytes": "Tests weighting shared bins by expected X payload plus pointer bytes"
+  },
+  "configuration": {
+    "scope": "all",
+    "features": 18085,
+    "count_dtype": "u16",
+    "layout": "F18",
+    "fraction_bits": 18,
+    "integer_bits": 11,
+    "quantization": "nearest-even; unity bypass; saturation and sticky overflow; skip zero contribution",
+    "packed_x": true,
+    "x_entry_bytes": 6,
+    "aligned_edges": false,
+    "linked_x": true,
+    "finish_early": true,
+    "cache_fraction": "1/4",
+    "lookahead": 32,
+    "max_group": 16,
+    "cold_cache_per_policy": true,
+    "cache_and_staging_persist_across_groups": true,
+    "seed": null,
+    "output": "Canonical CSR in original cell ordinal and feature index order",
+    "group_output_paths": [
+      "group_ordered",
+      "group_temp_then_csr"
+    ],
+    "capacity_bytes": {
+      "64": {
+        "total": 65536,
+        "cache": 15984,
+        "accumulator": 47952,
+        "staging": 1024,
+        "fifo": 256,
+        "io": 128,
+        "control": 128,
+        "pe": 64
+      },
+      "512": {
+        "total": 524288,
+        "cache": 130672,
+        "accumulator": 392016,
+        "staging": 1024,
+        "fifo": 256,
+        "io": 128,
+        "control": 128,
+        "pe": 64
+      }
+    }
+  },
+  "environment": {
+    "python": "3.11.9",
+    "threadpool_limit": 1,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "support_count": 50,
+  "support_conditions": [
+    {
+      "id": "patch_6_0-support-64-cell_cached",
+      "patch": "patch_6_0",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "cell_cached"
+    },
+    {
+      "id": "patch_6_0-support-64-fixed8",
+      "patch": "patch_6_0",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "fixed8"
+    },
+    {
+      "id": "patch_6_0-support-64-fixed16",
+      "patch": "patch_6_0",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "fixed16"
+    },
+    {
+      "id": "patch_6_0-support-64-shared_count",
+      "patch": "patch_6_0",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "shared_count"
+    },
+    {
+      "id": "patch_6_0-support-64-shared_bytes",
+      "patch": "patch_6_0",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "shared_bytes"
+    },
+    {
+      "id": "patch_6_0-support-512-cell_cached",
+      "patch": "patch_6_0",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "cell_cached"
+    },
+    {
+      "id": "patch_6_0-support-512-fixed8",
+      "patch": "patch_6_0",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "fixed8"
+    },
+    {
+      "id": "patch_6_0-support-512-fixed16",
+      "patch": "patch_6_0",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "fixed16"
+    },
+    {
+      "id": "patch_6_0-support-512-shared_count",
+      "patch": "patch_6_0",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "shared_count"
+    },
+    {
+      "id": "patch_6_0-support-512-shared_bytes",
+      "patch": "patch_6_0",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "shared_bytes"
+    },
+    {
+      "id": "patch_4_5-support-64-cell_cached",
+      "patch": "patch_4_5",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "cell_cached"
+    },
+    {
+      "id": "patch_4_5-support-64-fixed8",
+      "patch": "patch_4_5",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "fixed8"
+    },
+    {
+      "id": "patch_4_5-support-64-fixed16",
+      "patch": "patch_4_5",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "fixed16"
+    },
+    {
+      "id": "patch_4_5-support-64-shared_count",
+      "patch": "patch_4_5",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "shared_count"
+    },
+    {
+      "id": "patch_4_5-support-64-shared_bytes",
+      "patch": "patch_4_5",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "shared_bytes"
+    },
+    {
+      "id": "patch_4_5-support-512-cell_cached",
+      "patch": "patch_4_5",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "cell_cached"
+    },
+    {
+      "id": "patch_4_5-support-512-fixed8",
+      "patch": "patch_4_5",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "fixed8"
+    },
+    {
+      "id": "patch_4_5-support-512-fixed16",
+      "patch": "patch_4_5",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "fixed16"
+    },
+    {
+      "id": "patch_4_5-support-512-shared_count",
+      "patch": "patch_4_5",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "shared_count"
+    },
+    {
+      "id": "patch_4_5-support-512-shared_bytes",
+      "patch": "patch_4_5",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "shared_bytes"
+    },
+    {
+      "id": "patch_5_0-support-64-cell_cached",
+      "patch": "patch_5_0",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "cell_cached"
+    },
+    {
+      "id": "patch_5_0-support-64-fixed8",
+      "patch": "patch_5_0",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "fixed8"
+    },
+    {
+      "id": "patch_5_0-support-64-fixed16",
+      "patch": "patch_5_0",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "fixed16"
+    },
+    {
+      "id": "patch_5_0-support-64-shared_count",
+      "patch": "patch_5_0",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "shared_count"
+    },
+    {
+      "id": "patch_5_0-support-64-shared_bytes",
+      "patch": "patch_5_0",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "shared_bytes"
+    },
+    {
+      "id": "patch_5_0-support-512-cell_cached",
+      "patch": "patch_5_0",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "cell_cached"
+    },
+    {
+      "id": "patch_5_0-support-512-fixed8",
+      "patch": "patch_5_0",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "fixed8"
+    },
+    {
+      "id": "patch_5_0-support-512-fixed16",
+      "patch": "patch_5_0",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "fixed16"
+    },
+    {
+      "id": "patch_5_0-support-512-shared_count",
+      "patch": "patch_5_0",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "shared_count"
+    },
+    {
+      "id": "patch_5_0-support-512-shared_bytes",
+      "patch": "patch_5_0",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "shared_bytes"
+    },
+    {
+      "id": "patch_1_3-support-64-cell_cached",
+      "patch": "patch_1_3",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "cell_cached"
+    },
+    {
+      "id": "patch_1_3-support-64-fixed8",
+      "patch": "patch_1_3",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "fixed8"
+    },
+    {
+      "id": "patch_1_3-support-64-fixed16",
+      "patch": "patch_1_3",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "fixed16"
+    },
+    {
+      "id": "patch_1_3-support-64-shared_count",
+      "patch": "patch_1_3",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "shared_count"
+    },
+    {
+      "id": "patch_1_3-support-64-shared_bytes",
+      "patch": "patch_1_3",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "shared_bytes"
+    },
+    {
+      "id": "patch_1_3-support-512-cell_cached",
+      "patch": "patch_1_3",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "cell_cached"
+    },
+    {
+      "id": "patch_1_3-support-512-fixed8",
+      "patch": "patch_1_3",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "fixed8"
+    },
+    {
+      "id": "patch_1_3-support-512-fixed16",
+      "patch": "patch_1_3",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "fixed16"
+    },
+    {
+      "id": "patch_1_3-support-512-shared_count",
+      "patch": "patch_1_3",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "shared_count"
+    },
+    {
+      "id": "patch_1_3-support-512-shared_bytes",
+      "patch": "patch_1_3",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "shared_bytes"
+    },
+    {
+      "id": "patch_2_4-support-64-cell_cached",
+      "patch": "patch_2_4",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "cell_cached"
+    },
+    {
+      "id": "patch_2_4-support-64-fixed8",
+      "patch": "patch_2_4",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "fixed8"
+    },
+    {
+      "id": "patch_2_4-support-64-fixed16",
+      "patch": "patch_2_4",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "fixed16"
+    },
+    {
+      "id": "patch_2_4-support-64-shared_count",
+      "patch": "patch_2_4",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "shared_count"
+    },
+    {
+      "id": "patch_2_4-support-64-shared_bytes",
+      "patch": "patch_2_4",
+      "arithmetic": "support",
+      "budget_kib": 64,
+      "policy": "shared_bytes"
+    },
+    {
+      "id": "patch_2_4-support-512-cell_cached",
+      "patch": "patch_2_4",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "cell_cached"
+    },
+    {
+      "id": "patch_2_4-support-512-fixed8",
+      "patch": "patch_2_4",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "fixed8"
+    },
+    {
+      "id": "patch_2_4-support-512-fixed16",
+      "patch": "patch_2_4",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "fixed16"
+    },
+    {
+      "id": "patch_2_4-support-512-shared_count",
+      "patch": "patch_2_4",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "shared_count"
+    },
+    {
+      "id": "patch_2_4-support-512-shared_bytes",
+      "patch": "patch_2_4",
+      "arithmetic": "support",
+      "budget_kib": 512,
+      "policy": "shared_bytes"
+    }
+  ],
+  "metric": {
+    "primary": "kernel_dram_total_bytes",
+    "gain": "B3 kernel DRAM bytes minus candidate kernel DRAM bytes",
+    "gain_pct": "100 * gain / B3 kernel DRAM bytes at same patch, budget and arithmetic",
+    "separate_boundaries": [
+      "PCIe H2D/D2H",
+      "DMA preload/readback",
+      "host stage time and sampled RSS"
+    ],
+    "scope": "Logical traffic only. No measured FPGA latency or energy."
+  },
+  "validation": {
+    "input": "Match EXP-011 input fingerprints, canonical dimensions/identities and raw contributions",
+    "support": "Require independent CSR indptr/indices, EXP-011 full support nnz, complete edge permutation and active contribution count",
+    "integer": "Require independent F18 CSR indptr/indices/integer values/sticky overflow flags; report value nnz and support minus value nnz",
+    "feasibility": "Zero capacity violations, accumulator within partition, no live state after drain; report infeasible cases with reason",
+    "integrity": "Reconcile detailed kernel ledger with total, keep PCIe/DMA outside kernel total, retain hashes and configurations"
+  },
+  "value_selection": {
+    "initial_expected_conditions": 10,
+    "representative": "For each patch choose the feasible validated grouped condition with lowest observed delta (candidate minus B3) across both budgets. Run it and B3 at the same budget.",
+    "tie_break": [
+      "lower budget KiB",
+      "earlier policy in frozen order"
+    ],
+    "if_no_feasible_group": "Run B3 at 64 KiB and record missing representative group.",
+    "extension": "Run F18 value for every validated support winner and its matching B3, deduplicating patch-budget-policy pairs.",
+    "compare_within_arithmetic": true,
+    "report_quantization_nnz_delta_separately": true
+  },
+  "decision_rules": [
+    "Support a B3 default if B3 is minimum or tied for minimum on every patch-budget with a complete valid comparison.",
+    "For every apparent group win independently check correctness, full ledger and capacity, then rerun the same candidate and B3 with fresh model/cache state and unchanged input/configuration.",
+    "A reproducible positive support-model gain is recorded as a counterexample or applicability limit. Report F18 value validation and its own traffic comparison separately, including any reversal.",
+    "Preserve infeasible cases and failures. Never infer a winner for a missing or invalid B3 baseline, and label incomplete comparisons.",
+    "Freeze patch set, policies, budgets, lookahead and max group before execution. Do not add or tune thresholds; exploratory redesign is a separate follow-up."
+  ],
+  "execution": {
+    "entrypoint": "python -B -m experiments.exp013.run",
+    "support_args": [
+      "--data-root",
+      "<human_colorectal>",
+      "--patch",
+      "<frozen_patch>",
+      "--output",
+      "<new-json>",
+      "--policies",
+      "cell_cached",
+      "fixed8",
+      "fixed16",
+      "shared_count",
+      "shared_bytes",
+      "--budget-kib",
+      "64",
+      "512",
+      "--arithmetic",
+      "support",
+      "--lookahead",
+      "32",
+      "--max-group",
+      "16"
+    ],
+    "value_args": [
+      "--data-root",
+      "<human_colorectal>",
+      "--patch",
+      "<frozen_patch>",
+      "--output",
+      "<new-json>",
+      "--policies",
+      "cell_cached",
+      "<selected_group>",
+      "--budget-kib",
+      "<matched_budget>",
+      "--arithmetic",
+      "value",
+      "--lookahead",
+      "32",
+      "--max-group",
+      "16"
+    ],
+    "notes": "Execute one support command per patch, then value per selected patch/budget. Use new distinct paths for confirmation runs."
+  },
+  "limitations": [
+    "Conservative spill-free capacity upper bound",
+    "Group accumulator spill/reload unimplemented",
+    "Per-group B3 switching unimplemented",
+    "No inference about unrestricted grouping or other tissues"
+  ]
+}

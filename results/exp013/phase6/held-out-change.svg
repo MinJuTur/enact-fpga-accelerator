@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 585" width="970" height="585">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="14" fill="#172437">
+<text x="20" y="32" font-weight="700" font-size="22">Held-out kernel DRAM change vs B3</text>
+<text x="20" y="57">Full support • increase is positive • color intensity saturates at ±10%</text>
+<text x="270" y="91" text-anchor="middle">fixed8</text>
+<text x="450" y="91" text-anchor="middle">fixed16</text>
+<text x="630" y="91" text-anchor="middle">shared_count</text>
+<text x="810" y="91" text-anchor="middle">shared_bytes</text>
+<text x="20" y="132">patch_6_0 · 64 KiB</text>
+<rect x="185" y="105" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="185" y="105" width="170" height="40" rx="4" fill="#c45743" opacity="0.000"/>
+<text x="270" y="130" text-anchor="middle">infeasible</text>
+<rect x="365" y="105" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="365" y="105" width="170" height="40" rx="4" fill="#c45743" opacity="0.000"/>
+<text x="450" y="130" text-anchor="middle">infeasible</text>
+<rect x="545" y="105" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="545" y="105" width="170" height="40" rx="4" fill="#c45743" opacity="0.000"/>
+<text x="630" y="130" text-anchor="middle">infeasible</text>
+<rect x="725" y="105" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="725" y="105" width="170" height="40" rx="4" fill="#c45743" opacity="0.000"/>
+<text x="810" y="130" text-anchor="middle">infeasible</text>
+<text x="20" y="178">patch_6_0 · 512 KiB</text>
+<rect x="185" y="151" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="185" y="151" width="170" height="40" rx="4" fill="#c45743" opacity="0.132"/>
+<text x="270" y="176" text-anchor="middle">+0.2271%</text>
+<rect x="365" y="151" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="365" y="151" width="170" height="40" rx="4" fill="#c45743" opacity="0.145"/>
+<text x="450" y="176" text-anchor="middle">+0.4688%</text>
+<rect x="545" y="151" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="545" y="151" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="630" y="176" text-anchor="middle">+102.4260%</text>
+<rect x="725" y="151" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="725" y="151" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="810" y="176" text-anchor="middle">+102.4260%</text>
+<text x="20" y="224">patch_4_5 · 64 KiB</text>
+<rect x="185" y="197" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="185" y="197" width="170" height="40" rx="4" fill="#c45743" opacity="0.127"/>
+<text x="270" y="222" text-anchor="middle">+0.1257%</text>
+<rect x="365" y="197" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="365" y="197" width="170" height="40" rx="4" fill="#c45743" opacity="0.126"/>
+<text x="450" y="222" text-anchor="middle">+0.1148%</text>
+<rect x="545" y="197" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="545" y="197" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="630" y="222" text-anchor="middle">+99.4074%</text>
+<rect x="725" y="197" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="725" y="197" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="810" y="222" text-anchor="middle">+99.4074%</text>
+<text x="20" y="270">patch_4_5 · 512 KiB</text>
+<rect x="185" y="243" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="185" y="243" width="170" height="40" rx="4" fill="#c45743" opacity="0.127"/>
+<text x="270" y="268" text-anchor="middle">+0.1376%</text>
+<rect x="365" y="243" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="365" y="243" width="170" height="40" rx="4" fill="#c45743" opacity="0.126"/>
+<text x="450" y="268" text-anchor="middle">+0.1203%</text>
+<rect x="545" y="243" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="545" y="243" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="630" y="268" text-anchor="middle">+99.8055%</text>
+<rect x="725" y="243" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="725" y="243" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="810" y="268" text-anchor="middle">+99.8055%</text>
+<text x="20" y="316">patch_5_0 · 64 KiB</text>
+<rect x="185" y="289" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="185" y="289" width="170" height="40" rx="4" fill="#c45743" opacity="0.000"/>
+<text x="270" y="314" text-anchor="middle">infeasible</text>
+<rect x="365" y="289" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="365" y="289" width="170" height="40" rx="4" fill="#c45743" opacity="0.000"/>
+<text x="450" y="314" text-anchor="middle">infeasible</text>
+<rect x="545" y="289" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="545" y="289" width="170" height="40" rx="4" fill="#c45743" opacity="0.000"/>
+<text x="630" y="314" text-anchor="middle">infeasible</text>
+<rect x="725" y="289" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="725" y="289" width="170" height="40" rx="4" fill="#c45743" opacity="0.000"/>
+<text x="810" y="314" text-anchor="middle">infeasible</text>
+<text x="20" y="362">patch_5_0 · 512 KiB</text>
+<rect x="185" y="335" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="185" y="335" width="170" height="40" rx="4" fill="#c45743" opacity="0.124"/>
+<text x="270" y="360" text-anchor="middle">+0.0656%</text>
+<rect x="365" y="335" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="365" y="335" width="170" height="40" rx="4" fill="#c45743" opacity="0.123"/>
+<text x="450" y="360" text-anchor="middle">+0.0498%</text>
+<rect x="545" y="335" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="545" y="335" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="630" y="360" text-anchor="middle">+102.3477%</text>
+<rect x="725" y="335" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="725" y="335" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="810" y="360" text-anchor="middle">+102.3477%</text>
+<text x="20" y="408">patch_1_3 · 64 KiB</text>
+<rect x="185" y="381" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="185" y="381" width="170" height="40" rx="4" fill="#c45743" opacity="0.124"/>
+<text x="270" y="406" text-anchor="middle">+0.0686%</text>
+<rect x="365" y="381" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="365" y="381" width="170" height="40" rx="4" fill="#c45743" opacity="0.123"/>
+<text x="450" y="406" text-anchor="middle">+0.0608%</text>
+<rect x="545" y="381" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="545" y="381" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="630" y="406" text-anchor="middle">+101.5173%</text>
+<rect x="725" y="381" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="725" y="381" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="810" y="406" text-anchor="middle">+101.5173%</text>
+<text x="20" y="454">patch_1_3 · 512 KiB</text>
+<rect x="185" y="427" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="185" y="427" width="170" height="40" rx="4" fill="#c45743" opacity="0.124"/>
+<text x="270" y="452" text-anchor="middle">+0.0660%</text>
+<rect x="365" y="427" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="365" y="427" width="170" height="40" rx="4" fill="#c45743" opacity="0.123"/>
+<text x="450" y="452" text-anchor="middle">+0.0544%</text>
+<rect x="545" y="427" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="545" y="427" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="630" y="452" text-anchor="middle">+101.7317%</text>
+<rect x="725" y="427" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="725" y="427" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="810" y="452" text-anchor="middle">+101.7317%</text>
+<text x="20" y="500">patch_2_4 · 64 KiB</text>
+<rect x="185" y="473" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="185" y="473" width="170" height="40" rx="4" fill="#c45743" opacity="0.131"/>
+<text x="270" y="498" text-anchor="middle">+0.2022%</text>
+<rect x="365" y="473" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="365" y="473" width="170" height="40" rx="4" fill="#c45743" opacity="0.129"/>
+<text x="450" y="498" text-anchor="middle">+0.1706%</text>
+<rect x="545" y="473" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="545" y="473" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="630" y="498" text-anchor="middle">+95.8295%</text>
+<rect x="725" y="473" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="725" y="473" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="810" y="498" text-anchor="middle">+95.8295%</text>
+<text x="20" y="546">patch_2_4 · 512 KiB</text>
+<rect x="185" y="519" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="185" y="519" width="170" height="40" rx="4" fill="#c45743" opacity="0.130"/>
+<text x="270" y="544" text-anchor="middle">+0.1917%</text>
+<rect x="365" y="519" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="365" y="519" width="170" height="40" rx="4" fill="#c45743" opacity="0.129"/>
+<text x="450" y="544" text-anchor="middle">+0.1670%</text>
+<rect x="545" y="519" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="545" y="519" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="630" y="544" text-anchor="middle">+96.3131%</text>
+<rect x="725" y="519" width="170" height="40" rx="4" fill="#edf1f5"/>
+<rect x="725" y="519" width="170" height="40" rx="4" fill="#c45743" opacity="0.660"/>
+<text x="810" y="544" text-anchor="middle">+96.3131%</text>
+</g></svg>

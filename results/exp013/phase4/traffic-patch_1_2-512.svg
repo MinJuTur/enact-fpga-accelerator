@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="435" viewBox="0 0 920 435">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#152333" font-size="12">
+<text x="18" y="25" font-size="19" font-weight="700">patch_1_2 at 512 KiB</text>
+<text x="18" y="45">Full support | Row/Tile32: 0% cache | Other policies: 25% cache</text>
+<rect x="18" y="61" width="11" height="11" fill="#287987"/>
+<text x="34" y="71">X read</text>
+<rect x="202" y="61" width="11" height="11" fill="#ad573b"/>
+<text x="218" y="71">Schedule + directory</text>
+<rect x="386" y="61" width="11" height="11" fill="#65789b"/>
+<text x="402" y="71">Partial</text>
+<rect x="570" y="61" width="11" height="11" fill="#d19c35"/>
+<text x="586" y="71">Temporary CSR</text>
+<rect x="754" y="61" width="11" height="11" fill="#677c4a"/>
+<text x="770" y="71">Final CSR</text>
+<text x="18" y="101">row</text>
+<rect x="228.00" y="89" width="130.17" height="15" fill="#287987"/>
+<rect x="358.17" y="89" width="12.93" height="15" fill="#ad573b"/>
+<rect x="371.10" y="89" width="0.00" height="15" fill="#65789b"/>
+<rect x="371.10" y="89" width="297.04" height="15" fill="#d19c35"/>
+<rect x="668.14" y="89" width="148.52" height="15" fill="#677c4a"/>
+<text x="822.66" y="101">93.94 MB</text>
+<text x="18" y="130">tile32</text>
+<rect x="228.00" y="118" width="130.17" height="15" fill="#287987"/>
+<rect x="358.17" y="118" width="12.93" height="15" fill="#ad573b"/>
+<rect x="371.10" y="118" width="0.00" height="15" fill="#65789b"/>
+<rect x="371.10" y="118" width="297.04" height="15" fill="#d19c35"/>
+<rect x="668.14" y="118" width="148.52" height="15" fill="#677c4a"/>
+<text x="822.66" y="130">93.94 MB</text>
+<text x="18" y="159">cell_cached</text>
+<rect x="228.00" y="147" width="140.43" height="15" fill="#287987"/>
+<rect x="368.43" y="147" width="11.14" height="15" fill="#ad573b"/>
+<rect x="379.57" y="147" width="0.00" height="15" fill="#65789b"/>
+<rect x="379.57" y="147" width="0.00" height="15" fill="#d19c35"/>
+<rect x="379.57" y="147" width="148.52" height="15" fill="#677c4a"/>
+<text x="534.09" y="159">47.89 MB</text>
+<text x="18" y="188">fixed2</text>
+<rect x="228.00" y="176" width="140.44" height="15" fill="#287987"/>
+<rect x="368.44" y="176" width="11.81" height="15" fill="#ad573b"/>
+<rect x="380.25" y="176" width="0.00" height="15" fill="#65789b"/>
+<rect x="380.25" y="176" width="0.00" height="15" fill="#d19c35"/>
+<rect x="380.25" y="176" width="148.52" height="15" fill="#677c4a"/>
+<text x="534.77" y="188">48.00 MB</text>
+<text x="18" y="217">fixed4</text>
+<rect x="228.00" y="205" width="140.45" height="15" fill="#287987"/>
+<rect x="368.45" y="205" width="11.59" height="15" fill="#ad573b"/>
+<rect x="380.04" y="205" width="0.00" height="15" fill="#65789b"/>
+<rect x="380.04" y="205" width="0.00" height="15" fill="#d19c35"/>
+<rect x="380.04" y="205" width="148.52" height="15" fill="#677c4a"/>
+<text x="534.56" y="217">47.96 MB</text>
+<text x="18" y="246">fixed8</text>
+<rect x="228.00" y="234" width="140.46" height="15" fill="#287987"/>
+<rect x="368.46" y="234" width="11.47" height="15" fill="#ad573b"/>
+<rect x="379.94" y="234" width="0.00" height="15" fill="#65789b"/>
+<rect x="379.94" y="234" width="0.00" height="15" fill="#d19c35"/>
+<rect x="379.94" y="234" width="148.52" height="15" fill="#677c4a"/>
+<text x="534.46" y="246">47.95 MB</text>
+<text x="18" y="275">fixed16</text>
+<rect x="228.00" y="263" width="140.46" height="15" fill="#287987"/>
+<rect x="368.46" y="263" width="11.42" height="15" fill="#ad573b"/>
+<rect x="379.88" y="263" width="0.00" height="15" fill="#65789b"/>
+<rect x="379.88" y="263" width="0.00" height="15" fill="#d19c35"/>
+<rect x="379.88" y="263" width="148.52" height="15" fill="#677c4a"/>
+<text x="534.40" y="275">47.94 MB</text>
+<text x="18" y="304">spatial</text>
+<rect x="228.00" y="292" width="140.43" height="15" fill="#287987"/>
+<rect x="368.43" y="292" width="13.21" height="15" fill="#ad573b"/>
+<rect x="381.64" y="292" width="0.00" height="15" fill="#65789b"/>
+<rect x="381.64" y="292" width="297.04" height="15" fill="#d19c35"/>
+<rect x="678.68" y="292" width="148.52" height="15" fill="#677c4a"/>
+<text x="833.20" y="304">95.62 MB</text>
+<text x="18" y="333">shared_count</text>
+<rect x="228.00" y="321" width="140.40" height="15" fill="#287987"/>
+<rect x="368.40" y="321" width="14.04" height="15" fill="#ad573b"/>
+<rect x="382.44" y="321" width="0.00" height="15" fill="#65789b"/>
+<rect x="382.44" y="321" width="297.04" height="15" fill="#d19c35"/>
+<rect x="679.48" y="321" width="148.52" height="15" fill="#677c4a"/>
+<text x="834.00" y="333">95.75 MB</text>
+<text x="18" y="362">shared_bytes</text>
+<rect x="228.00" y="350" width="140.40" height="15" fill="#287987"/>
+<rect x="368.40" y="350" width="14.04" height="15" fill="#ad573b"/>
+<rect x="382.44" y="350" width="0.00" height="15" fill="#65789b"/>
+<rect x="382.44" y="350" width="297.04" height="15" fill="#d19c35"/>
+<rect x="679.48" y="350" width="148.52" height="15" fill="#677c4a"/>
+<text x="834.00" y="362">95.75 MB</text>
+<text x="18" y="391">adaptive</text>
+<rect x="228.00" y="379" width="140.43" height="15" fill="#287987"/>
+<rect x="368.43" y="379" width="11.14" height="15" fill="#ad573b"/>
+<rect x="379.57" y="379" width="0.00" height="15" fill="#65789b"/>
+<rect x="379.57" y="379" width="0.00" height="15" fill="#d19c35"/>
+<rect x="379.57" y="379" width="148.52" height="15" fill="#677c4a"/>
+<text x="534.09" y="391">47.89 MB</text>
+</g></svg>

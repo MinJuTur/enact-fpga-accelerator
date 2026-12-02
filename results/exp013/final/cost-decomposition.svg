@@ -1,0 +1,273 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="788" viewBox="0 0 1420 788">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#162434" font-size="13">
+<text x="16" y="27" font-weight="700" font-size="20">EXP-013 — X savings and added kernel costs</text>
+<text x="16" y="51">Positive X is a saving; positive control or CSR is a cost. Two different panel scales.</text>
+<rect x="16" y="67" width="12" height="12" fill="#22846d"/>
+<text x="33" y="78">X savings</text>
+<rect x="286" y="67" width="12" height="12" fill="#8456a0"/>
+<text x="303" y="78">Schedule + directory</text>
+<rect x="556" y="67" width="12" height="12" fill="#bd5945"/>
+<text x="573" y="78">Temporary + final CSR + partial</text>
+<text x="16" y="108" font-weight="700">Lowest-DRAM group</text>
+<line x1="268" y1="125" x2="268" y2="749" stroke="#677586"/>
+<text x="16" y="143">patch_1_2 · 64 · D</text>
+<text x="16" y="159" fill="#435567">fixed16</text>
+<rect x="266.30" y="131" width="1.70" height="7" fill="#22846d"/>
+<text x="566" y="139" fill="#22846d">-0.354 KiB</text>
+<rect x="268.00" y="141" width="219.72" height="7" fill="#8456a0"/>
+<text x="566" y="149" fill="#8456a0">+45.613 KiB</text>
+<rect x="268.00" y="151" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="159" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="182">patch_1_2 · 512 · D</text>
+<text x="16" y="198" fill="#435567">fixed16</text>
+<rect x="244.08" y="170" width="23.92" height="7" fill="#22846d"/>
+<text x="566" y="178" fill="#22846d">-4.965 KiB</text>
+<rect x="268.00" y="180" width="210.09" height="7" fill="#8456a0"/>
+<text x="566" y="188" fill="#8456a0">+43.613 KiB</text>
+<rect x="268.00" y="190" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="198" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="221">patch_3_2 · 64 · D</text>
+<text x="16" y="237" fill="#435567">fixed16</text>
+<rect x="268.00" y="209" width="3.30" height="7" fill="#22846d"/>
+<text x="566" y="217" fill="#22846d">+0.686 KiB</text>
+<rect x="268.00" y="219" width="290.00" height="7" fill="#8456a0"/>
+<text x="566" y="227" fill="#8456a0">+60.203 KiB</text>
+<rect x="268.00" y="229" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="237" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="260">patch_3_2 · 512 · D</text>
+<text x="16" y="276" fill="#435567">fixed16</text>
+<rect x="262.99" y="248" width="5.01" height="7" fill="#22846d"/>
+<text x="566" y="256" fill="#22846d">-1.041 KiB</text>
+<rect x="268.00" y="258" width="278.48" height="7" fill="#8456a0"/>
+<text x="566" y="266" fill="#8456a0">+57.812 KiB</text>
+<rect x="268.00" y="268" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="276" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="299">patch_3_5 · 64 · D</text>
+<text x="16" y="315" fill="#435567">fixed16</text>
+<rect x="268.00" y="287" width="5.42" height="7" fill="#22846d"/>
+<text x="566" y="295" fill="#22846d">+1.125 KiB</text>
+<rect x="268.00" y="297" width="127.78" height="7" fill="#8456a0"/>
+<text x="566" y="305" fill="#8456a0">+26.527 KiB</text>
+<rect x="268.00" y="307" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="315" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="338">patch_3_5 · 512 · D</text>
+<text x="16" y="354" fill="#435567">fixed16</text>
+<rect x="268.00" y="326" width="3.26" height="7" fill="#22846d"/>
+<text x="566" y="334" fill="#22846d">+0.678 KiB</text>
+<rect x="268.00" y="336" width="127.78" height="7" fill="#8456a0"/>
+<text x="566" y="344" fill="#8456a0">+26.527 KiB</text>
+<rect x="268.00" y="346" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="354" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="377">patch_5_5 · 64 · D</text>
+<text x="16" y="393" fill="#435567">fixed8</text>
+<rect x="268.00" y="365" width="13.71" height="7" fill="#22846d"/>
+<text x="566" y="373" fill="#22846d">+2.846 KiB</text>
+<rect x="268.00" y="375" width="227.40" height="7" fill="#8456a0"/>
+<text x="566" y="383" fill="#8456a0">+47.207 KiB</text>
+<rect x="268.00" y="385" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="393" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="416">patch_5_5 · 512 · D</text>
+<text x="16" y="432" fill="#435567">fixed16</text>
+<rect x="268.00" y="404" width="5.32" height="7" fill="#22846d"/>
+<text x="566" y="412" fill="#22846d">+1.104 KiB</text>
+<rect x="268.00" y="414" width="184.50" height="7" fill="#8456a0"/>
+<text x="566" y="422" fill="#8456a0">+38.301 KiB</text>
+<rect x="268.00" y="424" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="432" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="455">patch_1_3 · 64 · H</text>
+<text x="16" y="471" fill="#435567">fixed16</text>
+<rect x="268.00" y="443" width="19.70" height="7" fill="#22846d"/>
+<text x="566" y="451" fill="#22846d">+4.090 KiB</text>
+<rect x="268.00" y="453" width="251.14" height="7" fill="#8456a0"/>
+<text x="566" y="461" fill="#8456a0">+52.137 KiB</text>
+<rect x="268.00" y="463" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="471" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="494">patch_1_3 · 512 · H</text>
+<text x="16" y="510" fill="#435567">fixed16</text>
+<rect x="268.00" y="482" width="8.93" height="7" fill="#22846d"/>
+<text x="566" y="490" fill="#22846d">+1.854 KiB</text>
+<rect x="268.00" y="492" width="215.62" height="7" fill="#8456a0"/>
+<text x="566" y="500" fill="#8456a0">+44.762 KiB</text>
+<rect x="268.00" y="502" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="510" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="533">patch_2_4 · 64 · H</text>
+<text x="16" y="549" fill="#435567">fixed16</text>
+<rect x="262.61" y="521" width="5.39" height="7" fill="#22846d"/>
+<text x="566" y="529" fill="#22846d">-1.119 KiB</text>
+<rect x="268.00" y="531" width="125.54" height="7" fill="#8456a0"/>
+<text x="566" y="539" fill="#8456a0">+26.062 KiB</text>
+<rect x="268.00" y="541" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="549" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="572">patch_2_4 · 512 · H</text>
+<text x="16" y="588" fill="#435567">fixed16</text>
+<rect x="265.83" y="560" width="2.17" height="7" fill="#22846d"/>
+<text x="566" y="568" fill="#22846d">-0.451 KiB</text>
+<rect x="268.00" y="570" width="125.47" height="7" fill="#8456a0"/>
+<text x="566" y="578" fill="#8456a0">+26.047 KiB</text>
+<rect x="268.00" y="580" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="588" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="611">patch_4_5 · 64 · H</text>
+<text x="16" y="627" fill="#435567">fixed16</text>
+<rect x="268.00" y="599" width="3.90" height="7" fill="#22846d"/>
+<text x="566" y="607" fill="#22846d">+0.811 KiB</text>
+<rect x="268.00" y="609" width="116.10" height="7" fill="#8456a0"/>
+<text x="566" y="617" fill="#8456a0">+24.102 KiB</text>
+<rect x="268.00" y="619" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="627" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="650">patch_4_5 · 512 · H</text>
+<text x="16" y="666" fill="#435567">fixed16</text>
+<rect x="264.67" y="638" width="3.33" height="7" fill="#22846d"/>
+<text x="566" y="646" fill="#22846d">-0.691 KiB</text>
+<rect x="268.00" y="648" width="113.92" height="7" fill="#8456a0"/>
+<text x="566" y="656" fill="#8456a0">+23.648 KiB</text>
+<rect x="268.00" y="658" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="666" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="689">patch_5_0 · 512 · H</text>
+<text x="16" y="705" fill="#435567">fixed16</text>
+<rect x="268.00" y="677" width="8.90" height="7" fill="#22846d"/>
+<text x="566" y="685" fill="#22846d">+1.848 KiB</text>
+<rect x="268.00" y="687" width="159.45" height="7" fill="#8456a0"/>
+<text x="566" y="695" fill="#8456a0">+33.102 KiB</text>
+<rect x="268.00" y="697" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="705" fill="#bd5945">+0.000 KiB</text>
+<text x="16" y="728">patch_6_0 · 512 · H</text>
+<text x="16" y="744" fill="#435567">fixed8</text>
+<rect x="264.07" y="716" width="3.93" height="7" fill="#22846d"/>
+<text x="566" y="724" fill="#22846d">-0.816 KiB</text>
+<rect x="268.00" y="726" width="1.73" height="7" fill="#8456a0"/>
+<text x="566" y="734" fill="#8456a0">+0.359 KiB</text>
+<rect x="268.00" y="736" width="0.00" height="7" fill="#bd5945"/>
+<text x="566" y="744" fill="#bd5945">+0.000 KiB</text>
+<text x="721" y="108" font-weight="700">Lowest-DRAM temporary-CSR group</text>
+<line x1="973" y1="125" x2="973" y2="749" stroke="#677586"/>
+<text x="721" y="143">patch_1_2 · 64 · D</text>
+<text x="721" y="159" fill="#435567">spatial</text>
+<rect x="973.00" y="131" width="0.11" height="7" fill="#22846d"/>
+<text x="1271" y="139" fill="#22846d">+0.030 MiB</text>
+<rect x="973.00" y="141" width="1.18" height="7" fill="#8456a0"/>
+<text x="1271" y="149" fill="#8456a0">+0.317 MiB</text>
+<rect x="973.00" y="151" width="168.19" height="7" fill="#bd5945"/>
+<text x="1271" y="159" fill="#bd5945">+45.205 MiB</text>
+<text x="721" y="182">patch_1_2 · 512 · D</text>
+<text x="721" y="198" fill="#435567">spatial</text>
+<rect x="973.00" y="170" width="0.00" height="7" fill="#22846d"/>
+<text x="1271" y="178" fill="#22846d">+0.000 MiB</text>
+<rect x="973.00" y="180" width="1.17" height="7" fill="#8456a0"/>
+<text x="1271" y="188" fill="#8456a0">+0.315 MiB</text>
+<rect x="973.00" y="190" width="168.19" height="7" fill="#bd5945"/>
+<text x="1271" y="198" fill="#bd5945">+45.205 MiB</text>
+<text x="721" y="221">patch_3_2 · 64 · D</text>
+<text x="721" y="237" fill="#435567">spatial</text>
+<rect x="973.00" y="209" width="0.15" height="7" fill="#22846d"/>
+<text x="1271" y="217" fill="#22846d">+0.039 MiB</text>
+<rect x="973.00" y="219" width="1.56" height="7" fill="#8456a0"/>
+<text x="1271" y="227" fill="#8456a0">+0.420 MiB</text>
+<rect x="973.00" y="229" width="218.56" height="7" fill="#bd5945"/>
+<text x="1271" y="237" fill="#bd5945">+58.743 MiB</text>
+<text x="721" y="260">patch_3_2 · 512 · D</text>
+<text x="721" y="276" fill="#435567">spatial</text>
+<rect x="972.97" y="248" width="0.03" height="7" fill="#22846d"/>
+<text x="1271" y="256" fill="#22846d">-0.009 MiB</text>
+<rect x="973.00" y="258" width="1.55" height="7" fill="#8456a0"/>
+<text x="1271" y="266" fill="#8456a0">+0.418 MiB</text>
+<rect x="973.00" y="268" width="218.56" height="7" fill="#bd5945"/>
+<text x="1271" y="276" fill="#bd5945">+58.743 MiB</text>
+<text x="721" y="299">patch_3_5 · 64 · D</text>
+<text x="721" y="315" fill="#435567">spatial</text>
+<rect x="973.00" y="287" width="0.03" height="7" fill="#22846d"/>
+<text x="1271" y="295" fill="#22846d">+0.008 MiB</text>
+<rect x="973.00" y="297" width="0.71" height="7" fill="#8456a0"/>
+<text x="1271" y="305" fill="#8456a0">+0.191 MiB</text>
+<rect x="973.00" y="307" width="60.04" height="7" fill="#bd5945"/>
+<text x="1271" y="315" fill="#bd5945">+16.138 MiB</text>
+<text x="721" y="338">patch_3_5 · 512 · D</text>
+<text x="721" y="354" fill="#435567">spatial</text>
+<rect x="972.99" y="326" width="0.01" height="7" fill="#22846d"/>
+<text x="1271" y="334" fill="#22846d">-0.002 MiB</text>
+<rect x="973.00" y="336" width="0.71" height="7" fill="#8456a0"/>
+<text x="1271" y="344" fill="#8456a0">+0.191 MiB</text>
+<rect x="973.00" y="346" width="60.04" height="7" fill="#bd5945"/>
+<text x="1271" y="354" fill="#bd5945">+16.138 MiB</text>
+<text x="721" y="377">patch_5_5 · 64 · D</text>
+<text x="721" y="393" fill="#435567">spatial</text>
+<rect x="973.00" y="365" width="0.17" height="7" fill="#22846d"/>
+<text x="1271" y="373" fill="#22846d">+0.045 MiB</text>
+<rect x="973.00" y="375" width="1.05" height="7" fill="#8456a0"/>
+<text x="1271" y="383" fill="#8456a0">+0.282 MiB</text>
+<rect x="973.00" y="385" width="254.91" height="7" fill="#bd5945"/>
+<text x="1271" y="393" fill="#bd5945">+68.514 MiB</text>
+<text x="721" y="416">patch_5_5 · 512 · D</text>
+<text x="721" y="432" fill="#435567">spatial</text>
+<rect x="973.00" y="404" width="0.02" height="7" fill="#22846d"/>
+<text x="1271" y="412" fill="#22846d">+0.005 MiB</text>
+<rect x="973.00" y="414" width="1.03" height="7" fill="#8456a0"/>
+<text x="1271" y="422" fill="#8456a0">+0.277 MiB</text>
+<rect x="973.00" y="424" width="254.91" height="7" fill="#bd5945"/>
+<text x="1271" y="432" fill="#bd5945">+68.514 MiB</text>
+<text x="721" y="455">patch_1_3 · 64 · H</text>
+<text x="721" y="471" fill="#435567">shared_count</text>
+<rect x="973.00" y="443" width="0.33" height="7" fill="#22846d"/>
+<text x="1271" y="451" fill="#22846d">+0.088 MiB</text>
+<rect x="973.00" y="453" width="1.68" height="7" fill="#8456a0"/>
+<text x="1271" y="461" fill="#8456a0">+0.452 MiB</text>
+<rect x="973.00" y="463" width="290.00" height="7" fill="#bd5945"/>
+<text x="1271" y="471" fill="#bd5945">+77.945 MiB</text>
+<text x="721" y="494">patch_1_3 · 512 · H</text>
+<text x="721" y="510" fill="#435567">shared_count</text>
+<rect x="973.00" y="482" width="0.05" height="7" fill="#22846d"/>
+<text x="1271" y="490" fill="#22846d">+0.014 MiB</text>
+<rect x="973.00" y="492" width="1.68" height="7" fill="#8456a0"/>
+<text x="1271" y="500" fill="#8456a0">+0.452 MiB</text>
+<rect x="973.00" y="502" width="290.00" height="7" fill="#bd5945"/>
+<text x="1271" y="510" fill="#bd5945">+77.945 MiB</text>
+<text x="721" y="533">patch_2_4 · 64 · H</text>
+<text x="721" y="549" fill="#435567">shared_count</text>
+<rect x="973.00" y="521" width="0.07" height="7" fill="#22846d"/>
+<text x="1271" y="529" fill="#22846d">+0.019 MiB</text>
+<rect x="973.00" y="531" width="0.98" height="7" fill="#8456a0"/>
+<text x="1271" y="539" fill="#8456a0">+0.262 MiB</text>
+<rect x="973.00" y="541" width="54.56" height="7" fill="#bd5945"/>
+<text x="1271" y="549" fill="#bd5945">+14.664 MiB</text>
+<text x="721" y="572">patch_2_4 · 512 · H</text>
+<text x="721" y="588" fill="#435567">shared_count</text>
+<rect x="973.00" y="560" width="0.00" height="7" fill="#22846d"/>
+<text x="1271" y="568" fill="#22846d">-0.000 MiB</text>
+<rect x="973.00" y="570" width="0.98" height="7" fill="#8456a0"/>
+<text x="1271" y="578" fill="#8456a0">+0.262 MiB</text>
+<rect x="973.00" y="580" width="54.56" height="7" fill="#bd5945"/>
+<text x="1271" y="588" fill="#bd5945">+14.664 MiB</text>
+<text x="721" y="611">patch_4_5 · 64 · H</text>
+<text x="721" y="627" fill="#435567">shared_count</text>
+<rect x="973.00" y="599" width="0.11" height="7" fill="#22846d"/>
+<text x="1271" y="607" fill="#22846d">+0.029 MiB</text>
+<rect x="973.00" y="609" width="0.88" height="7" fill="#8456a0"/>
+<text x="1271" y="617" fill="#8456a0">+0.236 MiB</text>
+<rect x="973.00" y="619" width="72.48" height="7" fill="#bd5945"/>
+<text x="1271" y="627" fill="#bd5945">+19.482 MiB</text>
+<text x="721" y="650">patch_4_5 · 512 · H</text>
+<text x="721" y="666" fill="#435567">shared_count</text>
+<rect x="973.00" y="638" width="0.00" height="7" fill="#22846d"/>
+<text x="1271" y="646" fill="#22846d">+0.001 MiB</text>
+<rect x="973.00" y="648" width="0.88" height="7" fill="#8456a0"/>
+<text x="1271" y="656" fill="#8456a0">+0.236 MiB</text>
+<rect x="973.00" y="658" width="72.48" height="7" fill="#bd5945"/>
+<text x="1271" y="666" fill="#bd5945">+19.482 MiB</text>
+<text x="721" y="689">patch_5_0 · 512 · H</text>
+<text x="721" y="705" fill="#435567">shared_count</text>
+<rect x="973.00" y="677" width="0.06" height="7" fill="#22846d"/>
+<text x="1271" y="685" fill="#22846d">+0.017 MiB</text>
+<rect x="973.00" y="687" width="1.24" height="7" fill="#8456a0"/>
+<text x="1271" y="695" fill="#8456a0">+0.334 MiB</text>
+<rect x="973.00" y="697" width="232.37" height="7" fill="#bd5945"/>
+<text x="1271" y="705" fill="#bd5945">+62.455 MiB</text>
+<text x="721" y="728">patch_6_0 · 512 · H</text>
+<text x="721" y="744" fill="#435567">shared_count</text>
+<rect x="973.00" y="716" width="0.00" height="7" fill="#22846d"/>
+<text x="1271" y="724" fill="#22846d">-0.000 MiB</text>
+<rect x="973.00" y="726" width="0.01" height="7" fill="#8456a0"/>
+<text x="1271" y="734" fill="#8456a0">+0.002 MiB</text>
+<rect x="973.00" y="736" width="1.92" height="7" fill="#bd5945"/>
+<text x="1271" y="744" fill="#bd5945">+0.515 MiB</text>
+<text x="16" y="769">D = development; H = held-out. Two held-out 64 KiB contexts have no feasible group and are omitted here.</text>
+</g></svg>
