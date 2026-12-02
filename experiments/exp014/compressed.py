@@ -178,13 +178,20 @@ def _encode_selected(p, selected):
     if selected == FORMATS["B0"]:
         data = wire.encode(p)
         return data, selected, dict(p.sizes, run_headers=0, padding=0)
+    parts, sizes = packet_parts(p, selected)
+    return b"".join(parts), selected, sizes
+
+
+def packet_parts(p, selected):
+    """Materialize wire sections from an already validated canonical packet."""
     edges, runs, run_headers = encode_schedule(p.edges, selected.schedule)
-    header = HEADER.pack(wire.MAGIC, 2, p.fraction, selected.identifier, 0, runs,
-                         p.bins, p.cells, p.features, len(p.linked), len(p.entries), len(p.edges))
+    counts = (p.bins, p.cells, p.features, len(p.linked), len(p.entries), len(p.edges))
+    header = (HEADER.pack(wire.MAGIC, 2, p.fraction, selected.identifier, 0, runs, *counts)
+              if selected.identifier else wire.HEADER.pack(wire.MAGIC, 1, p.fraction, *counts))
     pointers = p.pointers.astype(selected.pointer_dtype, copy=False).tobytes()
     entries = p.entries.astype(selected.entry_dtype, copy=False).tobytes()
     linked = p.linked.tobytes()
-    return b"".join((header, linked, pointers, entries, edges)), selected, dict(
+    return (header, linked, pointers, entries, edges), dict(
         header=len(header), linked_map=len(linked), pointers=len(pointers), entries=len(entries),
         edges=len(edges)-run_headers, run_headers=run_headers, padding=0)
 

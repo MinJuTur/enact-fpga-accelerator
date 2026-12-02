@@ -31,11 +31,10 @@ class Packet:
                     edges=len(self.edges)*EDGE.itemsize)
 
 
-def prepare(work, schedule, fraction):
+def prepare_x(work):
     if max(*work.counts.shape, work.cell_count) > MAX_U32:
         raise ValueError("Workload dimensions exceed u32")
     X = work.counts
-    order = schedule.order
     linked = np.unique(work.bins)
     pointers = np.empty(len(linked)+1, dtype="<u8")
     pointers[0] = 0
@@ -45,14 +44,23 @@ def prepare(work, schedule, fraction):
     selected = np.repeat(mask, np.diff(X.indptr))
     entries = np.empty(int(pointers[-1]), dtype=ENTRY)
     entries["gene"], entries["count"] = X.indices[selected], X.data[selected]
+    return linked.astype("<u4"), pointers, entries
+
+
+def prepare_edges(work, schedule, fraction):
+    order = schedule.order
     edges = np.empty(len(order), EDGE)
     edges["bin"], edges["cell"] = work.bins[order], work.cells[order]
     layout = Layout(f"F{fraction}")
     for i, (source, last) in enumerate(zip(order, schedule.last)):
         w = layout.encode(work.weights[source])
         edges["word"][i] = w.q | ((int(w.exact) | int(w.rounded) << 1 | int(last) << 2) << 24)
-    return Packet(fraction, X.shape[0], work.cell_count, X.shape[1], linked.astype("<u4"),
-                  pointers, entries, edges)
+    return edges
+
+
+def prepare(work, schedule, fraction):
+    return Packet(fraction, work.counts.shape[0], work.cell_count, work.counts.shape[1],
+                  *prepare_x(work), prepare_edges(work, schedule, fraction))
 
 
 def validate(packet):

@@ -1,0 +1,4446 @@
+{
+  "patch_3_2": {
+    "inputs": {
+      "fingerprints": {
+        "sha256": {
+          "bins": "6417dcb3d9cd4effde1215a618f06d2f6225c307ef3077dc0904b4e1b681e273",
+          "cells": "b63eb18d9485e97ea4f52c3d8ad25b5f16c6e861001cba8075ea1487ffc5bfe9",
+          "reference": "19d30d38df23b34e6be7cca87680aa7b12a2f282a6fa747cd9decd6df23abf18",
+          "lookup": "2829f51548fe452e9a48483f7119f3655e3356cbcdaa00c3e3a08e4eeaed230c",
+          "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+        },
+        "exp011_match": true,
+        "manifest_sha256": "e5c5e420fb629ba75cd5b4f321ba46672504a0f075c4cb3c6cd7ed1dd72854e2",
+        "metadata_sha256": "9a4eb922beb8f164ca727f2abec0d17a7ccd6218b90953587fc4945a6218042c"
+      },
+      "signatures": {
+        "shape": [
+          300206,
+          18085
+        ],
+        "identities": {
+          "bin_ids": "29c10205f4949c70770f949da159165ffdb55a8c059addc8aeb2fa056a437b57",
+          "cell_ids": "ece0f5399756e4e122593f150713383face0eb15e9c45b0ea41f418feb778b0d",
+          "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+        },
+        "canonical_csr_sha256": {
+          "indptr": "848bf697724e7ce4274f0e64f6daa1753885e6efb586c8440db1329bdd166aae",
+          "indices": "7be00e53a8c2edc1e8fbb1e73d898632312c993138112dd9ebcffbc59ace0d75",
+          "counts": "0cfb50cf826908eafc6934dc7d39c8db1a70e4dcf5b5ffe37d1f353064a9700e"
+        },
+        "edge_sha256": {
+          "bin": "496861f11282dd2144eb0c2b5db03c351aa56a6f0b80d1fc3760f2901ec8d2e2",
+          "cell": "9d22de15e8f7abe815a21ef1eff9d99030f13b7f10eb8c8f3c448b97337bb353",
+          "weight": "f13c6cb2c50753bf2a547a3a95ef0fd7211d60a76246629484cfe101562ab0be"
+        },
+        "schedule_sha256": {
+          "permutation": "c9b52749051a4b100c60399893b5f41d194333679773033d649846fc09addd81",
+          "last": "335f20abaf4ac4bdef95d1345791130d7cc7f8179fc69601826a8a08ef2ecfd0"
+        },
+        "raw_contributions": 4402740
+      },
+      "exp011": {
+        "input_metrics": {
+          "bins": 300206,
+          "cells": 11840,
+          "features": 18085,
+          "edges": 169733,
+          "input_nnz": 6791791,
+          "contributions": 4402740,
+          "zero_weight_edges": 0,
+          "unity_edges": 136398
+        },
+        "expected_float64_output_nnz": 3837945,
+        "metrics_sha256": "e0886f04ca14067e645b9173236d4ac8ad5db4aee1fb2ee66dc374a58d022927"
+      }
+    },
+    "csr": {
+      "B0": {
+        "passed": true,
+        "canonical": true,
+        "arithmetic_mode": "value",
+        "output_nnz": 3836572,
+        "sha256": {
+          "indptr": "831ccfb551d98e696079b663c18bc264835a821c861dd4f304592b8f0406e98d",
+          "indices": "e0e0ab2c328c2fe0b9549cfed99c52cb84fe055aa5a4f12c72cfd3cee1023e95",
+          "values": "e3e3d35ec3312bd2b5fa990e8662fcb28d07395cd39b44b461bc7d4bd6a175e6",
+          "overflow": "535a1dc5baf7790de27be65b6b44a4f62b5a2083abb8897cf4aca1e05a698dea"
+        },
+        "support_mismatches": 0,
+        "value_mismatches": 0,
+        "overflow_mismatches": 0,
+        "max_abs_error": 0,
+        "output_overflow_count": 0,
+        "reference_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 54,
+          "exact_unity": 136398,
+          "rounded_unity": 0,
+          "active_contributions": 4401076,
+          "overflowed_keys": 0
+        }
+      },
+      "C7": {
+        "passed": true,
+        "canonical": true,
+        "arithmetic_mode": "value",
+        "output_nnz": 3836572,
+        "sha256": {
+          "indptr": "831ccfb551d98e696079b663c18bc264835a821c861dd4f304592b8f0406e98d",
+          "indices": "e0e0ab2c328c2fe0b9549cfed99c52cb84fe055aa5a4f12c72cfd3cee1023e95",
+          "values": "e3e3d35ec3312bd2b5fa990e8662fcb28d07395cd39b44b461bc7d4bd6a175e6",
+          "overflow": "535a1dc5baf7790de27be65b6b44a4f62b5a2083abb8897cf4aca1e05a698dea"
+        },
+        "support_mismatches": 0,
+        "value_mismatches": 0,
+        "overflow_mismatches": 0,
+        "max_abs_error": 0,
+        "output_overflow_count": 0,
+        "reference_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 54,
+          "exact_unity": 136398,
+          "rounded_unity": 0,
+          "active_contributions": 4401076,
+          "overflowed_keys": 0
+        }
+      }
+    },
+    "model_validation": {
+      "64/M0": {
+        "evidence": "archived_full_value_and_fresh_access_trace",
+        "trace_sha256": "eaab1d8508378eea71b3564a5c42bac3b95c72a7a049832f57e5c4134eef6f18",
+        "projection_difference_bytes": 0,
+        "archive_sha256": "3822b6ac7d137b8b90807941671a57f37a6740214523ac27d9331271869a5898",
+        "archive_path": "results/tmp/exp013-phase3-patch32/case-value-64-cell_cached.json",
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      },
+      "64/M1": {
+        "evidence": "executed_full_value",
+        "trace_sha256": "a57ff393cbfb00255e10038f49716cecfc8736926ea3e53af63daa3519446ce9",
+        "projection_difference_bytes": null,
+        "archive_sha256": null,
+        "archive_path": null,
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      },
+      "512/M0": {
+        "evidence": "archived_full_value_and_fresh_access_trace",
+        "trace_sha256": "f20855384a7d7c02c34c8b04b8daf7aaf9192277a19cedf36ffe45e9f822111e",
+        "projection_difference_bytes": 0,
+        "archive_sha256": "64b943c27710e8f21fb923e74f047dca2469ad064b6741b0907827a1dc7a9872",
+        "archive_path": "results/tmp/exp013-phase3-patch32/case-value-512-cell_cached.json",
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      },
+      "512/M1": {
+        "evidence": "executed_full_value",
+        "trace_sha256": "0890f6cf4210dd64b75b460d8b420ef6c0150943278ec7fbe55140af9d245f14",
+        "projection_difference_bytes": null,
+        "archive_sha256": null,
+        "archive_path": null,
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      }
+    },
+    "ledgers": {
+      "64/M0": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 25512680,
+          "h2d_schedule": 2036860,
+          "d2h": 30787368
+        },
+        "dma_dram": {
+          "dma_preload": 27549540,
+          "dma_readback": 30787368
+        },
+        "accounted_kernel_bytes": 62311756,
+        "kernel_payload_bytes": 41741368,
+        "kernel_metadata_bytes": 20570388,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 23677512,
+            "metadata": 1835168,
+            "entries": 3946252
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 2036860,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 23677512,
+            "metadata": 3872028,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 11840,
+            "payload": 0,
+            "metadata": 189440,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 169733,
+            "payload": 0,
+            "metadata": 2036796,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 169598,
+            "payload": 0,
+            "metadata": 2713568,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 168422,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 169598,
+            "payload": 26395080,
+            "metadata": 0,
+            "entries": 4399180
+          },
+          "index_read": {
+            "count": 11840,
+            "payload": 0,
+            "metadata": 189440,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 11840,
+            "payload": 15346288,
+            "metadata": 15441080,
+            "entries": 3836572
+          },
+          "cell_finalized": {
+            "count": 11840,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 168336,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 118,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 80,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 54,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "adjacent_hit": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 15346288,
+            "metadata": 15441080,
+            "entries": 3836572
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 15346288,
+            "metadata": 15441080,
+            "entries": 3836572
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 62311756,
+        "status": "ok",
+        "capacity": {
+          "total": 65536,
+          "cache": 15984,
+          "accumulator": 47952,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 128,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 15984,
+          "resident": 13990,
+          "reserved": 24,
+          "staging": 1020,
+          "fifo": 16,
+          "io": 16,
+          "control": 128,
+          "pe": 16,
+          "accumulator": 13990,
+          "total": 30251
+        },
+        "capacity_checks": 18226055,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 27549544,
+          "spill": 27738984,
+          "temp": 24586067288,
+          "output": 26299173208,
+          "pointers": 26299173272,
+          "indices": 26299268000,
+          "values": 27155773600,
+          "end": 28012279200
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 28012279200,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 27549540,
+            "index": 189440,
+            "spill": 0,
+            "temp": 0,
+            "output": 30787368
+          },
+          "live_peak_bytes": {
+            "input": 27549540,
+            "index": 189440,
+            "spill": 0,
+            "temp": 0,
+            "output": 30787368,
+            "total": 58526348
+          },
+          "compact_region_footprint_bytes": 58526352,
+          "reserved_minus_compact_footprint_bytes": 27953752848,
+          "input_bytes": 27549540,
+          "index_bytes": 189440,
+          "final_csr_bytes": 30787368,
+          "compact_csr_alignment_bytes": 0,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 54,
+          "exact_unity": 136398,
+          "rounded_unity": 0,
+          "active_contributions": 4401076,
+          "overflowed_keys": 0
+        },
+        "input": {
+          "shape": [
+            300206,
+            18085
+          ],
+          "identities": {
+            "bin_ids": "29c10205f4949c70770f949da159165ffdb55a8c059addc8aeb2fa056a437b57",
+            "cell_ids": "ece0f5399756e4e122593f150713383face0eb15e9c45b0ea41f418feb778b0d",
+            "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+          },
+          "canonical_csr_sha256": {
+            "indptr": "848bf697724e7ce4274f0e64f6daa1753885e6efb586c8440db1329bdd166aae",
+            "indices": "7be00e53a8c2edc1e8fbb1e73d898632312c993138112dd9ebcffbc59ace0d75",
+            "counts": "0cfb50cf826908eafc6934dc7d39c8db1a70e4dcf5b5ffe37d1f353064a9700e"
+          },
+          "edge_sha256": {
+            "bin": "496861f11282dd2144eb0c2b5db03c351aa56a6f0b80d1fc3760f2901ec8d2e2",
+            "cell": "9d22de15e8f7abe815a21ef1eff9d99030f13b7f10eb8c8f3c448b97337bb353",
+            "weight": "f13c6cb2c50753bf2a547a3a95ef0fd7211d60a76246629484cfe101562ab0be"
+          },
+          "schedule_sha256": {
+            "permutation": "c9b52749051a4b100c60399893b5f41d194333679773033d649846fc09addd81",
+            "last": "335f20abaf4ac4bdef95d1345791130d7cc7f8179fc69601826a8a08ef2ecfd0",
+            "group_boundaries": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+            "group_cells": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "raw_contributions": 4402740
+        },
+        "breakdown": {
+          "x_payload": 26395080,
+          "x_pointer": 2713568,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 2036860,
+          "address_index": 378880,
+          "output": 30787368,
+          "output_reorder": 0
+        }
+      },
+      "64/M1": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 25512680,
+          "h2d_schedule": 2036860,
+          "d2h": 30787368
+        },
+        "dma_dram": {
+          "dma_preload": 27549540,
+          "dma_readback": 30787368
+        },
+        "accounted_kernel_bytes": 62311988,
+        "kernel_payload_bytes": 41741584,
+        "kernel_metadata_bytes": 20570404,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 23677512,
+            "metadata": 1835168,
+            "entries": 3946252
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 2036860,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 23677512,
+            "metadata": 3872028,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 11840,
+            "payload": 0,
+            "metadata": 189440,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 169733,
+            "payload": 0,
+            "metadata": 2036796,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 169599,
+            "payload": 0,
+            "metadata": 2713584,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 168423,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 169599,
+            "payload": 26395296,
+            "metadata": 0,
+            "entries": 4399216
+          },
+          "index_read": {
+            "count": 11840,
+            "payload": 0,
+            "metadata": 189440,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 11840,
+            "payload": 15346288,
+            "metadata": 15441080,
+            "entries": 3836572
+          },
+          "cell_finalized": {
+            "count": 11840,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 168337,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 118,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 79,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 54,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "adjacent_hit": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 15346288,
+            "metadata": 15441080,
+            "entries": 3836572
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 15346288,
+            "metadata": 15441080,
+            "entries": 3836572
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 62311988,
+        "status": "ok",
+        "capacity": {
+          "total": 65536,
+          "cache": 15960,
+          "accumulator": 47880,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 224,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 15960,
+          "resident": 13990,
+          "reserved": 24,
+          "staging": 1020,
+          "fifo": 16,
+          "io": 16,
+          "control": 224,
+          "pe": 16,
+          "accumulator": 13990,
+          "total": 30347
+        },
+        "capacity_checks": 18226061,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 27549544,
+          "spill": 27738984,
+          "temp": 24586067288,
+          "output": 26299173208,
+          "pointers": 26299173272,
+          "indices": 26299268000,
+          "values": 27155773600,
+          "end": 28012279200
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 28012279200,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 27549540,
+            "index": 189440,
+            "spill": 0,
+            "temp": 0,
+            "output": 30787368
+          },
+          "live_peak_bytes": {
+            "input": 27549540,
+            "index": 189440,
+            "spill": 0,
+            "temp": 0,
+            "output": 30787368,
+            "total": 58526348
+          },
+          "compact_region_footprint_bytes": 58526352,
+          "reserved_minus_compact_footprint_bytes": 27953752848,
+          "input_bytes": 27549540,
+          "index_bytes": 189440,
+          "final_csr_bytes": 30787368,
+          "compact_csr_alignment_bytes": 0,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 54,
+          "exact_unity": 136398,
+          "rounded_unity": 0,
+          "active_contributions": 4401076,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 26395296,
+          "x_pointer": 2713584,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 2036860,
+          "address_index": 378880,
+          "output": 30787368,
+          "output_reorder": 0
+        }
+      },
+      "512/M0": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 25512680,
+          "h2d_schedule": 2036860,
+          "d2h": 30787368
+        },
+        "dma_dram": {
+          "dma_preload": 27549540,
+          "dma_readback": 30787368
+        },
+        "accounted_kernel_bytes": 62224926,
+        "kernel_payload_bytes": 41662714,
+        "kernel_metadata_bytes": 20562212,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 23677512,
+            "metadata": 1835168,
+            "entries": 3946252
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 2036860,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 23677512,
+            "metadata": 3872028,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 11840,
+            "payload": 0,
+            "metadata": 189440,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 169733,
+            "payload": 0,
+            "metadata": 2036796,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 169087,
+            "payload": 0,
+            "metadata": 2705392,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 167911,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 169087,
+            "payload": 26316426,
+            "metadata": 0,
+            "entries": 4386071
+          },
+          "index_read": {
+            "count": 11840,
+            "payload": 0,
+            "metadata": 189440,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 11840,
+            "payload": 15346288,
+            "metadata": 15441080,
+            "entries": 3836572
+          },
+          "cell_finalized": {
+            "count": 11840,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 118,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 167079,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 591,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 54,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "adjacent_hit": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 15346288,
+            "metadata": 15441080,
+            "entries": 3836572
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 15346288,
+            "metadata": 15441080,
+            "entries": 3836572
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 62224926,
+        "status": "ok",
+        "capacity": {
+          "total": 524288,
+          "cache": 130672,
+          "accumulator": 392016,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 128,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 130672,
+          "resident": 13990,
+          "reserved": 24,
+          "staging": 1020,
+          "fifo": 16,
+          "io": 16,
+          "control": 128,
+          "pe": 16,
+          "accumulator": 13990,
+          "total": 144988
+        },
+        "capacity_checks": 18222243,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 27549544,
+          "spill": 27738984,
+          "temp": 24586067288,
+          "output": 26299173208,
+          "pointers": 26299173272,
+          "indices": 26299268000,
+          "values": 27155773600,
+          "end": 28012279200
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 28012279200,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 27549540,
+            "index": 189440,
+            "spill": 0,
+            "temp": 0,
+            "output": 30787368
+          },
+          "live_peak_bytes": {
+            "input": 27549540,
+            "index": 189440,
+            "spill": 0,
+            "temp": 0,
+            "output": 30787368,
+            "total": 58526348
+          },
+          "compact_region_footprint_bytes": 58526352,
+          "reserved_minus_compact_footprint_bytes": 27953752848,
+          "input_bytes": 27549540,
+          "index_bytes": 189440,
+          "final_csr_bytes": 30787368,
+          "compact_csr_alignment_bytes": 0,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 54,
+          "exact_unity": 136398,
+          "rounded_unity": 0,
+          "active_contributions": 4401076,
+          "overflowed_keys": 0
+        },
+        "input": {
+          "shape": [
+            300206,
+            18085
+          ],
+          "identities": {
+            "bin_ids": "29c10205f4949c70770f949da159165ffdb55a8c059addc8aeb2fa056a437b57",
+            "cell_ids": "ece0f5399756e4e122593f150713383face0eb15e9c45b0ea41f418feb778b0d",
+            "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+          },
+          "canonical_csr_sha256": {
+            "indptr": "848bf697724e7ce4274f0e64f6daa1753885e6efb586c8440db1329bdd166aae",
+            "indices": "7be00e53a8c2edc1e8fbb1e73d898632312c993138112dd9ebcffbc59ace0d75",
+            "counts": "0cfb50cf826908eafc6934dc7d39c8db1a70e4dcf5b5ffe37d1f353064a9700e"
+          },
+          "edge_sha256": {
+            "bin": "496861f11282dd2144eb0c2b5db03c351aa56a6f0b80d1fc3760f2901ec8d2e2",
+            "cell": "9d22de15e8f7abe815a21ef1eff9d99030f13b7f10eb8c8f3c448b97337bb353",
+            "weight": "f13c6cb2c50753bf2a547a3a95ef0fd7211d60a76246629484cfe101562ab0be"
+          },
+          "schedule_sha256": {
+            "permutation": "c9b52749051a4b100c60399893b5f41d194333679773033d649846fc09addd81",
+            "last": "335f20abaf4ac4bdef95d1345791130d7cc7f8179fc69601826a8a08ef2ecfd0",
+            "group_boundaries": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+            "group_cells": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "raw_contributions": 4402740
+        },
+        "breakdown": {
+          "x_payload": 26316426,
+          "x_pointer": 2705392,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 2036860,
+          "address_index": 378880,
+          "output": 30787368,
+          "output_reorder": 0
+        }
+      },
+      "512/M1": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 25512680,
+          "h2d_schedule": 2036860,
+          "d2h": 30787368
+        },
+        "dma_dram": {
+          "dma_preload": 27549540,
+          "dma_readback": 30787368
+        },
+        "accounted_kernel_bytes": 62224926,
+        "kernel_payload_bytes": 41662714,
+        "kernel_metadata_bytes": 20562212,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 23677512,
+            "metadata": 1835168,
+            "entries": 3946252
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 2036860,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 23677512,
+            "metadata": 3872028,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 11840,
+            "payload": 0,
+            "metadata": 189440,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 169733,
+            "payload": 0,
+            "metadata": 2036796,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 169087,
+            "payload": 0,
+            "metadata": 2705392,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 167911,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 169087,
+            "payload": 26316426,
+            "metadata": 0,
+            "entries": 4386071
+          },
+          "index_read": {
+            "count": 11840,
+            "payload": 0,
+            "metadata": 189440,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 11840,
+            "payload": 15346288,
+            "metadata": 15441080,
+            "entries": 3836572
+          },
+          "cell_finalized": {
+            "count": 11840,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 118,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 167080,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 591,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 54,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "adjacent_hit": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 15346288,
+            "metadata": 15441080,
+            "entries": 3836572
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 15346288,
+            "metadata": 15441080,
+            "entries": 3836572
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 62224926,
+        "status": "ok",
+        "capacity": {
+          "total": 524288,
+          "cache": 130648,
+          "accumulator": 391944,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 224,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 130648,
+          "resident": 13990,
+          "reserved": 24,
+          "staging": 1020,
+          "fifo": 16,
+          "io": 16,
+          "control": 224,
+          "pe": 16,
+          "accumulator": 13990,
+          "total": 145084
+        },
+        "capacity_checks": 18222244,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 27549544,
+          "spill": 27738984,
+          "temp": 24586067288,
+          "output": 26299173208,
+          "pointers": 26299173272,
+          "indices": 26299268000,
+          "values": 27155773600,
+          "end": 28012279200
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 28012279200,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 27549540,
+            "index": 189440,
+            "spill": 0,
+            "temp": 0,
+            "output": 30787368
+          },
+          "live_peak_bytes": {
+            "input": 27549540,
+            "index": 189440,
+            "spill": 0,
+            "temp": 0,
+            "output": 30787368,
+            "total": 58526348
+          },
+          "compact_region_footprint_bytes": 58526352,
+          "reserved_minus_compact_footprint_bytes": 27953752848,
+          "input_bytes": 27549540,
+          "index_bytes": 189440,
+          "final_csr_bytes": 30787368,
+          "compact_csr_alignment_bytes": 0,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 54,
+          "exact_unity": 136398,
+          "rounded_unity": 0,
+          "active_contributions": 4401076,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 26316426,
+          "x_pointer": 2705392,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 2036860,
+          "address_index": 378880,
+          "output": 30787368,
+          "output_reorder": 0
+        }
+      }
+    }
+  },
+  "patch_3_5": {
+    "inputs": {
+      "fingerprints": {
+        "sha256": {
+          "bins": "50bd57f50bb7599188e08b45c8defa55d76bbb6712eadd5c82227ee65f899286",
+          "cells": "bcc047b637862df7d9274500d2a9392bf307791635ee96593530fd2e18726caf",
+          "reference": "c62559b01ff3ff99a1466508912a3550bec74baa5911f707bf4796d439803e2f",
+          "lookup": "5f92084daab2d6dec9432e61aa3fd74dc81948126ff2caf35b0732b8fa9deecd",
+          "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+        },
+        "exp011_match": true,
+        "manifest_sha256": "e5c5e420fb629ba75cd5b4f321ba46672504a0f075c4cb3c6cd7ed1dd72854e2",
+        "metadata_sha256": "9a4eb922beb8f164ca727f2abec0d17a7ccd6218b90953587fc4945a6218042c"
+      },
+      "signatures": {
+        "shape": [
+          192679,
+          18085
+        ],
+        "identities": {
+          "bin_ids": "bbd32d39099fc2227020c1abe8877c48b133ccc5e231c92f6ca36294fc03e97b",
+          "cell_ids": "c94cc0a6d1c475056797b2b1ec53399700a927bbdce594872f8c225289b88514",
+          "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+        },
+        "canonical_csr_sha256": {
+          "indptr": "16b40bb0fc3e718295b75a417d5f0db1d874bd5bfca885ea2c67a4cdde9f9c31",
+          "indices": "32595714f422da57ecf3c8b2a9bcbef4877985b7fa6c5fcd7cb439f805cb66f1",
+          "counts": "1aefee25018cd85b4df33bd6e207d23f7c148bc36cb750b6d892fa5fc7d22ba2"
+        },
+        "edge_sha256": {
+          "bin": "e82f1bbaf04753f3b8b0b455b2f44f5e603175f8e748def7e44eb4b426e5656b",
+          "cell": "56a96c624fa36435b9149228e472504ca3fa469428702bb3a962f8f169854835",
+          "weight": "c9eb90de30cc152732772290e5a4c354c438d10083185af5c415a2ddb6f8a4b9"
+        },
+        "schedule_sha256": {
+          "permutation": "f0929358cbd5216bd903c9996ecbde61a2b845cd7a356540ccf0bea47f992a5d",
+          "last": "d73d4f3f50e3d2739eec8b50ed2a8981efd36eb3fbb7caf395e8fb56f6d2c226"
+        },
+        "raw_contributions": 1176767
+      },
+      "exp011": {
+        "input_metrics": {
+          "bins": 192679,
+          "cells": 5431,
+          "features": 18085,
+          "edges": 62664,
+          "input_nnz": 2053959,
+          "contributions": 1176767,
+          "zero_weight_edges": 0,
+          "unity_edges": 50297
+        },
+        "expected_float64_output_nnz": 1052406,
+        "metrics_sha256": "e0886f04ca14067e645b9173236d4ac8ad5db4aee1fb2ee66dc374a58d022927"
+      }
+    },
+    "csr": {
+      "B0": {
+        "passed": true,
+        "canonical": true,
+        "arithmetic_mode": "value",
+        "output_nnz": 1051951,
+        "sha256": {
+          "indptr": "b9c6a8ea9aabe2be6f7fbc3f5f6c88cba785118e4f44c986e09cd0e41e24f0a8",
+          "indices": "f2bd230ac2e5ccc5663202b95e427fa94c8f57d94599faa8c4d9a6557ff26f81",
+          "values": "cd1443aae8ac209bd069706664f5017785e2dcae61e6912ac69442cc704a99be",
+          "overflow": "7978d24574545ce4662e0c78bccf7ba7fc92811e8142baebc7a5ab93a12e68c3"
+        },
+        "support_mismatches": 0,
+        "value_mismatches": 0,
+        "overflow_mismatches": 0,
+        "max_abs_error": 0,
+        "output_overflow_count": 0,
+        "reference_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 22,
+          "exact_unity": 50297,
+          "rounded_unity": 0,
+          "active_contributions": 1176237,
+          "overflowed_keys": 0
+        }
+      },
+      "C7": {
+        "passed": true,
+        "canonical": true,
+        "arithmetic_mode": "value",
+        "output_nnz": 1051951,
+        "sha256": {
+          "indptr": "b9c6a8ea9aabe2be6f7fbc3f5f6c88cba785118e4f44c986e09cd0e41e24f0a8",
+          "indices": "f2bd230ac2e5ccc5663202b95e427fa94c8f57d94599faa8c4d9a6557ff26f81",
+          "values": "cd1443aae8ac209bd069706664f5017785e2dcae61e6912ac69442cc704a99be",
+          "overflow": "7978d24574545ce4662e0c78bccf7ba7fc92811e8142baebc7a5ab93a12e68c3"
+        },
+        "support_mismatches": 0,
+        "value_mismatches": 0,
+        "overflow_mismatches": 0,
+        "max_abs_error": 0,
+        "output_overflow_count": 0,
+        "reference_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 22,
+          "exact_unity": 50297,
+          "rounded_unity": 0,
+          "active_contributions": 1176237,
+          "overflowed_keys": 0
+        }
+      }
+    },
+    "model_validation": {
+      "64/M0": {
+        "evidence": "archived_full_value_and_fresh_access_trace",
+        "trace_sha256": "bd5538311ebdb10bb50085ac5d8cebb8f780d3db3dcb51f6f1e85b96f08914d7",
+        "projection_difference_bytes": 0,
+        "archive_sha256": "3aab71ea2e87d8621766f1ac708b886837814c0edd88b1e2ad1017681480052a",
+        "archive_path": "results/tmp/exp013-phase4-run/patch_3_5/case-value-64-cell_cached.json",
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      },
+      "64/M1": {
+        "evidence": "executed_full_value",
+        "trace_sha256": "2a45f2f44121cfb8eca3715defb68ffe1644455bc85fd35933341910f10ee27a",
+        "projection_difference_bytes": null,
+        "archive_sha256": null,
+        "archive_path": null,
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      },
+      "512/M0": {
+        "evidence": "executed_full_value",
+        "trace_sha256": "1e1a3a399a4e51d78ab5f33700d83710a003b67aab7732329c3610045ee00042",
+        "projection_difference_bytes": 0,
+        "archive_sha256": null,
+        "archive_path": null,
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      },
+      "512/M1": {
+        "evidence": "executed_full_value",
+        "trace_sha256": "4b1c5280af755bcbceac159bf9c9a47b82721f96c656c89f6d3329f57b1dc44b",
+        "projection_difference_bytes": null,
+        "archive_sha256": null,
+        "archive_path": null,
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      }
+    },
+    "ledgers": {
+      "64/M0": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 6913442,
+          "h2d_schedule": 752032,
+          "d2h": 8459128
+        },
+        "dma_dram": {
+          "dma_preload": 7665474,
+          "dma_readback": 8459128
+        },
+        "accounted_kernel_bytes": 17436976,
+        "kernel_payload_bytes": 11261812,
+        "kernel_metadata_bytes": 6175164,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 6236430,
+            "metadata": 677012,
+            "entries": 1039405
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 752032,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 6236430,
+            "metadata": 1429044,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 5431,
+            "payload": 0,
+            "metadata": 86896,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 62664,
+            "payload": 0,
+            "metadata": 751968,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 62614,
+            "payload": 0,
+            "metadata": 1001824,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 61924,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 62614,
+            "payload": 7054008,
+            "metadata": 0,
+            "entries": 1175668
+          },
+          "index_read": {
+            "count": 5193,
+            "payload": 0,
+            "metadata": 83088,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 5194,
+            "payload": 4207804,
+            "metadata": 4251324,
+            "entries": 1051951
+          },
+          "cell_finalized": {
+            "count": 5193,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 61809,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 22,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 28,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 3,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 4207804,
+            "metadata": 4251324,
+            "entries": 1051951
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 4207804,
+            "metadata": 4251324,
+            "entries": 1051951
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 17436976,
+        "status": "ok",
+        "capacity": {
+          "total": 65536,
+          "cache": 15984,
+          "accumulator": 47952,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 128,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 15984,
+          "resident": 7115,
+          "reserved": 24,
+          "staging": 936,
+          "fifo": 16,
+          "io": 16,
+          "control": 128,
+          "pe": 16,
+          "accumulator": 7115,
+          "total": 23531
+        },
+        "capacity_checks": 5105787,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 7665480,
+          "spill": 7752376,
+          "temp": 9074481208,
+          "output": 9860281736,
+          "pointers": 9860281800,
+          "indices": 9860325256,
+          "values": 10253203800,
+          "end": 10646082340
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 10646082340,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 7665474,
+            "index": 86896,
+            "spill": 0,
+            "temp": 0,
+            "output": 8459128
+          },
+          "live_peak_bytes": {
+            "input": 7665474,
+            "index": 86896,
+            "spill": 0,
+            "temp": 0,
+            "output": 8459128,
+            "total": 16211498
+          },
+          "compact_region_footprint_bytes": 16211508,
+          "reserved_minus_compact_footprint_bytes": 10629870832,
+          "input_bytes": 7665474,
+          "index_bytes": 86896,
+          "final_csr_bytes": 8459128,
+          "compact_csr_alignment_bytes": 4,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 22,
+          "exact_unity": 50297,
+          "rounded_unity": 0,
+          "active_contributions": 1176237,
+          "overflowed_keys": 0
+        },
+        "input": {
+          "shape": [
+            192679,
+            18085
+          ],
+          "identities": {
+            "bin_ids": "bbd32d39099fc2227020c1abe8877c48b133ccc5e231c92f6ca36294fc03e97b",
+            "cell_ids": "c94cc0a6d1c475056797b2b1ec53399700a927bbdce594872f8c225289b88514",
+            "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+          },
+          "canonical_csr_sha256": {
+            "indptr": "16b40bb0fc3e718295b75a417d5f0db1d874bd5bfca885ea2c67a4cdde9f9c31",
+            "indices": "32595714f422da57ecf3c8b2a9bcbef4877985b7fa6c5fcd7cb439f805cb66f1",
+            "counts": "1aefee25018cd85b4df33bd6e207d23f7c148bc36cb750b6d892fa5fc7d22ba2"
+          },
+          "edge_sha256": {
+            "bin": "e82f1bbaf04753f3b8b0b455b2f44f5e603175f8e748def7e44eb4b426e5656b",
+            "cell": "56a96c624fa36435b9149228e472504ca3fa469428702bb3a962f8f169854835",
+            "weight": "c9eb90de30cc152732772290e5a4c354c438d10083185af5c415a2ddb6f8a4b9"
+          },
+          "schedule_sha256": {
+            "permutation": "f0929358cbd5216bd903c9996ecbde61a2b845cd7a356540ccf0bea47f992a5d",
+            "last": "d73d4f3f50e3d2739eec8b50ed2a8981efd36eb3fbb7caf395e8fb56f6d2c226",
+            "group_boundaries": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+            "group_cells": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "raw_contributions": 1176767
+        },
+        "breakdown": {
+          "x_payload": 7054008,
+          "x_pointer": 1001824,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 752032,
+          "address_index": 169984,
+          "output": 8459128,
+          "output_reorder": 0
+        }
+      },
+      "64/M1": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 6913442,
+          "h2d_schedule": 752032,
+          "d2h": 8459128
+        },
+        "dma_dram": {
+          "dma_preload": 7665474,
+          "dma_readback": 8459128
+        },
+        "accounted_kernel_bytes": 17436976,
+        "kernel_payload_bytes": 11261812,
+        "kernel_metadata_bytes": 6175164,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 6236430,
+            "metadata": 677012,
+            "entries": 1039405
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 752032,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 6236430,
+            "metadata": 1429044,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 5431,
+            "payload": 0,
+            "metadata": 86896,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 62664,
+            "payload": 0,
+            "metadata": 751968,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 62614,
+            "payload": 0,
+            "metadata": 1001824,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 61924,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 62614,
+            "payload": 7054008,
+            "metadata": 0,
+            "entries": 1175668
+          },
+          "index_read": {
+            "count": 5193,
+            "payload": 0,
+            "metadata": 83088,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 5194,
+            "payload": 4207804,
+            "metadata": 4251324,
+            "entries": 1051951
+          },
+          "cell_finalized": {
+            "count": 5193,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 61809,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 22,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 28,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 3,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 4207804,
+            "metadata": 4251324,
+            "entries": 1051951
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 4207804,
+            "metadata": 4251324,
+            "entries": 1051951
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 17436976,
+        "status": "ok",
+        "capacity": {
+          "total": 65536,
+          "cache": 15960,
+          "accumulator": 47880,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 224,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 15960,
+          "resident": 7115,
+          "reserved": 24,
+          "staging": 936,
+          "fifo": 16,
+          "io": 16,
+          "control": 224,
+          "pe": 16,
+          "accumulator": 7115,
+          "total": 23627
+        },
+        "capacity_checks": 5105787,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 7665480,
+          "spill": 7752376,
+          "temp": 9074481208,
+          "output": 9860281736,
+          "pointers": 9860281800,
+          "indices": 9860325256,
+          "values": 10253203800,
+          "end": 10646082340
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 10646082340,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 7665474,
+            "index": 86896,
+            "spill": 0,
+            "temp": 0,
+            "output": 8459128
+          },
+          "live_peak_bytes": {
+            "input": 7665474,
+            "index": 86896,
+            "spill": 0,
+            "temp": 0,
+            "output": 8459128,
+            "total": 16211498
+          },
+          "compact_region_footprint_bytes": 16211508,
+          "reserved_minus_compact_footprint_bytes": 10629870832,
+          "input_bytes": 7665474,
+          "index_bytes": 86896,
+          "final_csr_bytes": 8459128,
+          "compact_csr_alignment_bytes": 4,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 22,
+          "exact_unity": 50297,
+          "rounded_unity": 0,
+          "active_contributions": 1176237,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 7054008,
+          "x_pointer": 1001824,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 752032,
+          "address_index": 169984,
+          "output": 8459128,
+          "output_reorder": 0
+        }
+      },
+      "512/M0": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 6913442,
+          "h2d_schedule": 752032,
+          "d2h": 8459128
+        },
+        "dma_dram": {
+          "dma_preload": 7665474,
+          "dma_readback": 8459128
+        },
+        "accounted_kernel_bytes": 17388408,
+        "kernel_payload_bytes": 11218924,
+        "kernel_metadata_bytes": 6169484,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 6236430,
+            "metadata": 677012,
+            "entries": 1039405
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 752032,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 6236430,
+            "metadata": 1429044,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 5431,
+            "payload": 0,
+            "metadata": 86896,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 62664,
+            "payload": 0,
+            "metadata": 751968,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 62259,
+            "payload": 0,
+            "metadata": 996144,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 61569,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 62259,
+            "payload": 7011120,
+            "metadata": 0,
+            "entries": 1168520
+          },
+          "index_read": {
+            "count": 5193,
+            "payload": 0,
+            "metadata": 83088,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 5194,
+            "payload": 4207804,
+            "metadata": 4251324,
+            "entries": 1051951
+          },
+          "cell_finalized": {
+            "count": 5193,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 22,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 383,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 60577,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 3,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 4207804,
+            "metadata": 4251324,
+            "entries": 1051951
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 4207804,
+            "metadata": 4251324,
+            "entries": 1051951
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 17388408,
+        "status": "ok",
+        "capacity": {
+          "total": 524288,
+          "cache": 130672,
+          "accumulator": 392016,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 128,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 130672,
+          "resident": 7115,
+          "reserved": 24,
+          "staging": 936,
+          "fifo": 16,
+          "io": 16,
+          "control": 128,
+          "pe": 16,
+          "accumulator": 7115,
+          "total": 138257
+        },
+        "capacity_checks": 5102780,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 7665480,
+          "spill": 7752376,
+          "temp": 9074481208,
+          "output": 9860281736,
+          "pointers": 9860281800,
+          "indices": 9860325256,
+          "values": 10253203800,
+          "end": 10646082340
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 10646082340,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 7665474,
+            "index": 86896,
+            "spill": 0,
+            "temp": 0,
+            "output": 8459128
+          },
+          "live_peak_bytes": {
+            "input": 7665474,
+            "index": 86896,
+            "spill": 0,
+            "temp": 0,
+            "output": 8459128,
+            "total": 16211498
+          },
+          "compact_region_footprint_bytes": 16211508,
+          "reserved_minus_compact_footprint_bytes": 10629870832,
+          "input_bytes": 7665474,
+          "index_bytes": 86896,
+          "final_csr_bytes": 8459128,
+          "compact_csr_alignment_bytes": 4,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 22,
+          "exact_unity": 50297,
+          "rounded_unity": 0,
+          "active_contributions": 1176237,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 7011120,
+          "x_pointer": 996144,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 752032,
+          "address_index": 169984,
+          "output": 8459128,
+          "output_reorder": 0
+        }
+      },
+      "512/M1": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 6913442,
+          "h2d_schedule": 752032,
+          "d2h": 8459128
+        },
+        "dma_dram": {
+          "dma_preload": 7665474,
+          "dma_readback": 8459128
+        },
+        "accounted_kernel_bytes": 17388408,
+        "kernel_payload_bytes": 11218924,
+        "kernel_metadata_bytes": 6169484,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 6236430,
+            "metadata": 677012,
+            "entries": 1039405
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 752032,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 6236430,
+            "metadata": 1429044,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 5431,
+            "payload": 0,
+            "metadata": 86896,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 62664,
+            "payload": 0,
+            "metadata": 751968,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 62259,
+            "payload": 0,
+            "metadata": 996144,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 61569,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 62259,
+            "payload": 7011120,
+            "metadata": 0,
+            "entries": 1168520
+          },
+          "index_read": {
+            "count": 5193,
+            "payload": 0,
+            "metadata": 83088,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 5194,
+            "payload": 4207804,
+            "metadata": 4251324,
+            "entries": 1051951
+          },
+          "cell_finalized": {
+            "count": 5193,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 22,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 383,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 60577,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 3,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 4207804,
+            "metadata": 4251324,
+            "entries": 1051951
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 4207804,
+            "metadata": 4251324,
+            "entries": 1051951
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 17388408,
+        "status": "ok",
+        "capacity": {
+          "total": 524288,
+          "cache": 130648,
+          "accumulator": 391944,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 224,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 130648,
+          "resident": 7115,
+          "reserved": 24,
+          "staging": 936,
+          "fifo": 16,
+          "io": 16,
+          "control": 224,
+          "pe": 16,
+          "accumulator": 7115,
+          "total": 138353
+        },
+        "capacity_checks": 5102780,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 7665480,
+          "spill": 7752376,
+          "temp": 9074481208,
+          "output": 9860281736,
+          "pointers": 9860281800,
+          "indices": 9860325256,
+          "values": 10253203800,
+          "end": 10646082340
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 10646082340,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 7665474,
+            "index": 86896,
+            "spill": 0,
+            "temp": 0,
+            "output": 8459128
+          },
+          "live_peak_bytes": {
+            "input": 7665474,
+            "index": 86896,
+            "spill": 0,
+            "temp": 0,
+            "output": 8459128,
+            "total": 16211498
+          },
+          "compact_region_footprint_bytes": 16211508,
+          "reserved_minus_compact_footprint_bytes": 10629870832,
+          "input_bytes": 7665474,
+          "index_bytes": 86896,
+          "final_csr_bytes": 8459128,
+          "compact_csr_alignment_bytes": 4,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 22,
+          "exact_unity": 50297,
+          "rounded_unity": 0,
+          "active_contributions": 1176237,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 7011120,
+          "x_pointer": 996144,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 752032,
+          "address_index": 169984,
+          "output": 8459128,
+          "output_reorder": 0
+        }
+      }
+    }
+  },
+  "patch_5_5": {
+    "inputs": {
+      "fingerprints": {
+        "sha256": {
+          "bins": "1d5e6319c9a700e8022998fca7284a7b95913d70f119cdf8b38341264d3501d9",
+          "cells": "13179dfe30760011591c8cc685d27c1d9c7566dfd535b16075c9984a59c6f58e",
+          "reference": "f4876a8b080933d93bf7dea0966a5dd769e80298246e5b1a1326c58e595caf0e",
+          "lookup": "55d1b50daf6a092f5a70577a01443374359e1c1c37994432b64f2cbb909b0e44",
+          "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+        },
+        "exp011_match": true,
+        "manifest_sha256": "e5c5e420fb629ba75cd5b4f321ba46672504a0f075c4cb3c6cd7ed1dd72854e2",
+        "metadata_sha256": "9a4eb922beb8f164ca727f2abec0d17a7ccd6218b90953587fc4945a6218042c"
+      },
+      "signatures": {
+        "shape": [
+          178130,
+          18085
+        ],
+        "identities": {
+          "bin_ids": "7f86bd9c847b93f0324cffa794c1b28a37eb55757b49546945bf9f9d5557ff39",
+          "cell_ids": "be9c24c21ca3cdbaa741f0576412d2b11d6104891a056cc4a54b1c283a029564",
+          "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+        },
+        "canonical_csr_sha256": {
+          "indptr": "a6e2658e0621f0a47132be9957babbe98021d61bb1896965c790e71508c828be",
+          "indices": "1454ac72e9d0fe6753792f9974bf1265f5eed774a92eba76d59657374da31588",
+          "counts": "88234beb1fa75dfba49f616729c700cb3950fb375f6005597e28eaf18e8c85d4"
+        },
+        "edge_sha256": {
+          "bin": "940479f8e13399ce107b15908212a1db3a9a978a07e47da71fa9ef1515d435f2",
+          "cell": "cc4dd290c76e1c08c24b301f8d1257c073a7c4e24f4489f7a8d98b755d4028f5",
+          "weight": "43c46057e93d4e0bbd3bbefddc52ebf700c6c3b7b56a08d0b10befae27a0a7a1"
+        },
+        "schedule_sha256": {
+          "permutation": "ee0f999750960fa0d15081ad251a54cba5969e7eb439ec3ce582f025109bf0d0",
+          "last": "d20309143179aba18cf8d5795e910bb019ab359824dfa9ba4890728ad9065b5b"
+        },
+        "raw_contributions": 5258302
+      },
+      "exp011": {
+        "input_metrics": {
+          "bins": 178130,
+          "cells": 7841,
+          "features": 18085,
+          "edges": 102748,
+          "input_nnz": 7484175,
+          "contributions": 5258302,
+          "zero_weight_edges": 0,
+          "unity_edges": 78896
+        },
+        "expected_float64_output_nnz": 4482319,
+        "metrics_sha256": "e0886f04ca14067e645b9173236d4ac8ad5db4aee1fb2ee66dc374a58d022927"
+      }
+    },
+    "csr": {
+      "B0": {
+        "passed": true,
+        "canonical": true,
+        "arithmetic_mode": "value",
+        "output_nnz": 4480622,
+        "sha256": {
+          "indptr": "1a29c6ef13dc48b6d98cd754331fa6ccd1ec39d29ab0e45373a75c2f524e00d6",
+          "indices": "1493bbf69b53fc8ab7234b57d6755fcb71931062242439818b2cf97f088a58cd",
+          "values": "1b18296f4a43f806f184c8713a4f9abc19e6f0f1360f2086e9156561116b7030",
+          "overflow": "8e7eeb7ef30a3c0ce88a3c1cb83174c84c0b240824f922b2629589f9958179e0"
+        },
+        "support_mismatches": 0,
+        "value_mismatches": 0,
+        "overflow_mismatches": 0,
+        "max_abs_error": 0,
+        "output_overflow_count": 0,
+        "reference_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 44,
+          "exact_unity": 78896,
+          "rounded_unity": 0,
+          "active_contributions": 5256103,
+          "overflowed_keys": 0
+        }
+      },
+      "C7": {
+        "passed": true,
+        "canonical": true,
+        "arithmetic_mode": "value",
+        "output_nnz": 4480622,
+        "sha256": {
+          "indptr": "1a29c6ef13dc48b6d98cd754331fa6ccd1ec39d29ab0e45373a75c2f524e00d6",
+          "indices": "1493bbf69b53fc8ab7234b57d6755fcb71931062242439818b2cf97f088a58cd",
+          "values": "1b18296f4a43f806f184c8713a4f9abc19e6f0f1360f2086e9156561116b7030",
+          "overflow": "8e7eeb7ef30a3c0ce88a3c1cb83174c84c0b240824f922b2629589f9958179e0"
+        },
+        "support_mismatches": 0,
+        "value_mismatches": 0,
+        "overflow_mismatches": 0,
+        "max_abs_error": 0,
+        "output_overflow_count": 0,
+        "reference_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 44,
+          "exact_unity": 78896,
+          "rounded_unity": 0,
+          "active_contributions": 5256103,
+          "overflowed_keys": 0
+        }
+      }
+    },
+    "model_validation": {
+      "64/M0": {
+        "evidence": "executed_full_value",
+        "trace_sha256": "8cf184bc44f87c5163527f095e6ca1f0d77480c45623055b9c8f06a19eb18973",
+        "projection_difference_bytes": 0,
+        "archive_sha256": null,
+        "archive_path": null,
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      },
+      "64/M1": {
+        "evidence": "executed_full_value",
+        "trace_sha256": "92a03d85d527da533fae84ae25ff06ee0d3f1924ec8879191228cd480b1b75e6",
+        "projection_difference_bytes": null,
+        "archive_sha256": null,
+        "archive_path": null,
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      },
+      "512/M0": {
+        "evidence": "archived_full_value_and_fresh_access_trace",
+        "trace_sha256": "5456e2e6231c85db2cf196a201342d4e69154019d8e3cba0b0a670658ec2b9e0",
+        "projection_difference_bytes": 0,
+        "archive_sha256": "8f233556ee25c91e39e3e024e1f675a7a04f313a81ea85775187272b07bbf288",
+        "archive_path": "results/tmp/exp013-phase4-run/patch_5_5/case-value-512-cell_cached.json",
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      },
+      "512/M1": {
+        "evidence": "executed_full_value",
+        "trace_sha256": "7e655148af707c7ec80ba339d62c1e34f165ceed88e0a07cd6ed06adfb689c8e",
+        "projection_difference_bytes": null,
+        "archive_sha256": null,
+        "archive_path": null,
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      }
+    },
+    "ledgers": {
+      "64/M0": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 29060330,
+          "h2d_schedule": 1233040,
+          "d2h": 35907776
+        },
+        "dma_dram": {
+          "dma_preload": 30293370,
+          "dma_readback": 35907776
+        },
+        "accounted_kernel_bytes": 70563060,
+        "kernel_payload_bytes": 49451420,
+        "kernel_metadata_bytes": 21111640,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 27971946,
+            "metadata": 1088384,
+            "entries": 4661991
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 1233040,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 27971946,
+            "metadata": 2321424,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 7841,
+            "payload": 0,
+            "metadata": 125456,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 102748,
+            "payload": 0,
+            "metadata": 1232976,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 102674,
+            "payload": 0,
+            "metadata": 1642784,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 102195,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 102674,
+            "payload": 31528932,
+            "metadata": 0,
+            "entries": 5254822
+          },
+          "index_read": {
+            "count": 7817,
+            "payload": 0,
+            "metadata": 125072,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 7818,
+            "payload": 17922488,
+            "metadata": 17985288,
+            "entries": 4480622
+          },
+          "cell_finalized": {
+            "count": 7817,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 30,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 1470,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 102149,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 44,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 17922488,
+            "metadata": 17985288,
+            "entries": 4480622
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 17922488,
+            "metadata": 17985288,
+            "entries": 4480622
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 70563060,
+        "status": "ok",
+        "capacity": {
+          "total": 65536,
+          "cache": 15984,
+          "accumulator": 47952,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 128,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 15984,
+          "resident": 18392,
+          "reserved": 24,
+          "staging": 1020,
+          "fifo": 16,
+          "io": 16,
+          "control": 128,
+          "pe": 16,
+          "accumulator": 18392,
+          "total": 34486
+        },
+        "capacity_checks": 20536101,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 30293376,
+          "spill": 30418832,
+          "temp": 14896821456,
+          "output": 16031320064,
+          "pointers": 16031320128,
+          "indices": 16031382864,
+          "values": 16598600808,
+          "end": 17165818748
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 17165818748,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 30293370,
+            "index": 125456,
+            "spill": 0,
+            "temp": 0,
+            "output": 35907776
+          },
+          "live_peak_bytes": {
+            "input": 30293370,
+            "index": 125456,
+            "spill": 0,
+            "temp": 0,
+            "output": 35907776,
+            "total": 66326602
+          },
+          "compact_region_footprint_bytes": 66326608,
+          "reserved_minus_compact_footprint_bytes": 17099492140,
+          "input_bytes": 30293370,
+          "index_bytes": 125456,
+          "final_csr_bytes": 35907776,
+          "compact_csr_alignment_bytes": 0,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 44,
+          "exact_unity": 78896,
+          "rounded_unity": 0,
+          "active_contributions": 5256103,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 31528932,
+          "x_pointer": 1642784,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 1233040,
+          "address_index": 250528,
+          "output": 35907776,
+          "output_reorder": 0
+        }
+      },
+      "64/M1": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 29060330,
+          "h2d_schedule": 1233040,
+          "d2h": 35907776
+        },
+        "dma_dram": {
+          "dma_preload": 30293370,
+          "dma_readback": 35907776
+        },
+        "accounted_kernel_bytes": 70563060,
+        "kernel_payload_bytes": 49451420,
+        "kernel_metadata_bytes": 21111640,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 27971946,
+            "metadata": 1088384,
+            "entries": 4661991
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 1233040,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 27971946,
+            "metadata": 2321424,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 7841,
+            "payload": 0,
+            "metadata": 125456,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 102748,
+            "payload": 0,
+            "metadata": 1232976,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 102674,
+            "payload": 0,
+            "metadata": 1642784,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 102195,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 102674,
+            "payload": 31528932,
+            "metadata": 0,
+            "entries": 5254822
+          },
+          "index_read": {
+            "count": 7817,
+            "payload": 0,
+            "metadata": 125072,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 7818,
+            "payload": 17922488,
+            "metadata": 17985288,
+            "entries": 4480622
+          },
+          "cell_finalized": {
+            "count": 7817,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 30,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 1470,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 102149,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 44,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 17922488,
+            "metadata": 17985288,
+            "entries": 4480622
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 17922488,
+            "metadata": 17985288,
+            "entries": 4480622
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 70563060,
+        "status": "ok",
+        "capacity": {
+          "total": 65536,
+          "cache": 15960,
+          "accumulator": 47880,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 224,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 15960,
+          "resident": 18392,
+          "reserved": 24,
+          "staging": 1020,
+          "fifo": 16,
+          "io": 16,
+          "control": 224,
+          "pe": 16,
+          "accumulator": 18392,
+          "total": 34582
+        },
+        "capacity_checks": 20536101,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 30293376,
+          "spill": 30418832,
+          "temp": 14896821456,
+          "output": 16031320064,
+          "pointers": 16031320128,
+          "indices": 16031382864,
+          "values": 16598600808,
+          "end": 17165818748
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 17165818748,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 30293370,
+            "index": 125456,
+            "spill": 0,
+            "temp": 0,
+            "output": 35907776
+          },
+          "live_peak_bytes": {
+            "input": 30293370,
+            "index": 125456,
+            "spill": 0,
+            "temp": 0,
+            "output": 35907776,
+            "total": 66326602
+          },
+          "compact_region_footprint_bytes": 66326608,
+          "reserved_minus_compact_footprint_bytes": 17099492140,
+          "input_bytes": 30293370,
+          "index_bytes": 125456,
+          "final_csr_bytes": 35907776,
+          "compact_csr_alignment_bytes": 0,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 44,
+          "exact_unity": 78896,
+          "rounded_unity": 0,
+          "active_contributions": 5256103,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 31528932,
+          "x_pointer": 1642784,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 1233040,
+          "address_index": 250528,
+          "output": 35907776,
+          "output_reorder": 0
+        }
+      },
+      "512/M0": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 29060330,
+          "h2d_schedule": 1233040,
+          "d2h": 35907776
+        },
+        "dma_dram": {
+          "dma_preload": 30293370,
+          "dma_readback": 35907776
+        },
+        "accounted_kernel_bytes": 70508758,
+        "kernel_payload_bytes": 49400078,
+        "kernel_metadata_bytes": 21108680,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 27971946,
+            "metadata": 1088384,
+            "entries": 4661991
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 1233040,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 27971946,
+            "metadata": 2321424,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 7841,
+            "payload": 0,
+            "metadata": 125456,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 102748,
+            "payload": 0,
+            "metadata": 1232976,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 102489,
+            "payload": 0,
+            "metadata": 1639824,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 102010,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 102489,
+            "payload": 31477590,
+            "metadata": 0,
+            "entries": 5246265
+          },
+          "index_read": {
+            "count": 7817,
+            "payload": 0,
+            "metadata": 125072,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 7818,
+            "payload": 17922488,
+            "metadata": 17985288,
+            "entries": 4480622
+          },
+          "cell_finalized": {
+            "count": 7817,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 215,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 1470,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 101663,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 44,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 17922488,
+            "metadata": 17985288,
+            "entries": 4480622
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 17922488,
+            "metadata": 17985288,
+            "entries": 4480622
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 70508758,
+        "status": "ok",
+        "capacity": {
+          "total": 524288,
+          "cache": 130672,
+          "accumulator": 392016,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 128,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 130672,
+          "resident": 18392,
+          "reserved": 24,
+          "staging": 1020,
+          "fifo": 16,
+          "io": 16,
+          "control": 128,
+          "pe": 16,
+          "accumulator": 18392,
+          "total": 149480
+        },
+        "capacity_checks": 20534690,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 30293376,
+          "spill": 30418832,
+          "temp": 14896821456,
+          "output": 16031320064,
+          "pointers": 16031320128,
+          "indices": 16031382864,
+          "values": 16598600808,
+          "end": 17165818748
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 17165818748,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 30293370,
+            "index": 125456,
+            "spill": 0,
+            "temp": 0,
+            "output": 35907776
+          },
+          "live_peak_bytes": {
+            "input": 30293370,
+            "index": 125456,
+            "spill": 0,
+            "temp": 0,
+            "output": 35907776,
+            "total": 66326602
+          },
+          "compact_region_footprint_bytes": 66326608,
+          "reserved_minus_compact_footprint_bytes": 17099492140,
+          "input_bytes": 30293370,
+          "index_bytes": 125456,
+          "final_csr_bytes": 35907776,
+          "compact_csr_alignment_bytes": 0,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 44,
+          "exact_unity": 78896,
+          "rounded_unity": 0,
+          "active_contributions": 5256103,
+          "overflowed_keys": 0
+        },
+        "input": {
+          "shape": [
+            178130,
+            18085
+          ],
+          "identities": {
+            "bin_ids": "7f86bd9c847b93f0324cffa794c1b28a37eb55757b49546945bf9f9d5557ff39",
+            "cell_ids": "be9c24c21ca3cdbaa741f0576412d2b11d6104891a056cc4a54b1c283a029564",
+            "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+          },
+          "canonical_csr_sha256": {
+            "indptr": "a6e2658e0621f0a47132be9957babbe98021d61bb1896965c790e71508c828be",
+            "indices": "1454ac72e9d0fe6753792f9974bf1265f5eed774a92eba76d59657374da31588",
+            "counts": "88234beb1fa75dfba49f616729c700cb3950fb375f6005597e28eaf18e8c85d4"
+          },
+          "edge_sha256": {
+            "bin": "940479f8e13399ce107b15908212a1db3a9a978a07e47da71fa9ef1515d435f2",
+            "cell": "cc4dd290c76e1c08c24b301f8d1257c073a7c4e24f4489f7a8d98b755d4028f5",
+            "weight": "43c46057e93d4e0bbd3bbefddc52ebf700c6c3b7b56a08d0b10befae27a0a7a1"
+          },
+          "schedule_sha256": {
+            "permutation": "ee0f999750960fa0d15081ad251a54cba5969e7eb439ec3ce582f025109bf0d0",
+            "last": "d20309143179aba18cf8d5795e910bb019ab359824dfa9ba4890728ad9065b5b",
+            "group_boundaries": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+            "group_cells": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "raw_contributions": 5258302
+        },
+        "breakdown": {
+          "x_payload": 31477590,
+          "x_pointer": 1639824,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 1233040,
+          "address_index": 250528,
+          "output": 35907776,
+          "output_reorder": 0
+        }
+      },
+      "512/M1": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 29060330,
+          "h2d_schedule": 1233040,
+          "d2h": 35907776
+        },
+        "dma_dram": {
+          "dma_preload": 30293370,
+          "dma_readback": 35907776
+        },
+        "accounted_kernel_bytes": 70508758,
+        "kernel_payload_bytes": 49400078,
+        "kernel_metadata_bytes": 21108680,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 27971946,
+            "metadata": 1088384,
+            "entries": 4661991
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 1233040,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 27971946,
+            "metadata": 2321424,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 7841,
+            "payload": 0,
+            "metadata": 125456,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 102748,
+            "payload": 0,
+            "metadata": 1232976,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 102489,
+            "payload": 0,
+            "metadata": 1639824,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 102010,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 102489,
+            "payload": 31477590,
+            "metadata": 0,
+            "entries": 5246265
+          },
+          "index_read": {
+            "count": 7817,
+            "payload": 0,
+            "metadata": 125072,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 7818,
+            "payload": 17922488,
+            "metadata": 17985288,
+            "entries": 4480622
+          },
+          "cell_finalized": {
+            "count": 7817,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 215,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 1470,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 101664,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 44,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 17922488,
+            "metadata": 17985288,
+            "entries": 4480622
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 17922488,
+            "metadata": 17985288,
+            "entries": 4480622
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 70508758,
+        "status": "ok",
+        "capacity": {
+          "total": 524288,
+          "cache": 130648,
+          "accumulator": 391944,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 224,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 130648,
+          "resident": 18392,
+          "reserved": 24,
+          "staging": 1020,
+          "fifo": 16,
+          "io": 16,
+          "control": 224,
+          "pe": 16,
+          "accumulator": 18392,
+          "total": 149576
+        },
+        "capacity_checks": 20534691,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 30293376,
+          "spill": 30418832,
+          "temp": 14896821456,
+          "output": 16031320064,
+          "pointers": 16031320128,
+          "indices": 16031382864,
+          "values": 16598600808,
+          "end": 17165818748
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 17165818748,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 30293370,
+            "index": 125456,
+            "spill": 0,
+            "temp": 0,
+            "output": 35907776
+          },
+          "live_peak_bytes": {
+            "input": 30293370,
+            "index": 125456,
+            "spill": 0,
+            "temp": 0,
+            "output": 35907776,
+            "total": 66326602
+          },
+          "compact_region_footprint_bytes": 66326608,
+          "reserved_minus_compact_footprint_bytes": 17099492140,
+          "input_bytes": 30293370,
+          "index_bytes": 125456,
+          "final_csr_bytes": 35907776,
+          "compact_csr_alignment_bytes": 0,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 44,
+          "exact_unity": 78896,
+          "rounded_unity": 0,
+          "active_contributions": 5256103,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 31477590,
+          "x_pointer": 1639824,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 1233040,
+          "address_index": 250528,
+          "output": 35907776,
+          "output_reorder": 0
+        }
+      }
+    }
+  },
+  "patch_1_2": {
+    "inputs": {
+      "fingerprints": {
+        "sha256": {
+          "bins": "d06f49d6aeb85deec980e804e9f20817702577153752cf9ff21a3abbd7492f25",
+          "cells": "1ea7de653d1cb55c4fc55b41612509cc123d8e1822744b74a87ef25734b57de8",
+          "reference": "a5acd9db6386d9ebd4fccd9ebf5b0575d3904ca77e7637ebea6e3c8ee39b504e",
+          "lookup": "1a7c75b03967b96afef8704edd1862dbebbd0a3e5506d704eb3dc207098479d6",
+          "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+        },
+        "exp011_match": true,
+        "manifest_sha256": "e5c5e420fb629ba75cd5b4f321ba46672504a0f075c4cb3c6cd7ed1dd72854e2",
+        "metadata_sha256": "9a4eb922beb8f164ca727f2abec0d17a7ccd6218b90953587fc4945a6218042c"
+      },
+      "signatures": {
+        "shape": [
+          300334,
+          18085
+        ],
+        "identities": {
+          "bin_ids": "3c3f76f652eb429a0bcb894cc02429e08846d2268510f8924904f36eac5ac5e5",
+          "cell_ids": "d888f56a0781cbf35f3a92aef2e83ce5ed9d4c7d62a13fa88bd3285ac2bd123c",
+          "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+        },
+        "canonical_csr_sha256": {
+          "indptr": "30d4794ede9f01c77699c25572d32f72cf8f602ee3bb4c4e2974bc0cebea65e6",
+          "indices": "b5fe14829f056d7d3df1775f4193623afc4df64b235acdf4ce2db34f7343c169",
+          "counts": "e7a19109c0b2e255f496e58cf1078245f7490137c5b9c4717517077d82eda606"
+        },
+        "edge_sha256": {
+          "bin": "dcadd2ec5b57fa59fb40551ce525cb0a1d64730ddf6767790196b2e2f41b5c59",
+          "cell": "1f53d2ebf7d1dce0f8b0f295d29767a1636022214daa35ce7422e1965121a127",
+          "weight": "4368c1cbf0f678ec6fe001d92753bf6494593ed07a23243b7af1b514e1f7aee4"
+        },
+        "schedule_sha256": {
+          "permutation": "3acf491e2517bb1c4508ff6a7dbcde53dfa90f3c16d5ce512f07ba538cde1b4f",
+          "last": "93786442929e0e49903c8fa324126a7c9e48d9033f94b5c8e9609753069d5fde"
+        },
+        "raw_contributions": 3415553
+      },
+      "exp011": {
+        "input_metrics": {
+          "bins": 300334,
+          "cells": 8929,
+          "features": 18085,
+          "edges": 124307,
+          "input_nnz": 6576232,
+          "contributions": 3415553,
+          "zero_weight_edges": 0,
+          "unity_edges": 105923
+        },
+        "expected_float64_output_nnz": 2953600,
+        "metrics_sha256": "e0886f04ca14067e645b9173236d4ac8ad5db4aee1fb2ee66dc374a58d022927"
+      }
+    },
+    "csr": {
+      "B0": {
+        "passed": true,
+        "canonical": true,
+        "arithmetic_mode": "value",
+        "output_nnz": 2952716,
+        "sha256": {
+          "indptr": "240d75e5287446f4645de646e5e61ece6af3ffa33490eb2f986e8f21986a9aee",
+          "indices": "9cb6d69eb9d22d82b41faf6c72d181aeb3ceb7b934fd5cd334c44c8b5058ec69",
+          "values": "95fa605983e61e10306b5f3ca3efefe7ff0592f825dce542f3b0145082e9a727",
+          "overflow": "8eaf337e88d5401d277fa0408756a49e9f1c4ccf6eea2d3bb455fae503eb5d74"
+        },
+        "support_mismatches": 0,
+        "value_mismatches": 0,
+        "overflow_mismatches": 0,
+        "max_abs_error": 0,
+        "output_overflow_count": 0,
+        "reference_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 33,
+          "exact_unity": 105923,
+          "rounded_unity": 0,
+          "active_contributions": 3414419,
+          "overflowed_keys": 0
+        }
+      },
+      "C7": {
+        "passed": true,
+        "canonical": true,
+        "arithmetic_mode": "value",
+        "output_nnz": 2952716,
+        "sha256": {
+          "indptr": "240d75e5287446f4645de646e5e61ece6af3ffa33490eb2f986e8f21986a9aee",
+          "indices": "9cb6d69eb9d22d82b41faf6c72d181aeb3ceb7b934fd5cd334c44c8b5058ec69",
+          "values": "95fa605983e61e10306b5f3ca3efefe7ff0592f825dce542f3b0145082e9a727",
+          "overflow": "8eaf337e88d5401d277fa0408756a49e9f1c4ccf6eea2d3bb455fae503eb5d74"
+        },
+        "support_mismatches": 0,
+        "value_mismatches": 0,
+        "overflow_mismatches": 0,
+        "max_abs_error": 0,
+        "output_overflow_count": 0,
+        "reference_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 33,
+          "exact_unity": 105923,
+          "rounded_unity": 0,
+          "active_contributions": 3414419,
+          "overflowed_keys": 0
+        }
+      }
+    },
+    "model_validation": {
+      "64/M0": {
+        "evidence": "archived_full_value_and_fresh_access_trace",
+        "trace_sha256": "d1488e0ac8808a19e290165e6ffd580e5947e18e24a058fa9c17fe42c70d7938",
+        "projection_difference_bytes": 0,
+        "archive_sha256": "267269d18f33723266f34afb4a2f5d98d01c7613e40de26f55bbe59a37d0c984",
+        "archive_path": "results/tmp/exp013-phase4-run/patch_1_2/case-value-64-cell_cached.json",
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      },
+      "64/M1": {
+        "evidence": "executed_full_value",
+        "trace_sha256": "39b65dd2f3705ccfdacef559030fa3b1a398d04f2ade5ff2f72da060d7771dd4",
+        "projection_difference_bytes": null,
+        "archive_sha256": null,
+        "archive_path": null,
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      },
+      "512/M0": {
+        "evidence": "executed_full_value",
+        "trace_sha256": "434729e78721c17a0c9ea4dd7a74a90be4a866081d36b0ac08b45047c0c8a72f",
+        "projection_difference_bytes": 0,
+        "archive_sha256": null,
+        "archive_path": null,
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      },
+      "512/M1": {
+        "evidence": "executed_full_value",
+        "trace_sha256": "b093111dd7d2a57591b8440a7e3609d7678b68ba198fdf90ee2e09a0600de28b",
+        "projection_difference_bytes": null,
+        "archive_sha256": null,
+        "archive_path": null,
+        "io_live_bound": 100,
+        "io_limit": 128,
+        "status": "pass"
+      }
+    },
+    "ledgers": {
+      "64/M0": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 20292374,
+          "h2d_schedule": 1491748,
+          "d2h": 23693232
+        },
+        "dma_dram": {
+          "dma_preload": 21784122,
+          "dma_readback": 23693232
+        },
+        "accounted_kernel_bytes": 47937498,
+        "kernel_payload_bytes": 32289926,
+        "kernel_metadata_bytes": 15647572,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 18911682,
+            "metadata": 1380692,
+            "entries": 3151947
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 1491748,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 18911682,
+            "metadata": 2872440,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 8929,
+            "payload": 0,
+            "metadata": 142864,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 124307,
+            "payload": 0,
+            "metadata": 1491684,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 124233,
+            "payload": 0,
+            "metadata": 1987728,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 123349,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 124233,
+            "payload": 20479062,
+            "metadata": 0,
+            "entries": 3413177
+          },
+          "index_read": {
+            "count": 8929,
+            "payload": 0,
+            "metadata": 142864,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 8930,
+            "payload": 11810864,
+            "metadata": 11882368,
+            "entries": 2952716
+          },
+          "cell_finalized": {
+            "count": 8929,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 123246,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 224,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 33,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 40,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "adjacent_hit": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 11810864,
+            "metadata": 11882368,
+            "entries": 2952716
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 11810864,
+            "metadata": 11882368,
+            "entries": 2952716
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 47937498,
+        "status": "ok",
+        "capacity": {
+          "total": 65536,
+          "cache": 15984,
+          "accumulator": 47952,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 128,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 15984,
+          "resident": 15439,
+          "reserved": 24,
+          "staging": 1020,
+          "fifo": 16,
+          "io": 16,
+          "control": 128,
+          "pe": 16,
+          "accumulator": 15439,
+          "total": 32229
+        },
+        "capacity_checks": 14017649,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 21784128,
+          "spill": 21926992,
+          "temp": 18007658208,
+          "output": 19299577360,
+          "pointers": 19299577424,
+          "indices": 19299648864,
+          "values": 19945572728,
+          "end": 20591496588
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 20591496588,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 21784122,
+            "index": 142864,
+            "spill": 0,
+            "temp": 0,
+            "output": 23693232
+          },
+          "live_peak_bytes": {
+            "input": 21784122,
+            "index": 142864,
+            "spill": 0,
+            "temp": 0,
+            "output": 23693232,
+            "total": 45620218
+          },
+          "compact_region_footprint_bytes": 45620224,
+          "reserved_minus_compact_footprint_bytes": 20545876364,
+          "input_bytes": 21784122,
+          "index_bytes": 142864,
+          "final_csr_bytes": 23693232,
+          "compact_csr_alignment_bytes": 0,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 33,
+          "exact_unity": 105923,
+          "rounded_unity": 0,
+          "active_contributions": 3414419,
+          "overflowed_keys": 0
+        },
+        "input": {
+          "shape": [
+            300334,
+            18085
+          ],
+          "identities": {
+            "bin_ids": "3c3f76f652eb429a0bcb894cc02429e08846d2268510f8924904f36eac5ac5e5",
+            "cell_ids": "d888f56a0781cbf35f3a92aef2e83ce5ed9d4c7d62a13fa88bd3285ac2bd123c",
+            "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+          },
+          "canonical_csr_sha256": {
+            "indptr": "30d4794ede9f01c77699c25572d32f72cf8f602ee3bb4c4e2974bc0cebea65e6",
+            "indices": "b5fe14829f056d7d3df1775f4193623afc4df64b235acdf4ce2db34f7343c169",
+            "counts": "e7a19109c0b2e255f496e58cf1078245f7490137c5b9c4717517077d82eda606"
+          },
+          "edge_sha256": {
+            "bin": "dcadd2ec5b57fa59fb40551ce525cb0a1d64730ddf6767790196b2e2f41b5c59",
+            "cell": "1f53d2ebf7d1dce0f8b0f295d29767a1636022214daa35ce7422e1965121a127",
+            "weight": "4368c1cbf0f678ec6fe001d92753bf6494593ed07a23243b7af1b514e1f7aee4"
+          },
+          "schedule_sha256": {
+            "permutation": "3acf491e2517bb1c4508ff6a7dbcde53dfa90f3c16d5ce512f07ba538cde1b4f",
+            "last": "93786442929e0e49903c8fa324126a7c9e48d9033f94b5c8e9609753069d5fde",
+            "group_boundaries": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+            "group_cells": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "raw_contributions": 3415553
+        },
+        "breakdown": {
+          "x_payload": 20479062,
+          "x_pointer": 1987728,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 1491748,
+          "address_index": 285728,
+          "output": 23693232,
+          "output_reorder": 0
+        }
+      },
+      "64/M1": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 20292374,
+          "h2d_schedule": 1491748,
+          "d2h": 23693232
+        },
+        "dma_dram": {
+          "dma_preload": 21784122,
+          "dma_readback": 23693232
+        },
+        "accounted_kernel_bytes": 47937498,
+        "kernel_payload_bytes": 32289926,
+        "kernel_metadata_bytes": 15647572,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 18911682,
+            "metadata": 1380692,
+            "entries": 3151947
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 1491748,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 18911682,
+            "metadata": 2872440,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 8929,
+            "payload": 0,
+            "metadata": 142864,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 124307,
+            "payload": 0,
+            "metadata": 1491684,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 124233,
+            "payload": 0,
+            "metadata": 1987728,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 123349,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 124233,
+            "payload": 20479062,
+            "metadata": 0,
+            "entries": 3413177
+          },
+          "index_read": {
+            "count": 8929,
+            "payload": 0,
+            "metadata": 142864,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 8930,
+            "payload": 11810864,
+            "metadata": 11882368,
+            "entries": 2952716
+          },
+          "cell_finalized": {
+            "count": 8929,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 123246,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 224,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 33,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 40,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "adjacent_hit": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 11810864,
+            "metadata": 11882368,
+            "entries": 2952716
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 11810864,
+            "metadata": 11882368,
+            "entries": 2952716
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 47937498,
+        "status": "ok",
+        "capacity": {
+          "total": 65536,
+          "cache": 15960,
+          "accumulator": 47880,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 224,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 15960,
+          "resident": 15439,
+          "reserved": 24,
+          "staging": 1020,
+          "fifo": 16,
+          "io": 16,
+          "control": 224,
+          "pe": 16,
+          "accumulator": 15439,
+          "total": 32325
+        },
+        "capacity_checks": 14017649,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 21784128,
+          "spill": 21926992,
+          "temp": 18007658208,
+          "output": 19299577360,
+          "pointers": 19299577424,
+          "indices": 19299648864,
+          "values": 19945572728,
+          "end": 20591496588
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 20591496588,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 21784122,
+            "index": 142864,
+            "spill": 0,
+            "temp": 0,
+            "output": 23693232
+          },
+          "live_peak_bytes": {
+            "input": 21784122,
+            "index": 142864,
+            "spill": 0,
+            "temp": 0,
+            "output": 23693232,
+            "total": 45620218
+          },
+          "compact_region_footprint_bytes": 45620224,
+          "reserved_minus_compact_footprint_bytes": 20545876364,
+          "input_bytes": 21784122,
+          "index_bytes": 142864,
+          "final_csr_bytes": 23693232,
+          "compact_csr_alignment_bytes": 0,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 33,
+          "exact_unity": 105923,
+          "rounded_unity": 0,
+          "active_contributions": 3414419,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 20479062,
+          "x_pointer": 1987728,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 1491748,
+          "address_index": 285728,
+          "output": 23693232,
+          "output_reorder": 0
+        }
+      },
+      "512/M0": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 20292374,
+          "h2d_schedule": 1491748,
+          "d2h": 23693232
+        },
+        "dma_dram": {
+          "dma_preload": 21784122,
+          "dma_readback": 23693232
+        },
+        "accounted_kernel_bytes": 47873628,
+        "kernel_payload_bytes": 32231480,
+        "kernel_metadata_bytes": 15642148,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 18911682,
+            "metadata": 1380692,
+            "entries": 3151947
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 1491748,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 18911682,
+            "metadata": 2872440,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 8929,
+            "payload": 0,
+            "metadata": 142864,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 124307,
+            "payload": 0,
+            "metadata": 1491684,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 123894,
+            "payload": 0,
+            "metadata": 1982304,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 123010,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 123894,
+            "payload": 20420616,
+            "metadata": 0,
+            "entries": 3403436
+          },
+          "index_read": {
+            "count": 8929,
+            "payload": 0,
+            "metadata": 142864,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 8930,
+            "payload": 11810864,
+            "metadata": 11882368,
+            "entries": 2952716
+          },
+          "cell_finalized": {
+            "count": 8929,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 224,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 33,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 122100,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 379,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "adjacent_hit": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 11810864,
+            "metadata": 11882368,
+            "entries": 2952716
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 11810864,
+            "metadata": 11882368,
+            "entries": 2952716
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 47873628,
+        "status": "ok",
+        "capacity": {
+          "total": 524288,
+          "cache": 130672,
+          "accumulator": 392016,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 128,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 130672,
+          "resident": 15439,
+          "reserved": 24,
+          "staging": 1020,
+          "fifo": 16,
+          "io": 16,
+          "control": 128,
+          "pe": 16,
+          "accumulator": 15439,
+          "total": 147113
+        },
+        "capacity_checks": 14014808,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 21784128,
+          "spill": 21926992,
+          "temp": 18007658208,
+          "output": 19299577360,
+          "pointers": 19299577424,
+          "indices": 19299648864,
+          "values": 19945572728,
+          "end": 20591496588
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 20591496588,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 21784122,
+            "index": 142864,
+            "spill": 0,
+            "temp": 0,
+            "output": 23693232
+          },
+          "live_peak_bytes": {
+            "input": 21784122,
+            "index": 142864,
+            "spill": 0,
+            "temp": 0,
+            "output": 23693232,
+            "total": 45620218
+          },
+          "compact_region_footprint_bytes": 45620224,
+          "reserved_minus_compact_footprint_bytes": 20545876364,
+          "input_bytes": 21784122,
+          "index_bytes": 142864,
+          "final_csr_bytes": 23693232,
+          "compact_csr_alignment_bytes": 0,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 33,
+          "exact_unity": 105923,
+          "rounded_unity": 0,
+          "active_contributions": 3414419,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 20420616,
+          "x_pointer": 1982304,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 1491748,
+          "address_index": 285728,
+          "output": 23693232,
+          "output_reorder": 0
+        }
+      },
+      "512/M1": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 20292374,
+          "h2d_schedule": 1491748,
+          "d2h": 23693232
+        },
+        "dma_dram": {
+          "dma_preload": 21784122,
+          "dma_readback": 23693232
+        },
+        "accounted_kernel_bytes": 47873628,
+        "kernel_payload_bytes": 32231480,
+        "kernel_metadata_bytes": 15642148,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 18911682,
+            "metadata": 1380692,
+            "entries": 3151947
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 1491748,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 18911682,
+            "metadata": 2872440,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 8929,
+            "payload": 0,
+            "metadata": 142864,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 124307,
+            "payload": 0,
+            "metadata": 1491684,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 123894,
+            "payload": 0,
+            "metadata": 1982304,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 123010,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 123894,
+            "payload": 20420616,
+            "metadata": 0,
+            "entries": 3403436
+          },
+          "index_read": {
+            "count": 8929,
+            "payload": 0,
+            "metadata": 142864,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 8930,
+            "payload": 11810864,
+            "metadata": 11882368,
+            "entries": 2952716
+          },
+          "cell_finalized": {
+            "count": 8929,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 224,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 33,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 122100,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 379,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "adjacent_hit": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 11810864,
+            "metadata": 11882368,
+            "entries": 2952716
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 11810864,
+            "metadata": 11882368,
+            "entries": 2952716
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 47873628,
+        "status": "ok",
+        "capacity": {
+          "total": 524288,
+          "cache": 130648,
+          "accumulator": 391944,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 224,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 130648,
+          "resident": 15439,
+          "reserved": 24,
+          "staging": 1020,
+          "fifo": 16,
+          "io": 16,
+          "control": 224,
+          "pe": 16,
+          "accumulator": 15439,
+          "total": 147019
+        },
+        "capacity_checks": 14014808,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 21784128,
+          "spill": 21926992,
+          "temp": 18007658208,
+          "output": 19299577360,
+          "pointers": 19299577424,
+          "indices": 19299648864,
+          "values": 19945572728,
+          "end": 20591496588
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 20591496588,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 21784122,
+            "index": 142864,
+            "spill": 0,
+            "temp": 0,
+            "output": 23693232
+          },
+          "live_peak_bytes": {
+            "input": 21784122,
+            "index": 142864,
+            "spill": 0,
+            "temp": 0,
+            "output": 23693232,
+            "total": 45620218
+          },
+          "compact_region_footprint_bytes": 45620224,
+          "reserved_minus_compact_footprint_bytes": 20545876364,
+          "input_bytes": 21784122,
+          "index_bytes": 142864,
+          "final_csr_bytes": 23693232,
+          "compact_csr_alignment_bytes": 0,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 33,
+          "exact_unity": 105923,
+          "rounded_unity": 0,
+          "active_contributions": 3414419,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 20420616,
+          "x_pointer": 1982304,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 1491748,
+          "address_index": 285728,
+          "output": 23693232,
+          "output_reorder": 0
+        }
+      }
+    }
+  }
+}
