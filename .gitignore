@@ -241,6 +241,7 @@ __marimo__/
 *.parquet
 *.npz
 *.zip
+!/results/exp013/reproducibility/evidence.zip
 *.tar.gz
 *.tif
 *.tiff

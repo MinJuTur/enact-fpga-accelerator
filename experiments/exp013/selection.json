@@ -1,0 +1,176 @@
+{
+  "experiment": "EXP-013",
+  "gene_mode": "full",
+  "features": 18085,
+  "seed": null,
+  "development": [
+    "patch_1_2",
+    "patch_3_2",
+    "patch_3_5",
+    "patch_5_5"
+  ],
+  "evaluation": [
+    "patch_1_3",
+    "patch_4_5",
+    "patch_5_0",
+    "patch_6_0",
+    "patch_2_4"
+  ],
+  "additional_evaluation": "patch_2_4",
+  "excluded_from_additional_selection": [
+    "patch_1_2",
+    "patch_1_3",
+    "patch_3_2",
+    "patch_3_5",
+    "patch_4_0",
+    "patch_4_5",
+    "patch_5_0",
+    "patch_5_5",
+    "patch_6_0"
+  ],
+  "rule": {
+    "sort": [
+      "shared_bin_fraction_linked",
+      "patch"
+    ],
+    "order": "ascending",
+    "low_rank_range_1_based": [
+      1,
+      14
+    ],
+    "min_cells": 5000,
+    "min_full_contributions": 1000000
+  },
+  "source_sha256": {
+    "results/exp011/all/patch_metrics.csv": {
+      "working_tree": "e0886f04ca14067e645b9173236d4ac8ad5db4aee1fb2ee66dc374a58d022927",
+      "lf_normalized": "4ac88ed9fb3f1fcd1683693dec9efce8a3e8e908cc3293db4de42b60816e0b75"
+    },
+    "results/exp011/all/selection.json": {
+      "working_tree": "b8086c9c13fe9903ba7d735668bd05c57723012291700405802c250dab575008",
+      "lf_normalized": "7112d6b5fbfb16403aa0cdd01e6be0e8e83fbfa4320f08a83c8f72348c84caa6"
+    }
+  },
+  "low_rank_audit": [
+    {
+      "patch": "patch_2_0",
+      "shared_bin_fraction_linked": 0.0,
+      "cells": 7,
+      "full_contributions": 51,
+      "exclusion_reasons": [
+        "cells_below_minimum",
+        "contributions_below_minimum"
+      ]
+    },
+    {
+      "patch": "patch_2_5",
+      "shared_bin_fraction_linked": 0.01618314584566805,
+      "cells": 417,
+      "full_contributions": 58718,
+      "exclusion_reasons": [
+        "cells_below_minimum",
+        "contributions_below_minimum"
+      ]
+    },
+    {
+      "patch": "patch_1_5",
+      "shared_bin_fraction_linked": 0.0382380872576951,
+      "cells": 4645,
+      "full_contributions": 334748,
+      "exclusion_reasons": [
+        "cells_below_minimum",
+        "contributions_below_minimum"
+      ]
+    },
+    {
+      "patch": "patch_2_4",
+      "shared_bin_fraction_linked": 0.05807971608785768,
+      "cells": 5332,
+      "full_contributions": 1079132,
+      "exclusion_reasons": []
+    },
+    {
+      "patch": "patch_0_5",
+      "shared_bin_fraction_linked": 0.06354296896233082,
+      "cells": 5710,
+      "full_contributions": 389912,
+      "exclusion_reasons": [
+        "contributions_below_minimum"
+      ]
+    },
+    {
+      "patch": "patch_0_4",
+      "shared_bin_fraction_linked": 0.06507967930317728,
+      "cells": 8060,
+      "full_contributions": 1410138,
+      "exclusion_reasons": []
+    },
+    {
+      "patch": "patch_1_2",
+      "shared_bin_fraction_linked": 0.07945626950120376,
+      "cells": 8929,
+      "full_contributions": 3415553,
+      "exclusion_reasons": [
+        "already_assigned_or_known"
+      ]
+    },
+    {
+      "patch": "patch_6_4",
+      "shared_bin_fraction_linked": 0.08658917985342855,
+      "cells": 2086,
+      "full_contributions": 988186,
+      "exclusion_reasons": [
+        "cells_below_minimum",
+        "contributions_below_minimum"
+      ]
+    },
+    {
+      "patch": "patch_2_2",
+      "shared_bin_fraction_linked": 0.09291546306667453,
+      "cells": 9915,
+      "full_contributions": 4348860,
+      "exclusion_reasons": []
+    },
+    {
+      "patch": "patch_1_4",
+      "shared_bin_fraction_linked": 0.09713999190017936,
+      "cells": 9235,
+      "full_contributions": 3182467,
+      "exclusion_reasons": []
+    },
+    {
+      "patch": "patch_3_3",
+      "shared_bin_fraction_linked": 0.10296482185523013,
+      "cells": 10589,
+      "full_contributions": 3272361,
+      "exclusion_reasons": []
+    },
+    {
+      "patch": "patch_0_3",
+      "shared_bin_fraction_linked": 0.105435208996208,
+      "cells": 9682,
+      "full_contributions": 4886659,
+      "exclusion_reasons": []
+    },
+    {
+      "patch": "patch_6_0",
+      "shared_bin_fraction_linked": 0.10552763819095477,
+      "cells": 60,
+      "full_contributions": 42062,
+      "exclusion_reasons": [
+        "already_assigned_or_known",
+        "cells_below_minimum",
+        "contributions_below_minimum"
+      ]
+    },
+    {
+      "patch": "patch_3_2",
+      "shared_bin_fraction_linked": 0.10828483619956843,
+      "cells": 11840,
+      "full_contributions": 4402740,
+      "exclusion_reasons": [
+        "already_assigned_or_known"
+      ]
+    }
+  ]
+}

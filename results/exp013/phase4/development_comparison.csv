@@ -1,0 +1,9 @@
+patch,budget_kib,baseline_b,shared_bin_fraction_linked,full_contributions,exp011_payload_only_replay_reuse_upper_b,b3_x_minus_linked_once_2_pointers_b,best_group,best_group_gain_b,best_group_x_gain_b,best_group_other_increase_b,adaptive,adaptive_gain_b,oracle,oracle_gap_b,missed_opportunity,grouping_regression,shared_count_minus_byte_b,shared_count_same_schedule_as_byte
+patch_3_2,64,62333446,0.10828483619956843,4402740,2738928,2994962,fixed16,-60946,702,61648,cell_cached,0,cell_cached,0,False,False,0,True
+patch_3_2,512,62246364,0.10828483619956843,4402740,2738928,2907880,fixed16,-60266,-1066,59200,cell_cached,0,cell_cached,0,False,False,0,True
+patch_5_5,64,70590534,0.13032260909832633,5258302,3577866,3762500,fixed8,-45426,2914,48340,cell_cached,0,cell_cached,0,False,False,0,True
+patch_5_5,512,70535426,0.13032260909832633,5258302,3577866,3707392,fixed16,-38090,1130,39220,cell_cached,0,cell_cached,0,False,False,0,True
+patch_3_5,64,17444148,0.10847794104613857,1176767,824172,920262,fixed16,-26012,1152,27164,cell_cached,0,cell_cached,0,False,False,0,True
+patch_3_5,512,17395010,0.10847794104613857,1176767,824172,871124,fixed16,-26470,694,27164,cell_cached,0,cell_cached,0,False,False,0,True
+patch_1_2,64,47951670,0.07945626950120376,3415553,1581636,1721296,fixed16,-47070,-362,46708,cell_cached,0,cell_cached,0,False,False,0,True
+patch_1_2,512,47887510,0.07945626950120376,3415553,1581636,1657136,fixed16,-49744,-5084,44660,cell_cached,0,cell_cached,0,False,False,0,True
