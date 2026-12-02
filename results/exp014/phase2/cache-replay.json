@@ -1,0 +1,101 @@
+{
+  "source_sha256": "44f3f4a628a014aacccf99fdab20a8034d0e28e8fc9cc84665af9bc59b8c4017",
+  "patches": {
+    "patch_1_2": {
+      "64": {
+        "source": "EXP-013 value ledger + F18 X replay",
+        "kernel_dram_b": 47937498,
+        "x_payload_b": 20479062,
+        "x_pointer_b": 1987728,
+        "x2_payload_b": 13768178,
+        "schedule_control_b": 1491748,
+        "pcie_d2h": 23693232,
+        "dma_dma_readback": 23693232,
+        "x_misses": 124233
+      },
+      "512": {
+        "source": "F18 X replay + fixed terms from opposite-budget EXP-013 value",
+        "kernel_dram_b": 47873628,
+        "x_payload_b": 20420616,
+        "x_pointer_b": 1982304,
+        "x2_payload_b": 13728490,
+        "schedule_control_b": 1491748,
+        "pcie_d2h": 23693232,
+        "dma_dma_readback": 23693232,
+        "x_misses": 123894
+      }
+    },
+    "patch_3_2": {
+      "64": {
+        "source": "EXP-013 value ledger + F18 X replay",
+        "kernel_dram_b": 62311756,
+        "x_payload_b": 26395080,
+        "x_pointer_b": 2713568,
+        "x2_payload_b": 18084868,
+        "schedule_control_b": 2036860,
+        "pcie_d2h": 30787368,
+        "dma_dma_readback": 30787368,
+        "x_misses": 169598
+      },
+      "512": {
+        "source": "EXP-013 value ledger + F18 X replay",
+        "kernel_dram_b": 62224926,
+        "x_payload_b": 26316426,
+        "x_pointer_b": 2705392,
+        "x2_payload_b": 18030600,
+        "schedule_control_b": 2036860,
+        "pcie_d2h": 30787368,
+        "dma_dma_readback": 30787368,
+        "x_misses": 169087
+      }
+    },
+    "patch_3_5": {
+      "64": {
+        "source": "EXP-013 value ledger + F18 X replay",
+        "kernel_dram_b": 17436976,
+        "x_payload_b": 7054008,
+        "x_pointer_b": 1001824,
+        "x2_payload_b": 5055548,
+        "schedule_control_b": 752032,
+        "pcie_d2h": 8459128,
+        "dma_dma_readback": 8459128,
+        "x_misses": 62614
+      },
+      "512": {
+        "source": "F18 X replay + fixed terms from opposite-budget EXP-013 value",
+        "kernel_dram_b": 17388408,
+        "x_payload_b": 7011120,
+        "x_pointer_b": 996144,
+        "x2_payload_b": 5025067,
+        "schedule_control_b": 752032,
+        "pcie_d2h": 8459128,
+        "dma_dma_readback": 8459128,
+        "x_misses": 62259
+      }
+    },
+    "patch_5_5": {
+      "64": {
+        "source": "F18 X replay + fixed terms from opposite-budget EXP-013 value",
+        "kernel_dram_b": 70563060,
+        "x_payload_b": 31528932,
+        "x_pointer_b": 1642784,
+        "x2_payload_b": 19755591,
+        "schedule_control_b": 1233040,
+        "pcie_d2h": 35907776,
+        "dma_dma_readback": 35907776,
+        "x_misses": 102674
+      },
+      "512": {
+        "source": "EXP-013 value ledger + F18 X replay",
+        "kernel_dram_b": 70508758,
+        "x_payload_b": 31477590,
+        "x_pointer_b": 1639824,
+        "x2_payload_b": 19723235,
+        "schedule_control_b": 1233040,
+        "pcie_d2h": 35907776,
+        "dma_dma_readback": 35907776,
+        "x_misses": 102489
+      }
+    }
+  }
+}
