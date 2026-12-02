@@ -1,4 +1,8 @@
-# EXP-014 Phase 1 — B3 기준 재현
+# EXP-014 결과
+
+로컬 최종 정리 완료, main 병합 전이다. [최종 요약과 그림](final-summary.md) · [논문·발표 문안](paper-and-talk.md) · [EXP-015 입력](handoff.md) · [재현 안내](reproducibility/README.md)
+
+## Phase 1 — B3 기준 재현
 
 `patch_3_2` 64 KiB에서 EXP-013의 **F18 value B3**를 새로 실행했다. EXP-011의 H5 SHA-256과 4개 패치 CSV의 SHA-256 및 크기가 일치했다. 보존 JSON 대비 result 전체 22개 필드와 validation 전체가 일치했다. 입력 identity와 canonical X, edge, permutation 및 last hash, CSR indptr·indices·정수 value·overflow hash를 포함한다. [새 실행 JSON](b3-value-64.json) · [EXP-013 조건 manifest](../exp013/final/condition-manifest.csv)
 

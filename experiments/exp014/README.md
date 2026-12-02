@@ -1,5 +1,7 @@
 # EXP-014 — FPGA 입력 직렬화 및 무손실 압축
 
+로컬 Phase 1~7 정리 완료, main 병합 전이다. [최종 결과](../../results/exp014/final-summary.md) · [재현](../../results/exp014/reproducibility/README.md) · [EXP-015 입력](../../results/exp014/handoff.md)
+
 Phase 1은 EXP-010~013의 근거 검토, B3 기준 재현과 후속 평가 명세까지 다룬다. 검증 기록은 [Phase 1 결과](../../results/exp014/README.md)에 있다.
 
 Phase 2의 고정폭 패킷 규약, 개발 워크로드 분석과 재현 명령은 [Phase 2 명세](phase2.md), 결과는 [Phase 2 보고서](../../results/exp014/phase2/README.md)에 있다.

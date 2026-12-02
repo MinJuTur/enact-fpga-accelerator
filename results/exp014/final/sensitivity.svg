@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="389" viewBox="0 0 820 389">
+<rect width="820" height="389" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#182532" font-size="12">
+<text x="18" y="26" font-weight="bold" font-size="19">C3 address and alignment sensitivity</text>
+<text x="18" y="48">Logical models; C3/M1 vs B0/M0; D development, H held out</text>
+<rect x="12" y="94" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="112">patch_3_2 · D</text>
+<rect x="12" y="125" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="143">patch_3_5 · D</text>
+<rect x="12" y="156" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="174">patch_5_5 · D</text>
+<rect x="12" y="187" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="205">patch_1_2 · D</text>
+<rect x="12" y="218" width="796" height="29" rx="2" fill="#edf5f7"/><text x="21" y="236">patch_6_0 · H</text>
+<rect x="12" y="249" width="796" height="29" rx="2" fill="#edf5f7"/><text x="21" y="267">patch_4_5 · H</text>
+<rect x="12" y="280" width="796" height="29" rx="2" fill="#edf5f7"/><text x="21" y="298">patch_5_0 · H</text>
+<rect x="12" y="311" width="796" height="29" rx="2" fill="#edf5f7"/><text x="21" y="329">patch_1_3 · H</text>
+<rect x="12" y="342" width="796" height="29" rx="2" fill="#edf5f7"/><text x="21" y="360">patch_2_4 · H</text>
+<text x="131" y="70" font-weight="bold">64 KiB savings (%)</text>
+<path d="M131.00 92 V374" stroke="#8b98a5"/>
+<rect x="131" y="80" width="7" height="7" fill="#576b80"/><text x="141" y="87" font-size="10">Packed</text>
+<rect x="131.00" y="96" width="273.38" height="5" fill="#576b80"><title>Packed · 16.2971</title></rect><text x="407.38" y="101" font-size="7">16.3</text>
+<rect x="131.00" y="127" width="274.39" height="5" fill="#576b80"><title>Packed · 16.3575</title></rect><text x="408.39" y="132" font-size="7">16.4</text>
+<rect x="131.00" y="158" width="269.37" height="5" fill="#576b80"><title>Packed · 16.058</title></rect><text x="403.37" y="163" font-size="7">16.1</text>
+<rect x="131.00" y="189" width="273.65" height="5" fill="#576b80"><title>Packed · 16.3134</title></rect><text x="407.65" y="194" font-size="7">16.3</text>
+<rect x="131.00" y="220" width="276.53" height="5" fill="#576b80"><title>Packed · 16.4852</title></rect><text x="410.53" y="225" font-size="7">16.5</text>
+<rect x="131.00" y="251" width="273.98" height="5" fill="#576b80"><title>Packed · 16.3328</title></rect><text x="407.98" y="256" font-size="7">16.3</text>
+<rect x="131.00" y="282" width="270.11" height="5" fill="#576b80"><title>Packed · 16.1021</title></rect><text x="404.11" y="287" font-size="7">16.1</text>
+<rect x="131.00" y="313" width="270.46" height="5" fill="#576b80"><title>Packed · 16.1234</title></rect><text x="404.46" y="318" font-size="7">16.1</text>
+<rect x="131.00" y="344" width="280.00" height="5" fill="#576b80"><title>Packed · 16.6919</title></rect><text x="414.00" y="349" font-size="7">16.7</text>
+<rect x="239" y="80" width="7" height="7" fill="#167a78"/><text x="249" y="87" font-size="10">Map</text>
+<rect x="131.00" y="103" width="232.20" height="5" fill="#167a78"><title>Map · 13.8424</title></rect><text x="366.20" y="108" font-size="7">13.8</text>
+<rect x="131.00" y="134" width="226.18" height="5" fill="#167a78"><title>Map · 13.4836</title></rect><text x="360.18" y="139" font-size="7">13.5</text>
+<rect x="131.00" y="165" width="247.00" height="5" fill="#167a78"><title>Map · 14.7249</title></rect><text x="381.00" y="170" font-size="7">14.7</text>
+<rect x="131.00" y="196" width="235.01" height="5" fill="#167a78"><title>Map · 14.0099</title></rect><text x="369.01" y="201" font-size="7">14</text>
+<rect x="131.00" y="227" width="262.08" height="5" fill="#167a78"><title>Map · 15.6238</title></rect><text x="396.08" y="232" font-size="7">15.6</text>
+<rect x="131.00" y="258" width="236.59" height="5" fill="#167a78"><title>Map · 14.1042</title></rect><text x="370.59" y="263" font-size="7">14.1</text>
+<rect x="131.00" y="289" width="251.09" height="5" fill="#167a78"><title>Map · 14.9683</title></rect><text x="385.09" y="294" font-size="7">15</text>
+<rect x="131.00" y="320" width="241.69" height="5" fill="#167a78"><title>Map · 14.4084</title></rect><text x="375.69" y="325" font-size="7">14.4</text>
+<rect x="131.00" y="351" width="221.93" height="5" fill="#167a78"><title>Map · 13.2301</title></rect><text x="355.93" y="356" font-size="7">13.2</text>
+<rect x="347" y="80" width="7" height="7" fill="#bf5936"/><text x="357" y="87" font-size="10">64 B align</text>
+<rect x="131.00" y="110" width="200.05" height="5" fill="#bf5936"><title>64 B align · 11.9259</title></rect><text x="334.05" y="115" font-size="7">11.9</text>
+<rect x="131.00" y="141" width="184.58" height="5" fill="#bf5936"><title>64 B align · 11.0037</title></rect><text x="318.58" y="146" font-size="7">11</text>
+<rect x="131.00" y="172" width="225.81" height="5" fill="#bf5936"><title>64 B align · 13.4612</title></rect><text x="359.81" y="177" font-size="7">13.5</text>
+<rect x="131.00" y="203" width="203.17" height="5" fill="#bf5936"><title>64 B align · 12.1117</title></rect><text x="337.17" y="208" font-size="7">12.1</text>
+<rect x="131.00" y="234" width="230.05" height="5" fill="#bf5936"><title>64 B align · 13.7141</title></rect><text x="364.05" y="239" font-size="7">13.7</text>
+<rect x="131.00" y="265" width="201.32" height="5" fill="#bf5936"><title>64 B align · 12.0014</title></rect><text x="335.32" y="270" font-size="7">12</text>
+<rect x="131.00" y="296" width="231.67" height="5" fill="#bf5936"><title>64 B align · 13.8109</title></rect><text x="365.67" y="301" font-size="7">13.8</text>
+<rect x="131.00" y="327" width="216.78" height="5" fill="#bf5936"><title>64 B align · 12.9234</title></rect><text x="350.78" y="332" font-size="7">12.9</text>
+<rect x="131.00" y="358" width="176.37" height="5" fill="#bf5936"><title>64 B align · 10.5144</title></rect><text x="310.37" y="363" font-size="7">10.5</text>
+<text x="476" y="70" font-weight="bold">512 KiB savings (%)</text>
+<path d="M476.00 92 V374" stroke="#8b98a5"/>
+<rect x="476" y="80" width="7" height="7" fill="#576b80"/><text x="486" y="87" font-size="10">Packed</text>
+<rect x="476.00" y="96" width="274.11" height="5" fill="#576b80"><title>Packed · 16.2714</title></rect><text x="753.11" y="101" font-size="7">16.3</text>
+<rect x="476.00" y="127" width="274.67" height="5" fill="#576b80"><title>Packed · 16.3046</title></rect><text x="753.67" y="132" font-size="7">16.3</text>
+<rect x="476.00" y="158" width="270.28" height="5" fill="#576b80"><title>Packed · 16.044</title></rect><text x="749.28" y="163" font-size="7">16</text>
+<rect x="476.00" y="189" width="274.40" height="5" fill="#576b80"><title>Packed · 16.2888</title></rect><text x="753.40" y="194" font-size="7">16.3</text>
+<rect x="476.00" y="220" width="268.90" height="5" fill="#576b80"><title>Packed · 15.9625</title></rect><text x="747.90" y="225" font-size="7">16</text>
+<rect x="476.00" y="251" width="274.33" height="5" fill="#576b80"><title>Packed · 16.2848</title></rect><text x="753.33" y="256" font-size="7">16.3</text>
+<rect x="476.00" y="282" width="270.89" height="5" fill="#576b80"><title>Packed · 16.0805</title></rect><text x="749.89" y="287" font-size="7">16.1</text>
+<rect x="476.00" y="313" width="271.26" height="5" fill="#576b80"><title>Packed · 16.1022</title></rect><text x="750.26" y="318" font-size="7">16.1</text>
+<rect x="476.00" y="344" width="280.00" height="5" fill="#576b80"><title>Packed · 16.6212</title></rect><text x="759.00" y="349" font-size="7">16.6</text>
+<rect x="584" y="80" width="7" height="7" fill="#167a78"/><text x="594" y="87" font-size="10">Map</text>
+<rect x="476.00" y="103" width="232.88" height="5" fill="#167a78"><title>Map · 13.8241</title></rect><text x="711.88" y="108" font-size="7">13.8</text>
+<rect x="476.00" y="134" width="226.53" height="5" fill="#167a78"><title>Map · 13.4469</title></rect><text x="705.53" y="139" font-size="7">13.4</text>
+<rect x="476.00" y="165" width="247.86" height="5" fill="#167a78"><title>Map · 14.7133</title></rect><text x="726.86" y="170" font-size="7">14.7</text>
+<rect x="476.00" y="196" width="235.70" height="5" fill="#167a78"><title>Map · 13.9915</title></rect><text x="714.70" y="201" font-size="7">14</text>
+<rect x="476.00" y="227" width="255.48" height="5" fill="#167a78"><title>Map · 15.1659</title></rect><text x="734.48" y="232" font-size="7">15.2</text>
+<rect x="476.00" y="258" width="236.98" height="5" fill="#167a78"><title>Map · 14.0677</title></rect><text x="715.98" y="263" font-size="7">14.1</text>
+<rect x="476.00" y="289" width="251.84" height="5" fill="#167a78"><title>Map · 14.9498</title></rect><text x="730.84" y="294" font-size="7">14.9</text>
+<rect x="476.00" y="320" width="242.44" height="5" fill="#167a78"><title>Map · 14.3914</title></rect><text x="721.44" y="325" font-size="7">14.4</text>
+<rect x="476.00" y="351" width="222.08" height="5" fill="#167a78"><title>Map · 13.1829</title></rect><text x="701.08" y="356" font-size="7">13.2</text>
+<rect x="692" y="80" width="7" height="7" fill="#bf5936"/><text x="702" y="87" font-size="10">64 B align</text>
+<rect x="476.00" y="110" width="200.68" height="5" fill="#bf5936"><title>64 B align · 11.9128</title></rect><text x="679.68" y="115" font-size="7">11.9</text>
+<rect x="476.00" y="141" width="184.91" height="5" fill="#bf5936"><title>64 B align · 10.9765</title></rect><text x="663.91" y="146" font-size="7">11</text>
+<rect x="476.00" y="172" width="226.62" height="5" fill="#bf5936"><title>64 B align · 13.4526</title></rect><text x="705.62" y="177" font-size="7">13.5</text>
+<rect x="476.00" y="203" width="203.76" height="5" fill="#bf5936"><title>64 B align · 12.0953</title></rect><text x="682.76" y="208" font-size="7">12.1</text>
+<rect x="476.00" y="234" width="225.29" height="5" fill="#bf5936"><title>64 B align · 13.3738</title></rect><text x="704.29" y="239" font-size="7">13.4</text>
+<rect x="476.00" y="265" width="201.69" height="5" fill="#bf5936"><title>64 B align · 11.9727</title></rect><text x="680.69" y="270" font-size="7">12</text>
+<rect x="476.00" y="296" width="232.39" height="5" fill="#bf5936"><title>64 B align · 13.7948</title></rect><text x="711.39" y="301" font-size="7">13.8</text>
+<rect x="476.00" y="327" width="217.46" height="5" fill="#bf5936"><title>64 B align · 12.9087</title></rect><text x="696.46" y="332" font-size="7">12.9</text>
+<rect x="476.00" y="358" width="176.54" height="5" fill="#bf5936"><title>64 B align · 10.4796</title></rect><text x="655.54" y="363" font-size="7">10.5</text>
+</g></svg>
