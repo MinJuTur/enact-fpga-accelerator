@@ -16,3 +16,8 @@
 /experiments/exp011/inputs.py text eol=lf
 /results/exp011/all/selection.json text eol=crlf
 /results/exp011/all/patch_metrics.csv text eol=crlf
+
+# Preserve the EXP-014 final audit evidence and replay digests across checkouts.
+/experiments/exp014/phase6*.py text eol=lf
+/results/exp014/phase6/**/*.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/results/exp014/phase6/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol

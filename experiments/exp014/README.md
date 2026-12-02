@@ -10,6 +10,8 @@ Phase 4의 전체 개발 비교·동일 총예산 검증·기본 형식 선정�
 
 Phase 5의 보류 평가 절차, 실행 범위와 검증 보완은 [Phase 5 명세](phase5.md)에 있고, 조건별 결과와 다음 감사 근거는 [Phase 5 보고서](../../results/exp014/phase5/README.md)에 있다.
 
+Phase 6의 통합 조건 manifest, 증거 보존 및 격리 재현은 [최종 감사 보고서](../../results/exp014/phase6/README.md)에 있다.
+
 ## 연구 질문과 가설
 
 이미 양자화된 입력을 무손실로 표현하면서 B3의 순서와 정수 출력을 보존하고, 메타데이터와 복원 비용을 포함한 경계별 바이트를 줄일 수 있는가? Exact/rounded unity의 빈도 및 cell ordinal의 연속성이 schedule 절감의 근거다. X는 H2D와 kernel 읽기에서 더 큰 비중을 차지하므로 행 단위 압축의 잠재량도 확인한다. 바이트 순절감이 없거나 복원 자원·host 비용이 이득을 상쇄하면 기준 형식 A를 유지한다.

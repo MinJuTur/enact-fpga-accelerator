@@ -1,0 +1,195 @@
+{
+  "protocol": {
+    "frozen_commit": "ef96705454d16474e6fc079217e1ec05bd5db2c5",
+    "protocol_git_blob": "33cfc842c1bbb5dd4702a27c9917eb08b5c14c70",
+    "protocol_blob_sha256": "eaf357d086e70f4e771214b2e399248e3413ff72fed657b62cdcfbac78c85607",
+    "protocol_worktree_sha256": "eaf357d086e70f4e771214b2e399248e3413ff72fed657b62cdcfbac78c85607",
+    "development_lf_sha256": {
+      "experiments/exp014/wire.py": "ffdcdac89674d1ae14229083856a6ba5123a8f0738d9bb5a8ce0b34d631d9408",
+      "experiments/exp014/compressed.py": "8525d3854f31fb71d79c7ccec31571174b9a788b2ea67baa9f3ab1fc104a646d",
+      "experiments/exp014/phase4.py": "4dfc7f5c8b57787e720f3486ccb84ef29f6a5977b88e6abef63cb2ae56e05d37",
+      "experiments/exp014/phase4_models.py": "a8c77067cca6d6e9671be74b78bb7154fcb1789c45996169307c2ac01e1262a2",
+      "experiments/exp014/phase4_report.py": "a90b5dc82db94558a6e26a460fdcb1ee75bd4bd29357761160ed41c51b8c663e",
+      "results/exp014/phase4/packets.csv": "0be2374bc020f6112dcecddb778a6d6c0cdc3bfb3a6d2bfe91ea7c391182f27e",
+      "results/exp014/phase4/baseline-ledgers.csv": "6fdb0854246250c2ecb60594f475909b99e47d9f3e625357f5533a46ea657f7f",
+      "results/exp014/phase4/traffic.csv": "f76c1c6f1a0073ebe735dfbce056e66ce4ef6223e95268ad749448f22f32eb45",
+      "results/exp014/phase4/timing.csv": "581454512dacd9a49e9280f58a597f3886c11c92e9fe1030e7b1bbbcffa8f1f5",
+      "results/exp014/phase4/break-even.csv": "51335b5468bbc6236d9ec9bccd788c8ce0df47485e3e2ab7cc895429c226c7a0",
+      "results/exp014/phase4/validation.json": "f5485e30a5540355551a0f87bd48f64d92d0094f05e5494f2ca033ec286cbb96",
+      "results/exp014/phase4/README.md": "9bb742ebe42129596ae593a174a833d64390e4a32b6ff4a9e95de36660f88d6d"
+    },
+    "exp013_commit": "f81caf06482807f934591c0e4f0dad16f98391fd",
+    "exp013_dependency_count": 61
+  },
+  "ancestry": [
+    {
+      "phase": 1,
+      "parent": "f81caf06482807f934591c0e4f0dad16f98391fd",
+      "commit": "d57f2f2370dd159ade6a25f5b907b7692f969636",
+      "files": [
+        "M\texperiments/exp014/README.md",
+        "A\tresults/exp014/README.md",
+        "A\tresults/exp014/b3-value-64.json"
+      ]
+    },
+    {
+      "phase": 2,
+      "parent": "d57f2f2370dd159ade6a25f5b907b7692f969636",
+      "commit": "3c8f8df9bf5c9242583ead4d4e6d93142644e77f",
+      "files": [
+        "M\texperiments/exp014/README.md",
+        "A\texperiments/exp014/boundaries.py",
+        "A\texperiments/exp014/cache_replay.py",
+        "A\texperiments/exp014/phase2.md",
+        "A\texperiments/exp014/phase2.py",
+        "A\texperiments/exp014/publish.py",
+        "A\texperiments/exp014/test_wire.py",
+        "A\texperiments/exp014/wire.py",
+        "A\tresults/exp014/phase2/README.md",
+        "A\tresults/exp014/phase2/alternate-streams.csv",
+        "A\tresults/exp014/phase2/boundaries.csv",
+        "A\tresults/exp014/phase2/cache-replay.json",
+        "A\tresults/exp014/phase2/candidates.csv",
+        "A\tresults/exp014/phase2/run.json",
+        "A\tresults/exp014/phase2/workload-details.json",
+        "A\tresults/exp014/phase2/workload.csv"
+      ]
+    },
+    {
+      "phase": 3,
+      "parent": "3c8f8df9bf5c9242583ead4d4e6d93142644e77f",
+      "commit": "51dc89649b90c46661ac4d8f1ea5e2e19969ee6a",
+      "files": [
+        "M\texperiments/exp014/README.md",
+        "A\texperiments/exp014/compressed.py",
+        "A\texperiments/exp014/packed_access.py",
+        "A\texperiments/exp014/phase3.md",
+        "A\texperiments/exp014/phase3.py",
+        "A\texperiments/exp014/test_compressed.py",
+        "A\tresults/exp014/phase3/README.md",
+        "A\tresults/exp014/phase3/boundaries.csv",
+        "A\tresults/exp014/phase3/fallback-timing.json",
+        "A\tresults/exp014/phase3/packets.csv",
+        "A\tresults/exp014/phase3/run.json",
+        "A\tresults/exp014/phase3/validation.json"
+      ]
+    },
+    {
+      "phase": 4,
+      "parent": "51dc89649b90c46661ac4d8f1ea5e2e19969ee6a",
+      "commit": "ef96705454d16474e6fc079217e1ec05bd5db2c5",
+      "files": [
+        "M\texperiments/exp014/README.md",
+        "M\texperiments/exp014/compressed.py",
+        "A\texperiments/exp014/evaluation-protocol.json",
+        "A\texperiments/exp014/phase4.md",
+        "A\texperiments/exp014/phase4.py",
+        "A\texperiments/exp014/phase4_models.py",
+        "A\texperiments/exp014/phase4_report.py",
+        "M\texperiments/exp014/wire.py",
+        "A\tresults/exp014/phase4/README.md",
+        "A\tresults/exp014/phase4/ablation.csv",
+        "A\tresults/exp014/phase4/alignment.csv",
+        "A\tresults/exp014/phase4/baseline-ledgers.csv",
+        "A\tresults/exp014/phase4/break-even.csv",
+        "A\tresults/exp014/phase4/comparison.svg",
+        "A\tresults/exp014/phase4/main-comparison.csv",
+        "A\tresults/exp014/phase4/packets.csv",
+        "A\tresults/exp014/phase4/run.json",
+        "A\tresults/exp014/phase4/timing.csv",
+        "A\tresults/exp014/phase4/traffic.csv",
+        "A\tresults/exp014/phase4/validation.json"
+      ]
+    },
+    {
+      "phase": 5,
+      "parent": "ef96705454d16474e6fc079217e1ec05bd5db2c5",
+      "commit": "981692040211ac56a1ac1abf47e60e0eb0b917f4",
+      "files": [
+        "M\texperiments/exp014/README.md",
+        "A\texperiments/exp014/phase5.md",
+        "A\texperiments/exp014/phase5.py",
+        "A\texperiments/exp014/phase5_report.py",
+        "A\tresults/exp014/phase5/README.md",
+        "A\tresults/exp014/phase5/alignment-comparison.csv",
+        "A\tresults/exp014/phase5/alignment.csv",
+        "A\tresults/exp014/phase5/baseline-ledgers.csv",
+        "A\tresults/exp014/phase5/break-even.csv",
+        "A\tresults/exp014/phase5/comparison.svg",
+        "A\tresults/exp014/phase5/condition-manifest.csv",
+        "A\tresults/exp014/phase5/development-held-out.csv",
+        "A\tresults/exp014/phase5/packets.csv",
+        "A\tresults/exp014/phase5/primary.csv",
+        "A\tresults/exp014/phase5/run.json",
+        "A\tresults/exp014/phase5/timing-summary.csv",
+        "A\tresults/exp014/phase5/timing.csv",
+        "A\tresults/exp014/phase5/traffic.csv",
+        "A\tresults/exp014/phase5/validation.json"
+      ]
+    }
+  ],
+  "counted_conditions": {
+    "4": {
+      "packets": 64,
+      "direct_csr": 8,
+      "trace": 16,
+      "B": 64,
+      "full": 11,
+      "reused": 5,
+      "traffic": 192
+    },
+    "5": {
+      "packets": 30,
+      "direct_csr": 15,
+      "trace": 20,
+      "B": 60,
+      "full": 15,
+      "reused": 5,
+      "traffic": 180
+    }
+  },
+  "manifest_families": {
+    "historical_value": 1,
+    "historical_packet": 40,
+    "historical_packet_trace": 4,
+    "packet": 94,
+    "value_and_access_trace": 36,
+    "boundary": 372
+  },
+  "phase6_source_sha256": {
+    "phase6.py": "f7517992ae00804c78dc7bf613f1071397541f3e9e8208595a2572417f96af1f",
+    "phase6_checks.py": "ee5cbcb38fca95fd5b8d6c78353b1a8f0147384e4c13ebbfa37022a646c52376",
+    "phase6_replay.py": "ed6f96e3d34704c0f613f88e2958eaae8005bc461f8e12578e082bd6b6749a6c"
+  },
+  "phase3_phase4_matching_packets": 32,
+  "phase2_full_local_histogram_verified": true,
+  "representative": {
+    "development": {
+      "patch": "patch_3_2",
+      "precision": "F18",
+      "budget_kib": 64,
+      "memory": "M1",
+      "formats": [
+        "B0",
+        "C3",
+        "C7"
+      ],
+      "raw_sha256": "05f7d358a06a720507ae7816b7988ccf94194af58fc26b7c13ce0e57db883300",
+      "trace_sha256": "a57ff393cbfb00255e10038f49716cecfc8736926ea3e53af63daa3519446ce9"
+    },
+    "isolated_held_out": {
+      "patch": "patch_6_0",
+      "checkout": "981692040211ac56a1ac1abf47e60e0eb0b917f4",
+      "checkout_status": "## exp/014-serialization...origin/exp/014-serialization",
+      "protocol_worktree_original_sha256": "eaf357d086e70f4e771214b2e399248e3413ff72fed657b62cdcfbac78c85607",
+      "protocol_worktree_isolated_sha256": "0cb9adcca4a54bba9a917f244fa104ca52e631c2df62cc6240caf31d3cfcc9c9",
+      "matched_files": [
+        "packets.csv",
+        "traffic.csv",
+        "alignment.csv",
+        "validation.json"
+      ],
+      "timings_excluded": true
+    }
+  }
+}
