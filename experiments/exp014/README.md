@@ -4,6 +4,8 @@ Phase 1은 EXP-010~013의 근거 검토, B3 기준 재현과 후속 평가 명�
 
 Phase 2의 고정폭 패킷 규약, 개발 워크로드 분석과 재현 명령은 [Phase 2 명세](phase2.md), 결과는 [Phase 2 보고서](../../results/exp014/phase2/README.md)에 있다.
 
+Phase 3의 X1/X3 및 S1/S2/S3 wire 규약과 검증 조건은 [Phase 3 명세](phase3.md), 대표 패치의 실측 바이트와 정확성은 [Phase 3 보고서](../../results/exp014/phase3/README.md)에 있다.
+
 ## 연구 질문과 가설
 
 이미 양자화된 입력을 무손실로 표현하면서 B3의 순서와 정수 출력을 보존하고, 메타데이터와 복원 비용을 포함한 경계별 바이트를 줄일 수 있는가? Exact/rounded unity의 빈도 및 cell ordinal의 연속성이 schedule 절감의 근거다. X는 H2D와 kernel 읽기에서 더 큰 비중을 차지하므로 행 단위 압축의 잠재량도 확인한다. 바이트 순절감이 없거나 복원 자원·host 비용이 이득을 상쇄하면 기준 형식 A를 유지한다.
