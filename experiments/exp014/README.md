@@ -1,6 +1,6 @@
 # EXP-014 — FPGA 입력 직렬화 및 무손실 압축
 
-로컬 Phase 1~7 정리 완료, main 병합 전이다. [최종 결과](../../results/exp014/final-summary.md) · [재현](../../results/exp014/reproducibility/README.md) · [EXP-015 입력](../../results/exp014/handoff.md)
+Phase 1~7 및 최종 감사 완료; [PR #8](https://github.com/MinJuTur/enact-fpga-accelerator/pull/8) main 병합(fd75831f, 2026-12-03). 아래 Phase별 명세와 계획은 실험 당시 기록이다. [최종 결과](../../results/exp014/final-summary.md) · [재현](../../results/exp014/reproducibility/README.md) · [EXP-015 입력](../../results/exp014/handoff.md)
 
 Phase 1은 EXP-010~013의 근거 검토, B3 기준 재현과 후속 평가 명세까지 다룬다. 검증 기록은 [Phase 1 결과](../../results/exp014/README.md)에 있다.
 

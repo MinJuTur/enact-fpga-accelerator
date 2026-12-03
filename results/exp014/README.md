@@ -1,6 +1,6 @@
 # EXP-014 결과
 
-로컬 최종 정리 완료, main 병합 전이다. [최종 요약과 그림](final-summary.md) · [논문·발표 문안](paper-and-talk.md) · [EXP-015 입력](handoff.md) · [재현 안내](reproducibility/README.md)
+최종 정리·감사 완료; [PR #8](https://github.com/MinJuTur/enact-fpga-accelerator/pull/8) main 병합(fd75831f, 2026-12-03). 아래 Phase별 결과는 실행 당시 기록이다. [최종 요약과 그림](final-summary.md) · [논문·발표 문안](paper-and-talk.md) · [EXP-015 입력](handoff.md) · [재현 안내](reproducibility/README.md)
 
 ## Phase 1 — B3 기준 재현
 

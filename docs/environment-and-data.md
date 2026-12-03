@@ -1,13 +1,13 @@
 # 개발 환경 및 ENACT 데이터
 
-2026-11-30 갱신. 아래 최신 검증 환경과 데이터 감사는 EXP-010/011의 저장소 기록을 기준으로 하며, 2026-11-28 초기 환경 및 파일 목록 기록은 이력으로 보존한다.
+2026-12-03 상태 갱신. 아래 환경 및 데이터 감사의 원래 근거는 EXP-010/011이며 2026-11-28 초기 환경 및 파일 목록은 이력으로 보존한다. EXP-012~014는 동일 Windows Python 3.11.9 환경을 재사용해 최종 감사 및 main 병합을 완료했다. [EXP-014 재현 안내](../results/exp014/reproducibility/README.md) · [EXP-015 전달](../results/exp014/handoff.md).
 
 ## 현재 검증 환경 (EXP-010/011)
 
 - Windows x64, Python 3.11.9 전용 가상환경, Intel Core i7-1360P, RAM 31.57 GiB. 기존 EXP-001~005용 Python 3.14.3 `.venv`는 보존한다.
 - 직접 의존성: NumPy 1.26.4, SciPy 1.13.1, pandas 2.2.2, Shapely 2.0.5, GeoPandas 1.0.1, AnnData 0.10.8, h5py 3.11.0, psutil 7.2.2, threadpoolctl 3.6.0. [고정 목록](../experiments/exp010/requirements.txt). GEOS 3.11.4 (EXP-010 기록).
 - EXP-010: BLAS 1스레드, patch_3_2 성능 측정 및 patch_4_0 정확성 검증. EXP-011: threadpool limit=1, 42개 패치 분석. [EXP-010 환경](../results/exp010/full/metadata.json), [EXP-011 환경](../results/exp011/all/metadata.json).
-- 최종 재현성 검증: [EXP-010](../results/exp010/reproducibility/README.md), [EXP-011](../results/exp011/reproducibility/README.md). 실제 데이터 성능/전체 42패치 재실행을 각각 수행한 것은 아니다. EXP-012는 동일 Python 3.11.9 환경을 우선 재사용하며 실제 실행 전 버전/경로를 다시 확인한다. 전체 ENACT CLI, HLS/FPGA 실행은 미검증.
+- 최종 재현성 검증: [EXP-010](../results/exp010/reproducibility/README.md), [EXP-011](../results/exp011/reproducibility/README.md). 실제 데이터 성능/전체 42패치 재실행을 각각 수행한 것은 아니다. EXP-012~014는 동일 Python 3.11.9 환경을 재사용했다. 후속 실행 전 버전/경로를 다시 확인한다. 전체 ENACT CLI, HLS/FPGA 실행은 미검증.
 
 ## 최신 데이터 감사 (EXP-011)
 

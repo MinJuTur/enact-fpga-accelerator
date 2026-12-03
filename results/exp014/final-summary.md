@@ -1,6 +1,6 @@
 # EXP-014 최종 연구 결과
 
-**로컬 실험·최종 감사·문서 정리 완료. Main 병합 전이다.** 감사 기준은 `be7c3e177c2af7a7d1ee5024eac1f50f5647e6e1`이다. 공동 기록의 상태는 별도로 관리한다.
+**실험·최종 감사·문서 정리 완료 및 main 반영 완료(2026-12-03).** [PR #8](https://github.com/MinJuTur/enact-fpga-accelerator/pull/8) main 병합(fd75831f, 2026-12-03). 감사 기준은 `be7c3e177c2af7a7d1ee5024eac1f50f5647e6e1`이다. 공동 기록의 상태는 별도로 관리한다.
 
 ## 확정한 연구 설계
 
