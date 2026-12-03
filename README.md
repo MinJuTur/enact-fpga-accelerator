@@ -39,7 +39,8 @@ EXP-001~005는 patch_3_2 초기 분석/실험 및 Windows 로컬 재현 완료, 
 | EXP-011 | [42개 패치 workload 분석](results/exp011/README.md), [최종 재현성](results/exp011/reproducibility/README.md), PR #3 병합. Full 기여 중 exact unity 77.77%, 입력 payload 재사용 상한 11.21%, 출력 희소성 97.52%. 모두 동일 조직의 패치이며 실제 FPGA 성능 아님. |
 | EXP-012 | 완료; [PR #6](https://github.com/MinJuTur/enact-fpga-accelerator/pull/6) main 병합(667af4f). 개발 4패치·64/512 KiB의 8/8 조합에서 B3 Ordered direct cell-cached가 측정 비교군 최저; 최저 B3 Temp 대비 논리적 kernel DRAM 48.25–50.53% 감소. [결과](results/exp012/README.md), [EXP-013 설계 조건](results/exp012/exp013-design-conditions.md). FPGA 실측 아님. |
 | EXP-013 | 개발·held-out 평가, 최종 감사와 대표 재현 완료. 개발 8개 완전 비교에서 B3와 동일 경로의 Adaptive가 공동 최저였고, held-out 8개 완전 비교에서 B3가 단독 최저였다. Held-out 64 KiB의 두 조합은 용량 상계로 그룹 제외. [결과](results/exp013/README.md) · [재현 절차](results/exp013/reproducibility/README.md) |
-| EXP-014~015 | 예정: 전송 형식, 시스템 성능 모델. [EXP-013 전달 조건](results/exp013/handoff.md) |
+| EXP-014 | 로컬 최종 정리·감사 완료, main 병합 전. C3의 실제 packed H2D 가중 절감 31.36%, 논리 kernel DRAM 약 16% 절감. [최종 결과](results/exp014/final-summary.md) · [재현](results/exp014/reproducibility/README.md) |
+| EXP-015 | 예정. 비동기 스트리밍 및 시스템 모델. [EXP-014 모델 입력](results/exp014/handoff.md) |
 | EXP-006~009, 016~018 | 팀원 담당, 공동 기록에 완료/초기 실험 결과가 등록됨. 팀원 코드의 저장소 통합 및 인터페이스 확정은 별도. |
 
 [실험 관리 문서](docs/experiment-plan.md) · [재현성 규칙](experiments/README.md) · [환경 및 데이터 안내](docs/environment-and-data.md)

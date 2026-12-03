@@ -14,8 +14,8 @@
 | EXP-011 | 다중 패치 특성 및 재사용 상한 | 완료; [결과](../results/exp011/README.md), [최종 검증](../results/exp011/reproducibility/README.md), PR #3 병합 |
 | EXP-012 | 메모리 계층별 트래픽 모델 및 검산 | 완료; [실험 안내](../experiments/exp012/README.md), [결과](../results/exp012/README.md), [최종 검증](../results/exp012/reproducibility/README.md), PR #6 main 병합(667af4f) |
 | EXP-013 | 메모리 제약 기반 세포 그룹 스케줄링 | 최종 감사·대표 재현 완료. B3 Ordered direct Cell-cached 선택. [결과](../results/exp013/README.md) |
-| EXP-014 | 하드웨어 친화적 직렬화 및 무손실 압축 | 예정 |
-| EXP-015 | 비동기 스트리밍 및 전체 성능 모델 | 예정 |
+| EXP-014 | 하드웨어 친화적 직렬화 및 무손실 압축 | 로컬 최종 정리·감사 완료, main 병합 전. [최종 결과](../results/exp014/final-summary.md) |
+| EXP-015 | 비동기 스트리밍 및 전체 성능 모델 | 예정. [모델 입력 및 재측정 범위](../results/exp014/handoff.md) |
 | EXP-016~018 | 팀원 데이터 형식, 슬롯 제어, 다중 패치 정밀도 | 공동 기록상 초기 실험 완료; 코드 통합 및 최종 형식 합의 별도 |
 
 EXP-001~005 로컬 재현 검증 결과: [PR #1 코멘트](https://github.com/MinJuTur/enact-fpga-accelerator/pull/1#issuecomment-7240983805).

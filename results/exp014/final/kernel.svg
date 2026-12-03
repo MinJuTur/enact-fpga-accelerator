@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="475" height="389" viewBox="0 0 475 389">
+<rect width="475" height="389" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#182532" font-size="12">
+<text x="18" y="26" font-weight="bold" font-size="19">C3 kernel DRAM savings by budget</text>
+<text x="18" y="48">Logical trace accounting; C3/M1 vs B0/M0; D development, H held out</text>
+<rect x="12" y="94" width="451" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="112">patch_3_2 · D</text>
+<rect x="12" y="125" width="451" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="143">patch_3_5 · D</text>
+<rect x="12" y="156" width="451" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="174">patch_5_5 · D</text>
+<rect x="12" y="187" width="451" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="205">patch_1_2 · D</text>
+<rect x="12" y="218" width="451" height="29" rx="2" fill="#edf5f7"/><text x="21" y="236">patch_6_0 · H</text>
+<rect x="12" y="249" width="451" height="29" rx="2" fill="#edf5f7"/><text x="21" y="267">patch_4_5 · H</text>
+<rect x="12" y="280" width="451" height="29" rx="2" fill="#edf5f7"/><text x="21" y="298">patch_5_0 · H</text>
+<rect x="12" y="311" width="451" height="29" rx="2" fill="#edf5f7"/><text x="21" y="329">patch_1_3 · H</text>
+<rect x="12" y="342" width="451" height="29" rx="2" fill="#edf5f7"/><text x="21" y="360">patch_2_4 · H</text>
+<text x="131" y="70" font-weight="bold">Savings (%)</text>
+<path d="M131.00 92 V374" stroke="#8b98a5"/>
+<rect x="131" y="80" width="7" height="7" fill="#576b80"/><text x="141" y="87" font-size="10">64 KiB</text>
+<rect x="131.00" y="96" width="273.38" height="5" fill="#576b80"><title>64 KiB · 16.2971</title></rect><text x="407.38" y="101" font-size="7">16.3</text>
+<rect x="131.00" y="127" width="274.39" height="5" fill="#576b80"><title>64 KiB · 16.3575</title></rect><text x="408.39" y="132" font-size="7">16.4</text>
+<rect x="131.00" y="158" width="269.37" height="5" fill="#576b80"><title>64 KiB · 16.058</title></rect><text x="403.37" y="163" font-size="7">16.1</text>
+<rect x="131.00" y="189" width="273.65" height="5" fill="#576b80"><title>64 KiB · 16.3134</title></rect><text x="407.65" y="194" font-size="7">16.3</text>
+<rect x="131.00" y="220" width="276.53" height="5" fill="#576b80"><title>64 KiB · 16.4852</title></rect><text x="410.53" y="225" font-size="7">16.5</text>
+<rect x="131.00" y="251" width="273.98" height="5" fill="#576b80"><title>64 KiB · 16.3328</title></rect><text x="407.98" y="256" font-size="7">16.3</text>
+<rect x="131.00" y="282" width="270.11" height="5" fill="#576b80"><title>64 KiB · 16.1021</title></rect><text x="404.11" y="287" font-size="7">16.1</text>
+<rect x="131.00" y="313" width="270.46" height="5" fill="#576b80"><title>64 KiB · 16.1234</title></rect><text x="404.46" y="318" font-size="7">16.1</text>
+<rect x="131.00" y="344" width="280.00" height="5" fill="#576b80"><title>64 KiB · 16.6919</title></rect><text x="414.00" y="349" font-size="7">16.7</text>
+<rect x="293" y="80" width="7" height="7" fill="#167a78"/><text x="303" y="87" font-size="10">512 KiB</text>
+<rect x="131.00" y="103" width="272.95" height="5" fill="#167a78"><title>512 KiB · 16.2714</title></rect><text x="406.95" y="108" font-size="7">16.3</text>
+<rect x="131.00" y="134" width="273.50" height="5" fill="#167a78"><title>512 KiB · 16.3046</title></rect><text x="407.50" y="139" font-size="7">16.3</text>
+<rect x="131.00" y="165" width="269.13" height="5" fill="#167a78"><title>512 KiB · 16.044</title></rect><text x="403.13" y="170" font-size="7">16</text>
+<rect x="131.00" y="196" width="273.24" height="5" fill="#167a78"><title>512 KiB · 16.2888</title></rect><text x="407.24" y="201" font-size="7">16.3</text>
+<rect x="131.00" y="227" width="267.77" height="5" fill="#167a78"><title>512 KiB · 15.9625</title></rect><text x="401.77" y="232" font-size="7">16</text>
+<rect x="131.00" y="258" width="273.17" height="5" fill="#167a78"><title>512 KiB · 16.2848</title></rect><text x="407.17" y="263" font-size="7">16.3</text>
+<rect x="131.00" y="289" width="269.74" height="5" fill="#167a78"><title>512 KiB · 16.0805</title></rect><text x="403.74" y="294" font-size="7">16.1</text>
+<rect x="131.00" y="320" width="270.11" height="5" fill="#167a78"><title>512 KiB · 16.1022</title></rect><text x="404.11" y="325" font-size="7">16.1</text>
+<rect x="131.00" y="351" width="278.81" height="5" fill="#167a78"><title>512 KiB · 16.6212</title></rect><text x="412.81" y="356" font-size="7">16.6</text>
+</g></svg>

@@ -1,0 +1,144 @@
+{
+  "csr": {
+    "patch_3_2/F18/B0": {
+      "passed": true,
+      "canonical": true,
+      "arithmetic_mode": "value",
+      "output_nnz": 3836572,
+      "sha256": {
+        "indptr": "831ccfb551d98e696079b663c18bc264835a821c861dd4f304592b8f0406e98d",
+        "indices": "e0e0ab2c328c2fe0b9549cfed99c52cb84fe055aa5a4f12c72cfd3cee1023e95",
+        "values": "e3e3d35ec3312bd2b5fa990e8662fcb28d07395cd39b44b461bc7d4bd6a175e6",
+        "overflow": "535a1dc5baf7790de27be65b6b44a4f62b5a2083abb8897cf4aca1e05a698dea"
+      },
+      "support_mismatches": 0,
+      "value_mismatches": 0,
+      "overflow_mismatches": 0,
+      "max_abs_error": 0,
+      "output_overflow_count": 0,
+      "reference_statistics": {
+        "zero_weight": 0,
+        "quantized_zero": 54,
+        "exact_unity": 136398,
+        "rounded_unity": 0,
+        "active_contributions": 4401076,
+        "overflowed_keys": 0
+      }
+    },
+    "patch_3_2/F18/C7": {
+      "passed": true,
+      "canonical": true,
+      "arithmetic_mode": "value",
+      "output_nnz": 3836572,
+      "sha256": {
+        "indptr": "831ccfb551d98e696079b663c18bc264835a821c861dd4f304592b8f0406e98d",
+        "indices": "e0e0ab2c328c2fe0b9549cfed99c52cb84fe055aa5a4f12c72cfd3cee1023e95",
+        "values": "e3e3d35ec3312bd2b5fa990e8662fcb28d07395cd39b44b461bc7d4bd6a175e6",
+        "overflow": "535a1dc5baf7790de27be65b6b44a4f62b5a2083abb8897cf4aca1e05a698dea"
+      },
+      "support_mismatches": 0,
+      "value_mismatches": 0,
+      "overflow_mismatches": 0,
+      "max_abs_error": 0,
+      "output_overflow_count": 0,
+      "reference_statistics": {
+        "zero_weight": 0,
+        "quantized_zero": 54,
+        "exact_unity": 136398,
+        "rounded_unity": 0,
+        "active_contributions": 4401076,
+        "overflowed_keys": 0
+      }
+    }
+  },
+  "packet_access": {
+    "64KiB/B0": {
+      "budget_kib": 64,
+      "capacity": {
+        "total": 65536,
+        "cache": 15984,
+        "accumulator": 47952,
+        "reserve": 1600
+      },
+      "trace_sha256": "eaab1d8508378eea71b3564a5c42bac3b95c72a7a049832f57e5c4134eef6f18",
+      "misses": 169598,
+      "cache_hits": 80,
+      "adjacent_hits": 1,
+      "evictions": 168336,
+      "oversized_active_edges": 118,
+      "cache_peak": 15984,
+      "staging_peak": 1020,
+      "raw_x_payload": 26395080,
+      "raw_x_pointer": 2713568,
+      "map_probes": 2762286,
+      "map_read_bytes": 11049144,
+      "schedule_and_header_bytes": 2036860
+    },
+    "512KiB/B0": {
+      "budget_kib": 512,
+      "capacity": {
+        "total": 524288,
+        "cache": 130672,
+        "accumulator": 392016,
+        "reserve": 1600
+      },
+      "trace_sha256": "f20855384a7d7c02c34c8b04b8daf7aaf9192277a19cedf36ffe45e9f822111e",
+      "misses": 169087,
+      "cache_hits": 591,
+      "adjacent_hits": 1,
+      "evictions": 167079,
+      "oversized_active_edges": 118,
+      "cache_peak": 130672,
+      "staging_peak": 1020,
+      "raw_x_payload": 26316426,
+      "raw_x_pointer": 2705392,
+      "map_probes": 2753922,
+      "map_read_bytes": 11015688,
+      "schedule_and_header_bytes": 2036860
+    },
+    "64KiB/C7": {
+      "budget_kib": 64,
+      "capacity": {
+        "total": 65536,
+        "cache": 15984,
+        "accumulator": 47952,
+        "reserve": 1600
+      },
+      "trace_sha256": "eaab1d8508378eea71b3564a5c42bac3b95c72a7a049832f57e5c4134eef6f18",
+      "misses": 169598,
+      "cache_hits": 80,
+      "adjacent_hits": 1,
+      "evictions": 168336,
+      "oversized_active_edges": 118,
+      "cache_peak": 15984,
+      "staging_peak": 1020,
+      "raw_x_payload": 17596720,
+      "raw_x_pointer": 1356784,
+      "map_probes": 2762286,
+      "map_read_bytes": 11049144,
+      "schedule_and_header_bytes": 1043454
+    },
+    "512KiB/C7": {
+      "budget_kib": 512,
+      "capacity": {
+        "total": 524288,
+        "cache": 130672,
+        "accumulator": 392016,
+        "reserve": 1600
+      },
+      "trace_sha256": "f20855384a7d7c02c34c8b04b8daf7aaf9192277a19cedf36ffe45e9f822111e",
+      "misses": 169087,
+      "cache_hits": 591,
+      "adjacent_hits": 1,
+      "evictions": 167079,
+      "oversized_active_edges": 118,
+      "cache_peak": 130672,
+      "staging_peak": 1020,
+      "raw_x_payload": 17544284,
+      "raw_x_pointer": 1352696,
+      "map_probes": 2753922,
+      "map_read_bytes": 11015688,
+      "schedule_and_header_bytes": 1043454
+    }
+  }
+}

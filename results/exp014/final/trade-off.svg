@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="389" viewBox="0 0 820 389">
+<rect width="820" height="389" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#182532" font-size="12">
+<text x="18" y="26" font-weight="bold" font-size="19">C7 incremental savings and host cost</text>
+<text x="18" y="48">64 KiB; 8 GB/s PCIe and 16 GB/s DRAM assumed; D development, H held out</text>
+<rect x="12" y="94" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="112">patch_3_2 · D</text>
+<rect x="12" y="125" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="143">patch_3_5 · D</text>
+<rect x="12" y="156" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="174">patch_5_5 · D</text>
+<rect x="12" y="187" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="205">patch_1_2 · D</text>
+<rect x="12" y="218" width="796" height="29" rx="2" fill="#edf5f7"/><text x="21" y="236">patch_6_0 · H</text>
+<rect x="12" y="249" width="796" height="29" rx="2" fill="#edf5f7"/><text x="21" y="267">patch_4_5 · H</text>
+<rect x="12" y="280" width="796" height="29" rx="2" fill="#edf5f7"/><text x="21" y="298">patch_5_0 · H</text>
+<rect x="12" y="311" width="796" height="29" rx="2" fill="#edf5f7"/><text x="21" y="329">patch_1_3 · H</text>
+<rect x="12" y="342" width="796" height="29" rx="2" fill="#edf5f7"/><text x="21" y="360">patch_2_4 · H</text>
+<text x="131" y="70" font-weight="bold">Extra actual H2D saving (kB)</text>
+<path d="M131.00 92 V374" stroke="#8b98a5"/>
+<rect x="131" y="80" width="7" height="7" fill="#576b80"/><text x="141" y="87" font-size="10">C7 vs C3</text>
+<rect x="131.00" y="96" width="280.00" height="5" fill="#576b80"><title>C7 vs C3 · 993.406</title></rect><text x="414.00" y="101" font-size="7">993</text>
+<rect x="131.00" y="127" width="101.47" height="5" fill="#576b80"><title>C7 vs C3 · 360.003</title></rect><text x="235.47" y="132" font-size="7">360</text>
+<rect x="131.00" y="158" width="164.93" height="5" fill="#576b80"><title>C7 vs C3 · 585.144</title></rect><text x="298.93" y="163" font-size="7">585</text>
+<rect x="131.00" y="189" width="209.58" height="5" fill="#576b80"><title>C7 vs C3 · 743.565</title></rect><text x="343.58" y="194" font-size="7">744</text>
+<rect x="131.00" y="220" width="1.46" height="5" fill="#576b80"><title>C7 vs C3 · 5.176</title></rect><text x="135.46" y="225" font-size="7">5.18</text>
+<rect x="131.00" y="251" width="89.12" height="5" fill="#576b80"><title>C7 vs C3 · 316.179</title></rect><text x="223.12" y="256" font-size="7">316</text>
+<rect x="131.00" y="282" width="125.61" height="5" fill="#576b80"><title>C7 vs C3 · 445.641</title></rect><text x="259.61" y="287" font-size="7">446</text>
+<rect x="131.00" y="313" width="247.98" height="5" fill="#576b80"><title>C7 vs C3 · 879.792</title></rect><text x="381.98" y="318" font-size="7">880</text>
+<rect x="131.00" y="344" width="121.45" height="5" fill="#576b80"><title>C7 vs C3 · 430.877</title></rect><text x="255.45" y="349" font-size="7">431</text>
+<text x="476" y="70" font-weight="bold">Time (ms), measured vs modeled</text>
+<path d="M477.69 92 V374" stroke="#8b98a5"/>
+<rect x="476" y="80" width="7" height="7" fill="#576b80"/><text x="486" y="87" font-size="10">Encode delta</text>
+<rect x="477.69" y="96" width="204.31" height="5" fill="#576b80"><title>Encode delta · 23.827</title></rect><text x="685.00" y="101" font-size="7">23.8</text>
+<rect x="477.69" y="127" width="58.22" height="5" fill="#576b80"><title>Encode delta · 6.7894</title></rect><text x="538.91" y="132" font-size="7">6.79</text>
+<rect x="476.00" y="158" width="1.69" height="5" fill="#576b80"><title>Encode delta · -0.1973</title></rect><text x="480.69" y="163" font-size="7">-0.197</text>
+<rect x="477.69" y="189" width="58.35" height="5" fill="#576b80"><title>Encode delta · 6.8051</title></rect><text x="539.04" y="194" font-size="7">6.81</text>
+<rect x="477.69" y="220" width="1.74" height="5" fill="#576b80"><title>Encode delta · 0.203</title></rect><text x="482.43" y="225" font-size="7">0.203</text>
+<rect x="477.69" y="251" width="5.15" height="5" fill="#576b80"><title>Encode delta · 0.6003</title></rect><text x="485.84" y="256" font-size="7">0.6</text>
+<rect x="477.69" y="282" width="56.63" height="5" fill="#576b80"><title>Encode delta · 6.6046</title></rect><text x="537.32" y="287" font-size="7">6.6</text>
+<rect x="477.69" y="313" width="278.31" height="5" fill="#576b80"><title>Encode delta · 32.4573</title></rect><text x="759.00" y="318" font-size="7">32.5</text>
+<rect x="477.69" y="344" width="25.05" height="5" fill="#576b80"><title>Encode delta · 2.9217</title></rect><text x="505.74" y="349" font-size="7">2.92</text>
+<rect x="638" y="80" width="7" height="7" fill="#167a78"/><text x="648" y="87" font-size="10">Serial upper bound</text>
+<rect x="477.69" y="103" width="2.13" height="5" fill="#167a78"><title>Serial upper bound · 0.248352</title></rect><text x="482.82" y="108" font-size="7">0.248</text>
+<rect x="477.69" y="134" width="0.77" height="5" fill="#167a78"><title>Serial upper bound · 0.0900008</title></rect><text x="481.46" y="139" font-size="7">0.09</text>
+<rect x="477.69" y="165" width="1.25" height="5" fill="#167a78"><title>Serial upper bound · 0.146286</title></rect><text x="481.95" y="170" font-size="7">0.146</text>
+<rect x="477.69" y="196" width="1.59" height="5" fill="#167a78"><title>Serial upper bound · 0.185891</title></rect><text x="482.29" y="201" font-size="7">0.186</text>
+<rect x="477.69" y="227" width="0.01" height="5" fill="#167a78"><title>Serial upper bound · 0.001294</title></rect><text x="480.70" y="232" font-size="7">0.00129</text>
+<rect x="477.69" y="258" width="0.68" height="5" fill="#167a78"><title>Serial upper bound · 0.0790447</title></rect><text x="481.37" y="263" font-size="7">0.079</text>
+<rect x="477.69" y="289" width="0.96" height="5" fill="#167a78"><title>Serial upper bound · 0.11141</title></rect><text x="481.65" y="294" font-size="7">0.111</text>
+<rect x="477.69" y="320" width="1.89" height="5" fill="#167a78"><title>Serial upper bound · 0.219948</title></rect><text x="482.58" y="325" font-size="7">0.22</text>
+<rect x="477.69" y="351" width="0.92" height="5" fill="#167a78"><title>Serial upper bound · 0.107719</title></rect><text x="481.62" y="356" font-size="7">0.108</text>
+</g></svg>

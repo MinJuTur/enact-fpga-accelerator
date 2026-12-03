@@ -1,0 +1,810 @@
+{
+  "patch": "patch_2_4",
+  "budget_kib": 64,
+  "selection": "Frozen low-sharing case with the recorded extra eviction",
+  "inputs": {
+    "fingerprints": {
+      "sha256": {
+        "bins": "f0b38fc9acd77ba37466c6857278723e9e6a639f5dad87582765ad77270120f9",
+        "cells": "1b06d5fe8f23105fff0d1c59e82256eb707dad7423599ddf29e9ec482a917c17",
+        "reference": "d7184f62189248b666b5fa1c7cb4938f6dd7921328bb66574ebb609c0a72eb40",
+        "lookup": "3b2dd233a1d075e5313a9ab5e9cfdf5ad31eddcbb34c2c1bee0f8b10f7a13213",
+        "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+      },
+      "exp011_match": true,
+      "manifest_sha256": "e5c5e420fb629ba75cd5b4f321ba46672504a0f075c4cb3c6cd7ed1dd72854e2",
+      "metadata_sha256": "9a4eb922beb8f164ca727f2abec0d17a7ccd6218b90953587fc4945a6218042c"
+    },
+    "signatures": {
+      "shape": [
+        300068,
+        18085
+      ],
+      "identities": {
+        "bin_ids": "b2ca08f96a48edd9a23bdc4689aabe4b7ff2ab234e8bb193a9293c5b93182cd4",
+        "cell_ids": "e7cd63c55bcff44f32237baafda979b03a212308f29021bb24bb9d05059fc811",
+        "feature_position_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678"
+      },
+      "canonical_csr_sha256": {
+        "indptr": "b114093b54a469151b4915e48e8e4af7e3cea677e8a43eeda9d92e0905758103",
+        "indices": "8bef27dae409b9990d2eda5b6744417de48e339ac14b128a0d1b058848f84eab",
+        "counts": "86c15c6673a2a43123891c9a2be6e1358c42c1ef418199eca4e63cd96af6b987"
+      },
+      "edge_sha256": {
+        "bin": "a21f1b66948f0b03c36f5498677fa7762dec7a72d7ccbd4cab92da044d93b1e5",
+        "cell": "7e9e2b747c2b8fcc3772f05fbced530fb592afc824ed36546efddf53600be1db",
+        "weight": "7284fe420f6c79f51914573d9aab64e1d1305a485744a8e4619066072a42065d"
+      },
+      "schedule_sha256": {
+        "permutation": "2079e285b04ff905757cbc4e3a6fedc162307ad21f82d9f48ac43124eb003881",
+        "last": "cd5dd5e1f3eb0c9353f61c953db688b4a17d83ba713772e63e4d643cf2c64a1d"
+      },
+      "raw_contributions": 1079132
+    },
+    "exp011": {
+      "input_metrics": {
+        "bins": 300068,
+        "cells": 5332,
+        "features": 18085,
+        "edges": 71005,
+        "input_nnz": 2413977,
+        "contributions": 1079132,
+        "zero_weight_edges": 0,
+        "unity_edges": 63171
+      },
+      "expected_float64_output_nnz": 955662,
+      "metrics_sha256": "e0886f04ca14067e645b9173236d4ac8ad5db4aee1fb2ee66dc374a58d022927"
+    },
+    "linked_bins": 67063,
+    "shared_bins": 3895,
+    "shared_bin_fraction": 0.05807971608785768
+  },
+  "packets": {
+    "F18": {
+      "packet_bytes": 5416112,
+      "sha256": "329d54ed8d54864f981ed4375ca9563ab6bee1f9388bc33e543e254c6a102b40",
+      "sections": {
+        "header": 64,
+        "linked_map": 268252,
+        "pointers": 268256,
+        "entries": 4027480,
+        "edges": 852060,
+        "run_headers": 0,
+        "padding": 0
+      },
+      "active_contributions": 1079029,
+      "round_trip": "pass",
+      "fallback": false,
+      "csr": {
+        "passed": true,
+        "canonical": true,
+        "arithmetic_mode": "value",
+        "output_nnz": 955569,
+        "sha256": {
+          "indptr": "7c4de7bf3ad2a8f8cefd55003f029db41ac4fb718c8d999897eeedbada3f29b4",
+          "indices": "a4369789a92ede72900f3e35d2a47f000e96949f783d681d8b279674e56f0af3",
+          "values": "5dff6b25ed688a02ce2c6a9109c329f0eee9d176ca206c592d9f0380a851b5e1",
+          "overflow": "a5b502894093e0a7bcd95268c0304a4055005b726d5ddb87392b39e93829d2d8"
+        },
+        "support_mismatches": 0,
+        "value_mismatches": 0,
+        "overflow_mismatches": 0,
+        "max_abs_error": 0,
+        "output_overflow_count": 0,
+        "reference_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 7,
+          "exact_unity": 63171,
+          "rounded_unity": 0,
+          "active_contributions": 1079029,
+          "overflowed_keys": 0
+        }
+      }
+    },
+    "F23": {
+      "packet_bytes": 5416112,
+      "sha256": "be4162f7fe9b9b733f456fb857de401b726caed4849927d1dedc1122a61a1cca",
+      "sections": {
+        "header": 64,
+        "linked_map": 268252,
+        "pointers": 268256,
+        "entries": 4027480,
+        "edges": 852060,
+        "run_headers": 0,
+        "padding": 0
+      },
+      "active_contributions": 1079102,
+      "round_trip": "pass",
+      "fallback": false
+    }
+  },
+  "models": {
+    "M0": {
+      "trace_sha256": "35008d1936d2bc6320dfb623a060297ef577d6c908b611a6d03158a57b816c19",
+      "model": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 6845984,
+          "h2d_schedule": 852124,
+          "d2h": 7687280
+        },
+        "dma_dram": {
+          "dma_preload": 7698108,
+          "dma_readback": 7687280
+        },
+        "accounted_kernel_bytes": 16310134,
+        "kernel_payload_bytes": 10287774,
+        "kernel_metadata_bytes": 6022360,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 6041220,
+            "metadata": 804764,
+            "entries": 1006870
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 852124,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 6041220,
+            "metadata": 1656888,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 5332,
+            "payload": 0,
+            "metadata": 85312,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 71005,
+            "payload": 0,
+            "metadata": 852060,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 70913,
+            "payload": 0,
+            "metadata": 1134608,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 69034,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 70913,
+            "payload": 6465498,
+            "metadata": 0,
+            "entries": 1077583
+          },
+          "index_read": {
+            "count": 5332,
+            "payload": 0,
+            "metadata": 85312,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 5330,
+            "payload": 3822276,
+            "metadata": 3865004,
+            "entries": 955569
+          },
+          "cell_finalized": {
+            "count": 5332,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 68787,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 12,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "adjacent_hit": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 84,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 7,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 3822276,
+            "metadata": 3865004,
+            "entries": 955569
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 3822276,
+            "metadata": 3865004,
+            "entries": 955569
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 16310134,
+        "status": "ok",
+        "capacity": {
+          "total": 65536,
+          "cache": 15984,
+          "accumulator": 47952,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 128,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 15984,
+          "resident": 10967,
+          "reserved": 24,
+          "staging": 1008,
+          "fifo": 16,
+          "io": 16,
+          "control": 128,
+          "pe": 16,
+          "accumulator": 10967,
+          "total": 27373
+        },
+        "capacity_checks": 4797567,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 7698112,
+          "spill": 7783424,
+          "temp": 10281354864,
+          "output": 11052831280,
+          "pointers": 11052831344,
+          "indices": 11052874008,
+          "values": 11438590888,
+          "end": 11824307768
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 11824307768,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 7698108,
+            "index": 85312,
+            "spill": 0,
+            "temp": 0,
+            "output": 7687280
+          },
+          "live_peak_bytes": {
+            "input": 7698108,
+            "index": 85312,
+            "spill": 0,
+            "temp": 0,
+            "output": 7687280,
+            "total": 15470700
+          },
+          "compact_region_footprint_bytes": 15470708,
+          "reserved_minus_compact_footprint_bytes": 11808837060,
+          "input_bytes": 7698108,
+          "index_bytes": 85312,
+          "final_csr_bytes": 7687280,
+          "compact_csr_alignment_bytes": 4,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 7,
+          "exact_unity": 63171,
+          "rounded_unity": 0,
+          "active_contributions": 1079029,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 6465498,
+          "x_pointer": 1134608,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 852124,
+          "address_index": 170624,
+          "output": 7687280,
+          "output_reorder": 0
+        }
+      },
+      "c3_kernel": 13587664,
+      "c3_breakdown": {
+        "x_payload": 4310332,
+        "x_pointer": 567304,
+        "partial_read": 0,
+        "partial_write": 0,
+        "schedule_control": 852124,
+        "address_index": 170624,
+        "output": 7687280,
+        "output_reorder": 0
+      },
+      "map_bytes": 4267660,
+      "c3_h2d": 5416112,
+      "c3_preload": 5416112
+    },
+    "M1": {
+      "trace_sha256": "96bec8a84236e44ef968c7a1f9415799d3d9b3aef10cc8f316e6ebd354ec78c4",
+      "model": {
+        "schema_version": 2,
+        "pcie": {
+          "h2d_x": 6845984,
+          "h2d_schedule": 852124,
+          "d2h": 7687280
+        },
+        "dma_dram": {
+          "dma_preload": 7698108,
+          "dma_readback": 7687280
+        },
+        "accounted_kernel_bytes": 16310134,
+        "kernel_payload_bytes": 10287774,
+        "kernel_metadata_bytes": 6022360,
+        "events": {
+          "h2d_x": {
+            "count": 1,
+            "payload": 6041220,
+            "metadata": 804764,
+            "entries": 1006870
+          },
+          "h2d_schedule": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 852124,
+            "entries": 0
+          },
+          "dma_preload": {
+            "count": 1,
+            "payload": 6041220,
+            "metadata": 1656888,
+            "entries": 0
+          },
+          "kernel_header": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 64,
+            "entries": 0
+          },
+          "index_init": {
+            "count": 5332,
+            "payload": 0,
+            "metadata": 85312,
+            "entries": 0
+          },
+          "schedule_read": {
+            "count": 71005,
+            "payload": 0,
+            "metadata": 852060,
+            "entries": 0
+          },
+          "x_pointer_read": {
+            "count": 70913,
+            "payload": 0,
+            "metadata": 1134608,
+            "entries": 0
+          },
+          "cache_fill": {
+            "count": 69034,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "input_read": {
+            "count": 70913,
+            "payload": 6465498,
+            "metadata": 0,
+            "entries": 1077583
+          },
+          "index_read": {
+            "count": 5332,
+            "payload": 0,
+            "metadata": 85312,
+            "entries": 0
+          },
+          "final_write": {
+            "count": 5330,
+            "payload": 3822276,
+            "metadata": 3865004,
+            "entries": 955569
+          },
+          "cell_finalized": {
+            "count": 5332,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_evict": {
+            "count": 68788,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "streamed_edge": {
+            "count": 12,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "adjacent_hit": {
+            "count": 1,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "cache_hit": {
+            "count": 84,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "zero_edge_skip": {
+            "count": 7,
+            "payload": 0,
+            "metadata": 0,
+            "entries": 0
+          },
+          "d2h": {
+            "count": 1,
+            "payload": 3822276,
+            "metadata": 3865004,
+            "entries": 955569
+          },
+          "dma_readback": {
+            "count": 1,
+            "payload": 3822276,
+            "metadata": 3865004,
+            "entries": 955569
+          }
+        },
+        "trace": null,
+        "kernel_dram_total_bytes": 16310134,
+        "status": "ok",
+        "capacity": {
+          "total": 65536,
+          "cache": 15960,
+          "accumulator": 47880,
+          "staging": 1024,
+          "fifo": 256,
+          "io": 128,
+          "control": 224,
+          "pe": 64
+        },
+        "peak": {
+          "cache": 15960,
+          "resident": 10967,
+          "reserved": 24,
+          "staging": 1008,
+          "fifo": 16,
+          "io": 16,
+          "control": 224,
+          "pe": 16,
+          "accumulator": 10967,
+          "total": 27469
+        },
+        "capacity_checks": 4797568,
+        "occupancy_trace": null,
+        "live": {
+          "resident": 0,
+          "spilled": 0,
+          "temporary": 0
+        },
+        "address_regions": {
+          "index": 7698112,
+          "spill": 7783424,
+          "temp": 10281354864,
+          "output": 11052831280,
+          "pointers": 11052831344,
+          "indices": 11052874008,
+          "values": 11438590888,
+          "end": 11824307768
+        },
+        "dram_high_water": {
+          "spill": 0,
+          "temp": 0
+        },
+        "dram_capacity": {
+          "reserved_address_span_bytes": 11824307768,
+          "append_high_water_bytes": {
+            "spill": 0,
+            "temp": 0
+          },
+          "live_bytes_at_end": {
+            "input": 7698108,
+            "index": 85312,
+            "spill": 0,
+            "temp": 0,
+            "output": 7687280
+          },
+          "live_peak_bytes": {
+            "input": 7698108,
+            "index": 85312,
+            "spill": 0,
+            "temp": 0,
+            "output": 7687280,
+            "total": 15470700
+          },
+          "compact_region_footprint_bytes": 15470708,
+          "reserved_minus_compact_footprint_bytes": 11808837060,
+          "input_bytes": 7698108,
+          "index_bytes": 85312,
+          "final_csr_bytes": 7687280,
+          "compact_csr_alignment_bytes": 4,
+          "peak_rows": {
+            "resident": 1,
+            "spilled": 0,
+            "temporary": 0
+          }
+        },
+        "spill_reload": {
+          "spilled_unique_rows": 0,
+          "read_back_unique_rows": 0,
+          "spill_events": 0,
+          "read_back_events": 0
+        },
+        "arithmetic_statistics": {
+          "zero_weight": 0,
+          "quantized_zero": 7,
+          "exact_unity": 63171,
+          "rounded_unity": 0,
+          "active_contributions": 1079029,
+          "overflowed_keys": 0
+        },
+        "breakdown": {
+          "x_payload": 6465498,
+          "x_pointer": 1134608,
+          "partial_read": 0,
+          "partial_write": 0,
+          "schedule_control": 852124,
+          "address_index": 170624,
+          "output": 7687280,
+          "output_reorder": 0
+        }
+      },
+      "c3_kernel": 13587664,
+      "c3_breakdown": {
+        "x_payload": 4310332,
+        "x_pointer": 567304,
+        "partial_read": 0,
+        "partial_write": 0,
+        "schedule_control": 852124,
+        "address_index": 170624,
+        "output": 7687280,
+        "output_reorder": 0
+      },
+      "map_bytes": 4267660,
+      "c3_h2d": 5416112,
+      "c3_preload": 5416112
+    }
+  },
+  "run": {
+    "git_head": "981692040211ac56a1ac1abf47e60e0eb0b917f4",
+    "git_status": "## exp/014-serialization\n M experiments/exp014/README.md\n?? experiments/exp014/phase6.py\n?? experiments/exp014/phase6_checks.py\n?? experiments/exp014/phase6_replay.py\n?? experiments/exp014/phase6b_replay.py\n?? results/exp014/phase6/",
+    "python": "3.11.9",
+    "interpreter": "enact-exp010",
+    "os": "Windows-10-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": 12,
+    "logical_cpus": 16,
+    "ram_bytes": 33898283008,
+    "threads": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "version": "0.3.23.dev"
+      },
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "version": "0.3.27"
+      }
+    ],
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": null
+    },
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "pandas": "2.2.2",
+      "shapely": "2.0.5",
+      "h5py": "3.11.0",
+      "anndata": "0.10.8",
+      "geopandas": "1.0.1",
+      "psutil": "7.2.2",
+      "threadpoolctl": "3.6.0"
+    },
+    "source_hashes": {
+      "experiments/exp012/formats.py": {
+        "working_tree_sha256": "f8c21135bb913a055a11b4ad80f486a3479dbaadcf7aa43cce431abc50f6f3c0",
+        "git_blob_sha256": "f8c21135bb913a055a11b4ad80f486a3479dbaadcf7aa43cce431abc50f6f3c0",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/key_slot.py": {
+        "working_tree_sha256": "1eb042fc8abf24543319a48a144891965b8b2d4d45a2405d24ed9b07e24dc8ec",
+        "git_blob_sha256": "1eb042fc8abf24543319a48a144891965b8b2d4d45a2405d24ed9b07e24dc8ec",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/ledger.py": {
+        "working_tree_sha256": "30766b295cd216b0083c9fa2efebb0a1b5f10e130c4d20e7b0492c5cc9abd4be",
+        "git_blob_sha256": "30766b295cd216b0083c9fa2efebb0a1b5f10e130c4d20e7b0492c5cc9abd4be",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/phase4.py": {
+        "working_tree_sha256": "4935df93ab409853f5bbb087d694eeb7fa229fb3d78c32808554fc9fb073582d",
+        "git_blob_sha256": "4935df93ab409853f5bbb087d694eeb7fa229fb3d78c32808554fc9fb073582d",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/phase4_report.py": {
+        "working_tree_sha256": "faff7bbaa53460313d64bdb7626a30c212d43372289524b700f25934f7cb0e1b",
+        "git_blob_sha256": "faff7bbaa53460313d64bdb7626a30c212d43372289524b700f25934f7cb0e1b",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/phase5.py": {
+        "working_tree_sha256": "eae58ff41cc794a0c43cfcba610b856bd503bf8d58530820619eb968773c00ba",
+        "git_blob_sha256": "eae58ff41cc794a0c43cfcba610b856bd503bf8d58530820619eb968773c00ba",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/phase5_report.py": {
+        "working_tree_sha256": "6166a1ecc63d21826ccc49fcc0e4eb80cabb0b72b582e98555161c1bf6fe0e5b",
+        "git_blob_sha256": "6166a1ecc63d21826ccc49fcc0e4eb80cabb0b72b582e98555161c1bf6fe0e5b",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/phase6.py": {
+        "working_tree_sha256": "d1ba96e82969bb442b368943867b8144e9d8c5225cef47bbae45fa8a6d3aa1d2",
+        "git_blob_sha256": "d1ba96e82969bb442b368943867b8144e9d8c5225cef47bbae45fa8a6d3aa1d2",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/phase7.py": {
+        "working_tree_sha256": "2ca6d61a7cd9c91ac264de0ed75ee4df2559b7b9d2e9aa663c2f31c040e54464",
+        "git_blob_sha256": "2ca6d61a7cd9c91ac264de0ed75ee4df2559b7b9d2e9aa663c2f31c040e54464",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/run.py": {
+        "working_tree_sha256": "b49faedbcd1f19dcdb02b884e92d20c5571cb16f45510114353778eeb2a63f33",
+        "git_blob_sha256": "b49faedbcd1f19dcdb02b884e92d20c5571cb16f45510114353778eeb2a63f33",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/test_model_b.py": {
+        "working_tree_sha256": "c3b405e2231ccad5262fa02e23159106023604c576f99c035b24d9a492b60b3f",
+        "git_blob_sha256": "c3b405e2231ccad5262fa02e23159106023604c576f99c035b24d9a492b60b3f",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/test_model_c.py": {
+        "working_tree_sha256": "ea065bc2fd19246100358cb6ba9ee4e2bda432fab8d479ef7f12e9a36818ada3",
+        "git_blob_sha256": "ea065bc2fd19246100358cb6ba9ee4e2bda432fab8d479ef7f12e9a36818ada3",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/test_phase3b.py": {
+        "working_tree_sha256": "a1abc691ebd4e319bd96e46c645af7dfe95646ccaedd4c04965088687f48da7d",
+        "git_blob_sha256": "a1abc691ebd4e319bd96e46c645af7dfe95646ccaedd4c04965088687f48da7d",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/test_phase4.py": {
+        "working_tree_sha256": "c4da823cd73f90a315980b666288e5c688679ef24ac733471a59284aee0a5bd8",
+        "git_blob_sha256": "c4da823cd73f90a315980b666288e5c688679ef24ac733471a59284aee0a5bd8",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/test_phase5.py": {
+        "working_tree_sha256": "070bc8bd1052777b35010c58f969e2644af60a9e058215c4dbe2b27ae23826d4",
+        "git_blob_sha256": "070bc8bd1052777b35010c58f969e2644af60a9e058215c4dbe2b27ae23826d4",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/test_phase7.py": {
+        "working_tree_sha256": "2919a66579db3e31ef9021621cc9c153882ca079166a31d6ca1f4808f54b2099",
+        "git_blob_sha256": "2919a66579db3e31ef9021621cc9c153882ca079166a31d6ca1f4808f54b2099",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/test_portable_evidence.py": {
+        "working_tree_sha256": "2c48f33303061911839235df588b46b8317cfb5054c145c3bcae4f7675426238",
+        "git_blob_sha256": "2c48f33303061911839235df588b46b8317cfb5054c145c3bcae4f7675426238",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/validation.py": {
+        "working_tree_sha256": "b13cb5aa8dfb2e02fb051a8840750c747812f89cbea8a7b0356bded82b51e7ca",
+        "git_blob_sha256": "b13cb5aa8dfb2e02fb051a8840750c747812f89cbea8a7b0356bded82b51e7ca",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/whole_cell.py": {
+        "working_tree_sha256": "36e83bcc5f8eccb53baab1ce03707ac35b03d545e99cb7e3b27b0bab2e82200b",
+        "git_blob_sha256": "36e83bcc5f8eccb53baab1ce03707ac35b03d545e99cb7e3b27b0bab2e82200b",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/workload.py": {
+        "working_tree_sha256": "aaf32f67b5c5b6a8d414c3701ae116d8329c7a568237861b517789167e94422d",
+        "git_blob_sha256": "aaf32f67b5c5b6a8d414c3701ae116d8329c7a568237861b517789167e94422d",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/formats.json": {
+        "working_tree_sha256": "f55a0a6621f7e42e8f0afe3d9083586ea7e7f09e9429a0c106465c6e4bc52cda",
+        "git_blob_sha256": "f55a0a6621f7e42e8f0afe3d9083586ea7e7f09e9429a0c106465c6e4bc52cda",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp012/phase2-formats.json": {
+        "working_tree_sha256": "1afa88befa09ec2d57bddd99424c541f32ad1dcde73041815a9b3adbb6c1d4bc",
+        "git_blob_sha256": "1afa88befa09ec2d57bddd99424c541f32ad1dcde73041815a9b3adbb6c1d4bc",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "src/memory_model.py": {
+        "working_tree_sha256": "cfc13acc900af426aabf1a52cbbc7fbdc820024292c31cda08417f22e957bc5a",
+        "git_blob_sha256": "8294e743745a1bb435e610e9780067e6e0b4c63e59ad8943a4b37e4849fe0cac",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "src/enact_data.py": {
+        "working_tree_sha256": "9e0b428cc3932f328d3b1ef012a409cda8e973b82b6c7b68318399c7220d4157",
+        "git_blob_sha256": "053ee6cc77e4360a9f7c0109855fd574e0f445a16f193a4dff58d6fc28e7bc45",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "src/extract_counts.py": {
+        "working_tree_sha256": "e6de16464d77975184595eae3d66e4ebaa87aa4e122c4fa48ed5701c30cd80fd",
+        "git_blob_sha256": "e6de16464d77975184595eae3d66e4ebaa87aa4e122c4fa48ed5701c30cd80fd",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp010/assignment.py": {
+        "working_tree_sha256": "9a25a9400a9106ea9b2220d901904899ce6371684ed9034eb291ca8e902edabe",
+        "git_blob_sha256": "9a25a9400a9106ea9b2220d901904899ce6371684ed9034eb291ca8e902edabe",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp010/validation.py": {
+        "working_tree_sha256": "208ef108d27bca5bfa4a25ffcaa200e9a0253c29726d15f3e3fa2d9c6d98e4c2",
+        "git_blob_sha256": "208ef108d27bca5bfa4a25ffcaa200e9a0253c29726d15f3e3fa2d9c6d98e4c2",
+        "equals_git_blob_after_crlf_to_lf": true
+      },
+      "experiments/exp011/inputs.py": {
+        "working_tree_sha256": "88a8299ba18d435cbc27c8acc18a3c39def33bd268ec1b768368cdad420748d6",
+        "git_blob_sha256": "88a8299ba18d435cbc27c8acc18a3c39def33bd268ec1b768368cdad420748d6",
+        "equals_git_blob_after_crlf_to_lf": true
+      }
+    },
+    "seed": null
+  },
+  "replay_source_sha256": "615806ddc347855f7d18fd23566a4a88baa074ac8c9242e6c36fea3a2b8ed32f",
+  "m1_additional_evictions": 1
+}

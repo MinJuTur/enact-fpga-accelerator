@@ -1,0 +1,17 @@
+{
+  "gene_fallback_encode": {
+    "median_us": 189.8780000010447,
+    "repeat": 3,
+    "calls_per_repeat": 1000
+  },
+  "gene_fallback_choose": {
+    "median_us": 3.038300001207972,
+    "repeat": 3,
+    "calls_per_repeat": 1000
+  },
+  "pointer_overflow_select_only": {
+    "median_us": 1.346700002613943,
+    "repeat": 3,
+    "calls_per_repeat": 1000
+  }
+}

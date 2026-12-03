@@ -1,0 +1,38 @@
+{
+  "source_sha256": "d950056dc95fef7187664fe2536ce52a98994b3e2fc32ba7f697cfdb47c446e2",
+  "prior_manifest_sha256": "6d9a0f1f8e7a4090d13f1bc4275bf451478771c9ba568534f979240232d24f15",
+  "prior_zip_sha256": "1b7aefe726fd6bd06441d2d76e471f253c5dcdc3544a7419b006b2b127a33ff9",
+  "counts": {
+    "development": {
+      "direct_csr": 8,
+      "trace": 16,
+      "B": 64,
+      "reused": 5,
+      "full": 11,
+      "packets": 64,
+      "fallback": 0
+    },
+    "held_out": {
+      "direct_csr": 15,
+      "trace": 20,
+      "B": 60,
+      "full": 15,
+      "reused": 5,
+      "packets": 30,
+      "fallback": 0
+    }
+  },
+  "shared_stage_observations_per_patch": 1,
+  "c3_format_encode_ranges_s": {
+    "development": {
+      "min": 0.006709599998430349,
+      "median": 0.02012895000370918,
+      "max": 0.03541419999237405
+    },
+    "held_out": {
+      "min": 0.0012529000014183111,
+      "median": 0.01235100000485545,
+      "max": 0.03793549999682
+    }
+  }
+}

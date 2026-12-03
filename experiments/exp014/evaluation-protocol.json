@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "experiment": "EXP-014",
+  "evaluation_phase": 5,
+  "status": "frozen_before_exp014_held_out_execution",
+  "holdout_scope": "Used by EXP-013; held out from EXP-014 format choice and tuning.",
+  "patches": [
+    "patch_6_0",
+    "patch_4_5",
+    "patch_5_0",
+    "patch_1_3",
+    "patch_2_4"
+  ],
+  "formats": {
+    "baseline": "B0",
+    "selected_default": "C3",
+    "predeclared_alternative": "C7",
+    "candidate_adaptation": "none"
+  },
+  "arithmetic": {
+    "primary": "F18/I11 value",
+    "sensitivity": "F23/I11 input round trip and bytes only",
+    "team_status": "candidates pending final team agreement"
+  },
+  "input": {
+    "assignment": "C",
+    "features": 18085,
+    "count": "u16",
+    "schedule": "B3 Ordered direct Cell-cached",
+    "quantization": "nearest-even; exact and rounded unity separately; retain q=0 edges and last; saturate with sticky overflow",
+    "output": "canonical ordered direct CSR"
+  },
+  "budgets_kib": [
+    64,
+    512
+  ],
+  "matrix": {
+    "f18_main_patch_budget_format_conditions": 30,
+    "packet_conditions_both_precisions": 30,
+    "paired_controls": "Execute same partition B0/M1 for each patch and budget; C3 and C7 use identical M1 trace if canonical input and policy match."
+  },
+  "memory": {
+    "baseline": {
+      "mode": "M0",
+      "reserve_bytes": 1600,
+      "cache_accumulator": {
+        "64": [
+          15984,
+          47952
+        ],
+        "512": [
+          130672,
+          392016
+        ]
+      }
+    },
+    "candidate_and_paired_B0": {
+      "mode": "M1",
+      "reserve_bytes": 1696,
+      "independent_decoder_state_bytes": 96,
+      "cache_accumulator": {
+        "64": [
+          15960,
+          47880
+        ],
+        "512": [
+          130648,
+          391944
+        ]
+      }
+    },
+    "cache": "whole-row LRU, decoded 6 B entries; 25% of usable memory",
+    "scratch": "128 B I/O, up to 100 B bound with one ingress beat and no overlapping second ingress, 1024 B bin staging, 256 B output FIFO, 64 B PE scratch. Keep independent decoder state live through X miss. Exceedance is infeasible under this protocol."
+  },
+  "layout": {
+    "wire": "B0 v1, C3/C7 v2, 64 B headers, little-endian, naturally packed and no implicit alignment",
+    "address": "u32 map dense-to-original; u32/u64 entry offset; widen before base+stride*offset and check u64",
+    "primary_map_policy": "EXP-013 logical ledger, no separately priced map probes",
+    "map_sensitivity": "Probe sorted map on misses only after original ordinal staging/cache tag check; charge 4 B per actual binary-search probe equally for B0 and candidates",
+    "alignment_sensitivity": [
+      "16/64 B packet tail",
+      "16/64 B section boundary",
+      "4 KiB DMA blocks with last 64 B beat and fixed full-block comparison",
+      "independent 16/64 B pointer and payload range rounding; no inter-request burst coalescing"
+    ]
+  },
+  "fallback": {
+    "gene": "Select u16 only if feature count <=65536 and max feature position <=65535.",
+    "pointer": "Select u32 only if all entry offsets fit u32 and terminal offset equals linked nnz.",
+    "independent": true,
+    "actual_wire_identifier_required": true,
+    "report": "Report requested and selected widths, fallback reason and actual bytes. B0 remains baseline; retain packed layout and requested schedule."
+  },
+  "validation": {
+    "inputs": "Match EXP-011 H5/CSV fingerprints, full feature identities, topology and B3 permutation. Regenerate actual bytes; independently check q, flags, entries and counts, last, edge identity and order.",
+    "csr": "For each patch, compute F18 B0/C3/C7 CSR from decoded packets and match a fresh independent indptr/indices/value/sticky-overflow oracle. Verify active contributions and no missing/duplicate edges or entries. Full F18 B0 value checks for each partition; documented exact-identity trace reuse allowed for C3/C7.",
+    "failure": "Preserve failures, fallback, and infeasible records with condition and reason. No removal from denominators, fabricated zeros or substitute support/F23 ledgers. Byte benefit claims require both baseline and candidate to pass."
+  },
+  "host_timing": {
+    "warmups": 1,
+    "repeats": 3,
+    "thread_limit": 1,
+    "stages": [
+      "Assignment C load incl. input I/O",
+      "B3 order",
+      "linked X",
+      "quantization",
+      "common structural validation",
+      "format selection",
+      "section materialization",
+      "join",
+      "software decode",
+      "source audit/hash"
+    ],
+    "totals": "Separate production prep plus encode from common validation and experimental audit. Record each repeat, median/range and sampled RSS. Software decode is reported separately from FPGA."
+  },
+  "boundaries": {
+    "primary": "B: packet H2D and encoded preload; trace-cost schedule/pointer/X; preserve index/partials/CSR, D2H and readback.",
+    "secondary": [
+      "A1: conditional streaming expansion, original preload and same-partition kernel",
+      "A2: charge an additional whole packet write and read before original preload; report compressed+expanded peak"
+    ],
+    "reporting": "Separate M0 baseline, same-partition B0, pure format change, total change and optional map overhead; report hardware timing as unverified."
+  },
+  "analysis_rules": [
+    "Treat C3 as the frozen default and C7 as the fixed comparative alternative, with no per-patch threshold or adaptive selection.",
+    "Require bit-exact verification, same-total capacity, nonnegative measured H2D gains and separately report modeled kernel gains and counterexamples.",
+    "Compare C7 incremental bytes and conditional bandwidth break-even; keep advisory interpretation separate from the frozen choice. No tune or retune based on held-out outcomes.",
+    "Report results per patch and budget. A zero gain, loss, or unverified candidate is a finding. Preserve source and result hashes and model versus measurement scope."
+  ],
+  "development": {
+    "base_commit": "51dc89649b90c46661ac4d8f1ea5e2e19969ee6a",
+    "source_sha256": {
+      "experiments/exp014/wire.py": "ffdcdac89674d1ae14229083856a6ba5123a8f0738d9bb5a8ce0b34d631d9408",
+      "experiments/exp014/compressed.py": "8525d3854f31fb71d79c7ccec31571174b9a788b2ea67baa9f3ab1fc104a646d",
+      "experiments/exp014/phase4.py": "4dfc7f5c8b57787e720f3486ccb84ef29f6a5977b88e6abef63cb2ae56e05d37",
+      "experiments/exp014/phase4_models.py": "a8c77067cca6d6e9671be74b78bb7154fcb1789c45996169307c2ac01e1262a2",
+      "experiments/exp014/phase4_report.py": "a90b5dc82db94558a6e26a460fdcb1ee75bd4bd29357761160ed41c51b8c663e"
+    },
+    "result_sha256": {
+      "results/exp014/phase4/packets.csv": "92bfeb1bdb5f17e43dcb6e96cf763c5402b618fb6caeb3f55c31d3faf7902361",
+      "results/exp014/phase4/baseline-ledgers.csv": "b3c482b09a011b1afb67aa011fb156bea7b18b0e0f3c6014d7d858b41f95cc05",
+      "results/exp014/phase4/traffic.csv": "5213f13fdb9e387f07cd031b23baa806ca595495d5bca7a251ac5728d2c9b696",
+      "results/exp014/phase4/timing.csv": "68b277fd285f33d514c4a8b53a3ec41eeca3da167c00895b36fcb87b1b748f2e",
+      "results/exp014/phase4/break-even.csv": "ef4ed5d0b7619f1e9fb2c58cd593cc3d954d867f8f2f5d1839f7e404d0860114",
+      "results/exp014/phase4/validation.json": "f5485e30a5540355551a0f87bd48f64d92d0094f05e5494f2ca033ec286cbb96",
+      "results/exp014/phase4/README.md": "9bb742ebe42129596ae593a174a833d64390e4a32b6ff4a9e95de36660f88d6d"
+    },
+    "source_lf_normalized_sha256": {
+      "experiments/exp014/wire.py": "ffdcdac89674d1ae14229083856a6ba5123a8f0738d9bb5a8ce0b34d631d9408",
+      "experiments/exp014/compressed.py": "8525d3854f31fb71d79c7ccec31571174b9a788b2ea67baa9f3ab1fc104a646d",
+      "experiments/exp014/phase4.py": "4dfc7f5c8b57787e720f3486ccb84ef29f6a5977b88e6abef63cb2ae56e05d37",
+      "experiments/exp014/phase4_models.py": "a8c77067cca6d6e9671be74b78bb7154fcb1789c45996169307c2ac01e1262a2",
+      "experiments/exp014/phase4_report.py": "a90b5dc82db94558a6e26a460fdcb1ee75bd4bd29357761160ed41c51b8c663e"
+    },
+    "result_lf_normalized_sha256": {
+      "results/exp014/phase4/packets.csv": "0be2374bc020f6112dcecddb778a6d6c0cdc3bfb3a6d2bfe91ea7c391182f27e",
+      "results/exp014/phase4/baseline-ledgers.csv": "6fdb0854246250c2ecb60594f475909b99e47d9f3e625357f5533a46ea657f7f",
+      "results/exp014/phase4/traffic.csv": "f76c1c6f1a0073ebe735dfbce056e66ce4ef6223e95268ad749448f22f32eb45",
+      "results/exp014/phase4/timing.csv": "581454512dacd9a49e9280f58a597f3886c11c92e9fe1030e7b1bbbcffa8f1f5",
+      "results/exp014/phase4/break-even.csv": "51335b5468bbc6236d9ec9bccd788c8ce0df47485e3e2ab7cc895429c226c7a0",
+      "results/exp014/phase4/validation.json": "f5485e30a5540355551a0f87bd48f64d92d0094f05e5494f2ca033ec286cbb96",
+      "results/exp014/phase4/README.md": "9bb742ebe42129596ae593a174a833d64390e4a32b6ff4a9e95de36660f88d6d"
+    },
+    "hash_semantics": "sha256 is the run/worktree byte hash; lf_normalized_sha256 normalizes CRLF for checkout portability."
+  }
+}
