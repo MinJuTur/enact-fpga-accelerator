@@ -42,6 +42,6 @@ B0 기본의 ideal/nominal/restricted prepared makespan은 개발 **0.843/0.843/
 - Phase 2A는 배타적 stage 측정과 원본 파일/희소 출력/CSV 경계를 기록했다. Phase 2B는 4패치의 full/prepared 및 B0/C3 실측을 제공했다. Phase 2C는 scalar/vector와 CPU CSR 후보를 동일 입력에서 비교해 vectorized FPGA Host와 기존 CPU canonicalization을 채택했다. Phase 2A의 당시 소스 지문은 Phase 2B의 역사 기록과 대조했다.
 - Phase 3 소프트웨어 입력 1,944개를 원시 타이밍에서 다시 계산했다. Phase 4는 전체 993개, 정상 완료 993개, 이벤트 27,804개다. Phase 5는 장치 30조건, 시퀀스 1,935개 중 **1,875개 정상 완료와 60개 B0 용량 제외**, 기본 시나리오 이벤트 42,000개다. Host 실측 workload는 개발 4개와 보류 5개이며 모델 조건 수와 별개다.
 - EXP-014 LF-normalized 공개 소스 15개와 raw ZIP 엔트리 45개를 검산했다. EXP-015 evidence ZIP과 개별 항목은 raw bytes SHA-256으로 보호한다. Phase 5 최종 review 산출물 25개를 확인했다.
-- 108개 회귀 테스트가 통과했다. 원본 ENACT 데이터와 Git 메타데이터가 없는 격리 소스 복제본에서 Phase 3 투영을 재산출하고, Phase 4/5의 결정적 산출물 12/25개와 최종 표·그림의 바이트 일치를 확인했다. 커밋 이후 clean checkout 검증은 후속 작업이다.
+- PR #9 병합 커밋 `e8fe1594ff4d52dc705fce73580d55045a8e3eba`의 clean checkout에서 원본 ENACT 데이터 없이 회귀 테스트 108/108을 통과했다. Phase 3 투영을 재산출했고, Phase 4/5의 결정적 산출물 12/25개와 최종 CSV·SVG·설정 14개가 바이트 단위로 일치했다. 두 단계의 실행 출처 handoff JSON은 바이트 비교에서 제외했으며 Host/CPU 원시 타이밍은 보존본을 사용했다. [PR #9](https://github.com/MinJuTur/enact-fpga-accelerator/pull/9)
 
 [문서 및 PowerShell 재현](handoff.md) · [시간·버퍼 비교](overlap-by-boundary.svg) · [형식 trade-off](format-tradeoff.svg) · [Host 벡터화](host-vectorization.svg) · [CPU 대비](cpu-vs-fpga.svg) · [대역폭](bandwidth-crossing.svg) · [장치 가정](device-assumptions.json)
