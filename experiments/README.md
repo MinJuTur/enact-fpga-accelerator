@@ -1,6 +1,6 @@
 # 실험 코드 및 재현 규칙
 
-2026-12-03 기준 EXP-001~005는 patch_3_2 초기 분석/실험 및 Windows 로컬 재현 완료, EXP-010~014는 최종 감사 및 main 병합 완료다. EXP-014는 [PR #8](https://github.com/MinJuTur/enact-fpga-accelerator/pull/8) main 병합(fd75831f, 2026-12-03)이며 EXP-015는 예정이다. [EXP-001~005 재현 안내](reproduction.md), [EXP-010](exp010/README.md), [EXP-011](exp011/README.md), [EXP-012](exp012/README.md), [EXP-013](exp013/README.md), [EXP-014](exp014/README.md), [EXP-014 재현성](../results/exp014/reproducibility/README.md), [EXP-015 전달](../results/exp014/handoff.md)을 참고한다. EXP-006~009 및 EXP-016~018은 팀원 공동 기록을 참조하며 코드는 합의 후 통합한다.
+2026-12-04 기준 EXP-001~005는 patch_3_2 초기 분석/실험 및 Windows 로컬 재현 완료, EXP-010~015는 최종 감사 및 main 병합 완료다. EXP-014는 [PR #8](https://github.com/MinJuTur/enact-fpga-accelerator/pull/8)(fd75831f, 2026-12-03), EXP-015는 [PR #9](https://github.com/MinJuTur/enact-fpga-accelerator/pull/9)(e8fe1594, 2026-12-04)이다. [EXP-001~005 재현 안내](reproduction.md), [EXP-010](exp010/README.md), [EXP-011](exp011/README.md), [EXP-012](exp012/README.md), [EXP-013](exp013/README.md), [EXP-014](exp014/README.md), [EXP-015](exp015/README.md), [EXP-014 재현성](../results/exp014/reproducibility/README.md), [EXP-015 최종 재현성](../results/exp015/final/handoff.md)을 참고한다. EXP-015는 병합 커밋의 원본 없는 clean checkout에서 회귀 108/108 및 보존 근거 기반 모델 재현을 확인했다. 실제 FPGA 실행·합성은 미검증이다. EXP-006~009 및 EXP-016~018은 팀원 공동 기록을 참조하며 코드는 합의 후 통합한다.
 
 실험 구현 시 README에 목적, 가설, 입력 데이터/패치·유전자 집합·버전, 실행 명령, 의존성, 비교군·통제 조건, random seed(해당 시), 결과 파일과 검증 방법을 기록한다. 실제 실행 환경(CPU/RAM/OS/Python/라이브러리 버전, 스레드 수)과 Git commit SHA를 함께 남긴다.
 

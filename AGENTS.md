@@ -7,7 +7,7 @@
 - 소프트웨어융합최신기술 Lab2, 학부생 2인 팀. 2026-12-11 10분 발표, 2026-12-14 IEEE 형식 4페이지 논문 제출.
 - 대상: ENACT spatial transcriptomics의 weighted-by-area bin-to-cell assignment. bin×gene sparse matrix X와 cell×bin sparse weight matrix W에 대해 Y = W @ X.
 - 단일 연결 bin의 가중치는 1, 공유 bin의 가중치는 교차 면적에 기반한다. 연결은 ENACT의 intersects 규칙을 따르며, 면적 0인 경계 접촉이나 다중 연결을 임의 제거하지 않는다.
-- 제안: CPU의 공간 전처리 및 스케줄링, FPGA의 가중 기여/누적, 메모리 제약 기반 그룹 스케줄링, 가중치 1 bypass, 고정소수점 PE, 데이터 인코딩과 비동기 스트리밍을 검증한다. 구체 인터페이스와 적용 여부는 공동 합의 및 실험 근거에 따른다.
+- 제안: CPU의 공간 전처리 및 스케줄링, FPGA의 가중 기여/누적, 메모리 제약 기반 Cell-cached 스케줄링(그룹화 비교 포함), 가중치 1 bypass, 고정소수점 PE, 데이터 인코딩과 비동기 스트리밍을 검증한다. 구체 인터페이스와 적용 여부는 공동 합의 및 실험 근거에 따른다.
 - 실제 FPGA 구현은 필수 아님. 소프트웨어 측정, 모델, HLS 추정/합성, 실제 FPGA 측정은 서로 구별한다. FPGA 성능이나 에너지 이득을 측정한 것처럼 주장하지 않는다.
 
 ## 2. 먼저 읽을 문서와 코드
@@ -21,7 +21,7 @@
 - 공식 공동 기록은 [Google Drive 실험 기록](https://docs.google.com/spreadsheets/d/1h_ajsqVRgZDUoHta6z5Ul9aXK-RNBIIt4lev2ZhBpJU/edit). 접근이 없으면 사용자 또는 ChatGPT가 제공한 명세를 사용하고 최신 상태를 추측하지 않는다. 팀원 문서/코드는 승인 없이 수정하지 않는다.
 - ENACT 논문: https://doi.org/10.1093/bioinformatics/btaf094 ; upstream: https://github.com/Sanofi-Public/enact-pipeline. 비교한 upstream commit 및 수정 사항은 명시한다.
 
-EXP-001~005는 patch_3_2 초기 분석/실험 및 Windows 로컬 재현 완료, EXP-010/011은 최종 재현성 검증 후 main 병합 완료 상태다. EXP-010 PR #2, EXP-011 PR #3(main 병합 기준 0ef039e). EXP-012는 실험·최종 재현성 검증 완료 및 PR #6 main 병합 완료(667af4f) 상태다. 작업 브랜치는 exp/012-memory-traffic이며, EXP-013의 강한 baseline과 설계 조건을 결과에 보존했다. [실험 안내](experiments/exp012/README.md)와 [결과](results/exp012/README.md)를 참고한다. EXP-013~015는 예정. 팀원 EXP-006~009/016~018은 공동 기록을 참고하되 미통합 코드를 가정하지 않는다. 정밀도와 인터페이스의 최종 합의는 별도. 실제 Git 및 공동 기록 상태로 갱신하며 구현/실행 전 완료 처리하지 않는다.
+EXP-001~005는 patch_3_2 초기 분석/실험 및 Windows 로컬 재현 완료, EXP-010~015는 최종 검증 후 main 병합 완료(2026-12-04). EXP-010 PR #2, EXP-011 PR #3, EXP-012 PR #6(667af4f), EXP-013 PR #7(f81caf0), EXP-014 PR #8(fd75831f), EXP-015 [PR #9](https://github.com/MinJuTur/enact-fpga-accelerator/pull/9)(e8fe1594). EXP-015의 처리량 기준은 B3/B0/B/M0, 64 KiB, vectorized Host, 비선점 downstream 우선 및 공유 1슬롯이다. C3/B/M1은 메모리·대역폭 제약 대안이며 F18/I11은 후보이다. [최종 설계](results/exp015/final/design-decision.md)와 [재현](results/exp015/final/handoff.md)을 우선 참고한다. 실제 FPGA 성능·PE 통합은 미검증이며 팀원 EXP-006~009/016~018은 공동 기록을 참고하되 미통합 코드를 가정하지 않는다. 정밀도와 인터페이스의 최종 합의는 별도. 실제 Git 및 공동 기록 상태로 갱신하며 구현/실행 전 완료 처리하지 않는다.
 
 ## 3. ChatGPT–Codex 협업 절차
 
