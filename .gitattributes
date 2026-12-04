@@ -21,3 +21,26 @@
 /experiments/exp014/phase6*.py text eol=lf
 /results/exp014/phase6/**/*.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
 /results/exp014/phase6/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+
+# EXP-015 frozen source digests use the exact measured working-tree bytes.
+/experiments/exp015/*.py -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/experiments/exp015/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/experiments/exp015/phase4-model.md -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/results/exp015/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+# The published EXP-014 blobs remain unchanged. These raw EXP-015 inputs use CRLF on checkout.
+/experiments/exp014/wire.py text eol=crlf
+/experiments/exp014/compressed.py text eol=crlf
+/results/exp014/phase4/packets.csv text eol=crlf
+/results/exp014/final/system-inputs.csv text eol=crlf
+/results/exp014/final/handoff.json text eol=crlf
+/results/exp014/phase5/packets.csv text eol=crlf
+/results/exp014/phase5/validation.json text eol=crlf
+
+# Preserve approved release-manifest checkout bytes for documentation and metadata.
+/.gitattributes text eol=crlf
+/.gitignore text eol=crlf
+/docs/experiment-plan.md text eol=crlf
+/experiments/exp015/*.md -text whitespace=trailing-space,space-before-tab,cr-at-eol
+# Two archived source snapshots include a terminal blank line in their raw SHA-256.
+/experiments/exp015/output_wire.py whitespace=trailing-space,space-before-tab,cr-at-eol,-blank-at-eof
+/experiments/exp015/validate.py whitespace=trailing-space,space-before-tab,cr-at-eol,-blank-at-eof

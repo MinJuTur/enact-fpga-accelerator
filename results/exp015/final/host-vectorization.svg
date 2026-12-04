@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="234" viewBox="0 0 820 234">
+<rect width="820" height="234" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#182532" font-size="12">
+<text x="18" y="26" font-weight="bold" font-size="19">Measured Host preparation</text>
+<text x="18" y="48">Development medians, 10 edge-only pairs and 6 exclusive pairs per patch.</text>
+<rect x="12" y="94" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="112">patch_3_2 · D</text>
+<rect x="12" y="125" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="143">patch_3_5 · D</text>
+<rect x="12" y="156" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="174">patch_5_5 · D</text>
+<rect x="12" y="187" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="205">patch_1_2 · D</text>
+<text x="131" y="70" font-weight="bold">Edge preparation (ms)</text>
+<path d="M131.00 92 V219" stroke="#8b98a5"/>
+<rect x="131" y="80" width="7" height="7" fill="#576b80"/><text x="141" y="87" font-size="10">scalar</text>
+<rect x="131.00" y="96" width="280.00" height="5" fill="#576b80"><title>scalar · 448.91</title></rect><text x="414.00" y="101" font-size="7">449</text>
+<rect x="131.00" y="127" width="71.78" height="5" fill="#576b80"><title>scalar · 115.081</title></rect><text x="205.78" y="132" font-size="7">115</text>
+<rect x="131.00" y="158" width="151.08" height="5" fill="#576b80"><title>scalar · 242.227</title></rect><text x="285.08" y="163" font-size="7">242</text>
+<rect x="131.00" y="189" width="155.67" height="5" fill="#576b80"><title>scalar · 249.571</title></rect><text x="289.67" y="194" font-size="7">250</text>
+<rect x="293" y="80" width="7" height="7" fill="#167a78"/><text x="303" y="87" font-size="10">vector</text>
+<rect x="131.00" y="103" width="4.34" height="5" fill="#167a78"><title>vector · 6.9563</title></rect><text x="138.34" y="108" font-size="7">6.96</text>
+<rect x="131.00" y="134" width="0.91" height="5" fill="#167a78"><title>vector · 1.4567</title></rect><text x="134.91" y="139" font-size="7">1.46</text>
+<rect x="131.00" y="165" width="2.28" height="5" fill="#167a78"><title>vector · 3.6545</title></rect><text x="136.28" y="170" font-size="7">3.65</text>
+<rect x="131.00" y="196" width="2.05" height="5" fill="#167a78"><title>vector · 3.2841</title></rect><text x="136.05" y="201" font-size="7">3.28</text>
+<text x="476" y="70" font-weight="bold">Exclusive Host prep (ms)</text>
+<path d="M476.00 92 V219" stroke="#8b98a5"/>
+<rect x="476" y="80" width="7" height="7" fill="#576b80"/><text x="486" y="87" font-size="10">scalar</text>
+<rect x="476.00" y="96" width="280.00" height="5" fill="#576b80"><title>scalar · 793.889</title></rect><text x="759.00" y="101" font-size="7">794</text>
+<rect x="476.00" y="127" width="67.30" height="5" fill="#576b80"><title>scalar · 190.821</title></rect><text x="546.30" y="132" font-size="7">191</text>
+<rect x="476.00" y="158" width="130.81" height="5" fill="#576b80"><title>scalar · 370.891</title></rect><text x="609.81" y="163" font-size="7">371</text>
+<rect x="476.00" y="189" width="138.23" height="5" fill="#576b80"><title>scalar · 391.937</title></rect><text x="617.23" y="194" font-size="7">392</text>
+<rect x="638" y="80" width="7" height="7" fill="#167a78"/><text x="648" y="87" font-size="10">vector</text>
+<rect x="476.00" y="103" width="108.26" height="5" fill="#167a78"><title>vector · 306.957</title></rect><text x="587.26" y="108" font-size="7">307</text>
+<rect x="476.00" y="134" width="21.95" height="5" fill="#167a78"><title>vector · 62.2246</title></rect><text x="500.95" y="139" font-size="7">62.2</text>
+<rect x="476.00" y="165" width="55.64" height="5" fill="#167a78"><title>vector · 157.757</title></rect><text x="534.64" y="170" font-size="7">158</text>
+<rect x="476.00" y="196" width="57.75" height="5" fill="#167a78"><title>vector · 163.745</title></rect><text x="536.75" y="201" font-size="7">164</text>
+</g></svg>

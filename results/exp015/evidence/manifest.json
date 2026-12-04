@@ -1,0 +1,899 @@
+{
+  "schema": 1,
+  "member_hash_basis": "raw bytes",
+  "archive_sha256": "f067e9b435500bc504c6265d0e1531aceb1255261c7df84b8baef22eb7514291",
+  "members": {
+    "exp015-phase1-patch_3_2/patch_3_2.json": {
+      "sha256": "1555aedfdc085334a7d905c4951ddfa33623c1d5d289a7a4a21d007e312cb801",
+      "bytes": 14724
+    },
+    "exp015-phase1-patch_3_2-final/patch_3_2.json": {
+      "sha256": "b49764d9ecc86859a678dd8b9437d0592933d22a037d1584ac88c6c8b3f4f3d1",
+      "bytes": 15243
+    },
+    "exp015-phase2a-patch_3_2/break-even.json": {
+      "sha256": "5796fcc28ad470edb75678d7d971d00bafc1db53db974cff87e4d1ccd41aca75",
+      "bytes": 301
+    },
+    "exp015-phase2a-patch_3_2/manifest.json": {
+      "sha256": "8ba5db16d6026bc735c3a039146186b808625456d0ce51f3dbbc5069dc550d60",
+      "bytes": 11249
+    },
+    "exp015-phase2a-patch_3_2/stages.csv": {
+      "sha256": "6e61bc1712ec38364cfa84d341959c3556a22a504d83e51b2c3c1245e4f47347",
+      "bytes": 8459
+    },
+    "exp015-phase2a-patch_3_2/summary.csv": {
+      "sha256": "8b876c6216ddcbd18c49ee36ac94fb5b95903950fabf0d7b6ca8843ee426d02d",
+      "bytes": 8810
+    },
+    "exp015-phase2a-patch_3_2/timings.csv": {
+      "sha256": "6141a908969911184ea43f3d2168128dcf908f11cb7c407497944897723105a8",
+      "bytes": 1892
+    },
+    "exp015-phase2a-patch_3_2/validation.json": {
+      "sha256": "737e8b8554ae8d3f6a46abaaedab81a26fb5f73affbf80ad97f3bf0a2d57ed95",
+      "bytes": 8316
+    },
+    "exp015-phase2a-patch_3_2-encoder/encoder-summary.json": {
+      "sha256": "97607487090d2d16b2a8a91232e8088c009c1516d9982c9db3279d6e5464c591",
+      "bytes": 11203
+    },
+    "exp015-phase2a-patch_3_2-encoder/encoder-timings.csv": {
+      "sha256": "baba6118b4b8548f706bd761c79d05105d4eced4215ec10b26ddc9940209910e",
+      "bytes": 1403
+    },
+    "exp015-phase2b/device-join.csv": {
+      "sha256": "a8b308a0747221a1a3fa8439ff3e860bd27b1997d87918a168b9c9c0ef120a9e",
+      "bytes": 1308
+    },
+    "exp015-phase2b/encoder/patch_1_2/encoder-summary.json": {
+      "sha256": "61fb0e8482e8dfc20b95f9bf745d49f0ba49ac72cb32e9342492bdbf9b07b3bc",
+      "bytes": 11291
+    },
+    "exp015-phase2b/encoder/patch_1_2/encoder-timings.csv": {
+      "sha256": "f8bd183702eb5a28dd6c2d9c00f82358b810f9eed6e261b7edb85fa0d7b1ee62",
+      "bytes": 1404
+    },
+    "exp015-phase2b/encoder/patch_3_2/encoder-summary.json": {
+      "sha256": "1a17d03c32d98936ee050feaa3ebc12870d1923f4b813476887c323109117b6f",
+      "bytes": 11290
+    },
+    "exp015-phase2b/encoder/patch_3_2/encoder-timings.csv": {
+      "sha256": "61f988209ec278563bdfbcd228fc65ab8e99f812636077b5619f231cf572ca6e",
+      "bytes": 1403
+    },
+    "exp015-phase2b/encoder/patch_3_5/encoder-summary.json": {
+      "sha256": "0a8220161233eb271da95b1bd7c088c8fa97fbe88f088ea5756ac3f0012cee75",
+      "bytes": 11290
+    },
+    "exp015-phase2b/encoder/patch_3_5/encoder-timings.csv": {
+      "sha256": "30bc314b8acb8b1517f7eb8f08aae34a43757e2f0e2d5b754f5f5c028cd63f40",
+      "bytes": 1389
+    },
+    "exp015-phase2b/encoder/patch_5_5/encoder-summary.json": {
+      "sha256": "97bd83ae1d7d21800d0aad763e5aa027ed932a4181673fe9f3af049510661b1d",
+      "bytes": 11289
+    },
+    "exp015-phase2b/encoder/patch_5_5/encoder-timings.csv": {
+      "sha256": "3842a51f2069213dd684a18677df7383cfc618627ddeda962615c328f6048e3f",
+      "bytes": 1403
+    },
+    "exp015-phase2b/full/patch_1_2/break-even.json": {
+      "sha256": "d4fbd45e7d4ecf93aa9a724bdeb477a31717b8fb8a72b17131d57746414e85ca",
+      "bytes": 302
+    },
+    "exp015-phase2b/full/patch_1_2/manifest.json": {
+      "sha256": "8cdad05672ff5f7d0bc3e04c2d260f8b09210fd19ea3b0fbb2a8a468d6625e57",
+      "bytes": 11801
+    },
+    "exp015-phase2b/full/patch_1_2/stages.csv": {
+      "sha256": "ea0feeeaba058efebc47dab2143dc9e9ad312735040afa4b8aec82107df4662f",
+      "bytes": 6527
+    },
+    "exp015-phase2b/full/patch_1_2/summary.csv": {
+      "sha256": "aeafd9a950738b0dd5810760e79d8e74e9bd8cfdbcc8536378e31c228c2df50c",
+      "bytes": 3911
+    },
+    "exp015-phase2b/full/patch_1_2/timings.csv": {
+      "sha256": "0903f19e7d012b7ffbcbeb72ee8544f88d52a783c582f002cc466d0e46420425",
+      "bytes": 1396
+    },
+    "exp015-phase2b/full/patch_1_2/validation.json": {
+      "sha256": "fb9523c23ead37a9f65472ca8128f00b096f2046fc8e7e885cafe75ce39246bf",
+      "bytes": 7903
+    },
+    "exp015-phase2b/full/patch_3_2/break-even.json": {
+      "sha256": "4655ce3b67fcf0709602529d62ff52251676d25cb0646f82bd755d368151fb6a",
+      "bytes": 307
+    },
+    "exp015-phase2b/full/patch_3_2/manifest.json": {
+      "sha256": "6321c18ea8a5de690073b63fe741f46cbd2b470739dfa16ccf376a89973a4bcf",
+      "bytes": 11521
+    },
+    "exp015-phase2b/full/patch_3_2/stages.csv": {
+      "sha256": "1e90111329320a8a2e43bdc127a5d80ed6c627d357e463f6af3c8aa8f50d04c1",
+      "bytes": 6559
+    },
+    "exp015-phase2b/full/patch_3_2/summary.csv": {
+      "sha256": "3edfa6482aec7326f7eafef2e2fe7415220dfccca621ab08627a0c4d0620f82a",
+      "bytes": 3954
+    },
+    "exp015-phase2b/full/patch_3_2/timings.csv": {
+      "sha256": "21530a2411c406ba9acca0a8ca09dcf6873e41b0f5b1644148fcdf6e25fe2b43",
+      "bytes": 1400
+    },
+    "exp015-phase2b/full/patch_3_2/validation.json": {
+      "sha256": "6bd9c412ff838f5c36f0b656d4c0f1a3b3cff8f68769549addd6b52956d7bf63",
+      "bytes": 7912
+    },
+    "exp015-phase2b/full/patch_3_5/break-even.json": {
+      "sha256": "d97b94addbfd09a1f977aee9a7777fa3edbfcdeca14da49395937e2beee0e012",
+      "bytes": 305
+    },
+    "exp015-phase2b/full/patch_3_5/manifest.json": {
+      "sha256": "360d53755ea479527a7949b7006bbeb53338e91b10d02b544a31ff42808ebcff",
+      "bytes": 11801
+    },
+    "exp015-phase2b/full/patch_3_5/stages.csv": {
+      "sha256": "0197ab0c95397be35bb776a16b51d12ad7171d001a5aff0bec965bab660ed3cd",
+      "bytes": 6503
+    },
+    "exp015-phase2b/full/patch_3_5/summary.csv": {
+      "sha256": "8da2c468fb43e26123ca229c379bf698c98439f43ec618331acd2bc2b40dca5f",
+      "bytes": 3903
+    },
+    "exp015-phase2b/full/patch_3_5/timings.csv": {
+      "sha256": "751b946c050ee59af2369a6f461c4794119eb53b1d6be96b317a58dd444b1b93",
+      "bytes": 1393
+    },
+    "exp015-phase2b/full/patch_3_5/validation.json": {
+      "sha256": "31c906935870b3f3c5d4176ebab7b11ec6e96eefd5c8881798fe1bbb22e72ecb",
+      "bytes": 7894
+    },
+    "exp015-phase2b/full/patch_5_5/break-even.json": {
+      "sha256": "90079febe4ec21bddf1b28550535fe987b7163c5d3e208e073e2226030a6ce4c",
+      "bytes": 298
+    },
+    "exp015-phase2b/full/patch_5_5/manifest.json": {
+      "sha256": "df9cbe8b9b7316e6b41748e8eaf31f1261a354fc02b7d5025306594465d34aa7",
+      "bytes": 11801
+    },
+    "exp015-phase2b/full/patch_5_5/stages.csv": {
+      "sha256": "529dca2864ec4459515d10677835b113fa12f2a2fc9428265570dbbf19ec34a7",
+      "bytes": 6531
+    },
+    "exp015-phase2b/full/patch_5_5/summary.csv": {
+      "sha256": "8115c0254b46060ebb0520c7b45b98c925c8a97f09818564029804662fe38183",
+      "bytes": 3923
+    },
+    "exp015-phase2b/full/patch_5_5/timings.csv": {
+      "sha256": "cabe4b65a21112122909633bcce93bb79d012c9faabd0cda8920168940ea3d46",
+      "bytes": 1395
+    },
+    "exp015-phase2b/full/patch_5_5/validation.json": {
+      "sha256": "330ff67e9f9476eaabdefff9e7f4012a371252afe039936c3de714e2ad2207dc",
+      "bytes": 7900
+    },
+    "exp015-phase2b/host-handoff.json": {
+      "sha256": "275f341d122c423738d8a595fc8c1c45ca7e443e67088a8dd510657a6d6d1939",
+      "bytes": 20884
+    },
+    "exp015-phase2b/host-repeats.csv": {
+      "sha256": "ae8f8b6dd5131146a1130a5da699d649bb799a03d4cf2fc485035ff2dd0bb8eb",
+      "bytes": 6738
+    },
+    "exp015-phase2b/host-stage-summary.csv": {
+      "sha256": "0504b42ca35e9269db732ecdbffa9bb818532667915848894ee3fa685ef09caa",
+      "bytes": 29360
+    },
+    "exp015-phase2b/host-summary.csv": {
+      "sha256": "ca694aa3dc058232325c21289b97f8f4b6fbf60d95c11333e331270dde1f037c",
+      "bytes": 2877
+    },
+    "exp015-phase2b/phase2a-source-audit.json": {
+      "sha256": "77b157410281b3648a65145a4fd55b2b0ddf40f29fa94473ec216be3537c1d2a",
+      "bytes": 1718
+    },
+    "exp015-phase2b/prepared/patch_1_2/break-even.json": {
+      "sha256": "9938673a5e4d1c06938ab47254d4646c171a88e63b252502d661e9331e1f5af8",
+      "bytes": 400
+    },
+    "exp015-phase2b/prepared/patch_1_2/diagnostics.json": {
+      "sha256": "b37bd48aa83015364cc7e2bbcb9aab1589dd9f961cdeb8cb8cc8ed5844bd0c03",
+      "bytes": 4794
+    },
+    "exp015-phase2b/prepared/patch_1_2/manifest.json": {
+      "sha256": "16134f83a74fc8b282683d3b9668743d56c71415deff1ba4cfbda4c20612ad8c",
+      "bytes": 11862
+    },
+    "exp015-phase2b/prepared/patch_1_2/paired.csv": {
+      "sha256": "798f5cf61d57fd9a87f9f9ded8f909ba00b2807e5eb6bcd36d5a60f95c81f054",
+      "bytes": 401
+    },
+    "exp015-phase2b/prepared/patch_1_2/stages.csv": {
+      "sha256": "b1753587d7516ec987c8e386a5dd235e37d05e6364e72c105c548c8fddcd703b",
+      "bytes": 2920
+    },
+    "exp015-phase2b/prepared/patch_1_2/summary.csv": {
+      "sha256": "e7049f0a7375814aa3a069f00d0b0459f7e369abd3d8824231a46640f334cdcc",
+      "bytes": 1849
+    },
+    "exp015-phase2b/prepared/patch_1_2/timings.csv": {
+      "sha256": "3a691a7dacb92ae057d82c21a694372a5ade238d7e53438b3c76438179629e1a",
+      "bytes": 1735
+    },
+    "exp015-phase2b/prepared/patch_3_2/break-even.json": {
+      "sha256": "864c98f3571f89c5a900a16ec161a680394e34e7415a2f006638aae652030f5d",
+      "bytes": 399
+    },
+    "exp015-phase2b/prepared/patch_3_2/diagnostics.json": {
+      "sha256": "866ccf05d2a412de917201d0e435aec61e412818c0d92b7171622e2b711cd6c2",
+      "bytes": 4779
+    },
+    "exp015-phase2b/prepared/patch_3_2/manifest.json": {
+      "sha256": "04db3da3c705fda73f0581e7adf3a1c42da93b93941a73ad2821e894f7bf6cb4",
+      "bytes": 11862
+    },
+    "exp015-phase2b/prepared/patch_3_2/paired.csv": {
+      "sha256": "6ff7d0694ab6e8042a871c16cbe114390f1321fd6b2db1703374ad3b208b2e3e",
+      "bytes": 401
+    },
+    "exp015-phase2b/prepared/patch_3_2/stages.csv": {
+      "sha256": "ef39931b8a913251c8f69f7376434b5566bfb5e047f0b93819439f76b7ee43f9",
+      "bytes": 2925
+    },
+    "exp015-phase2b/prepared/patch_3_2/summary.csv": {
+      "sha256": "082486b6d2247af1e949adb9887bcf5e897b3a34ee46463e1de072da039077ad",
+      "bytes": 1860
+    },
+    "exp015-phase2b/prepared/patch_3_2/timings.csv": {
+      "sha256": "95eb4679298fe8b9537b4d0e813f9acc079b266b9ad36919f495b946de401e53",
+      "bytes": 1741
+    },
+    "exp015-phase2b/prepared/patch_3_5/break-even.json": {
+      "sha256": "121900caf030367334704154a005dee104515f5123267eccd4dcdc25807db9ef",
+      "bytes": 399
+    },
+    "exp015-phase2b/prepared/patch_3_5/diagnostics.json": {
+      "sha256": "a166d48fb844614fd7c298a5f6e7667a1acda614f534adba1802fdc559d87761",
+      "bytes": 4794
+    },
+    "exp015-phase2b/prepared/patch_3_5/manifest.json": {
+      "sha256": "9a2734beb5b6770d91615896075a8ab80c76fe9d5339764d3345a40558f51420",
+      "bytes": 11862
+    },
+    "exp015-phase2b/prepared/patch_3_5/paired.csv": {
+      "sha256": "cf6c3a684065dd6de54c7e6f27060a70b1fa37792ef92d513e30933fe534ac2a",
+      "bytes": 396
+    },
+    "exp015-phase2b/prepared/patch_3_5/stages.csv": {
+      "sha256": "8694e73004c3dce3a8a460be43572d7ec87c004ec9f28f2973d5638891b1d33b",
+      "bytes": 2896
+    },
+    "exp015-phase2b/prepared/patch_3_5/summary.csv": {
+      "sha256": "d398dbb3e131c0807a44e70c14818b70cf54a03d4636dea55b7b8b8eb7db9f37",
+      "bytes": 1834
+    },
+    "exp015-phase2b/prepared/patch_3_5/timings.csv": {
+      "sha256": "a1ddf4f1468e977d748125ace651d86eac6f520f35cde400b6b1e199dfa7363f",
+      "bytes": 1716
+    },
+    "exp015-phase2b/prepared/patch_5_5/break-even.json": {
+      "sha256": "f690ecce05285477c83580552c49b66532b222da42ceb6f03076d655c233e06b",
+      "bytes": 398
+    },
+    "exp015-phase2b/prepared/patch_5_5/diagnostics.json": {
+      "sha256": "e614355dd2879b5281f3922fcfa9c9947a14e089f72a8fdb4db40c8a8a7964ed",
+      "bytes": 4748
+    },
+    "exp015-phase2b/prepared/patch_5_5/manifest.json": {
+      "sha256": "a235dbd9884df0288f477681c06940a807e8dc71287a25538d23269d117dd454",
+      "bytes": 11862
+    },
+    "exp015-phase2b/prepared/patch_5_5/paired.csv": {
+      "sha256": "a6afd86dc4995cf5950bafde5362dfd8261abe6c6c740ec3f2fdb02dc7d59684",
+      "bytes": 400
+    },
+    "exp015-phase2b/prepared/patch_5_5/stages.csv": {
+      "sha256": "f3cb50187ede8bea2c6d40aa5c32f08493fccc8be292df2f03f8ff5c7c56b81d",
+      "bytes": 2924
+    },
+    "exp015-phase2b/prepared/patch_5_5/summary.csv": {
+      "sha256": "cba2c55d24e9cad4d71f4f114081c959f125cfc87679a8d79bfb4a5425261379",
+      "bytes": 1862
+    },
+    "exp015-phase2b/prepared/patch_5_5/timings.csv": {
+      "sha256": "1c6f9acd6178723d5e9e1e5e0301979080df4963188d6b509d64635fd38f0a66",
+      "bytes": 1736
+    },
+    "exp015-phase2c/compare/patch_3_2/manifest.json": {
+      "sha256": "06de224b07238c932fe377bb7333de9bf56d37cb4210e8017f810980aa928d31",
+      "bytes": 11995
+    },
+    "exp015-phase2c-final/compare/patch_1_2/comparison.json": {
+      "sha256": "c58a20b72933d019e90ac34e0f330f02e09ae64432072e72e75bb9b61f3aaf82",
+      "bytes": 14754
+    },
+    "exp015-phase2c-final/compare/patch_1_2/manifest.json": {
+      "sha256": "fe1eea0e0ed4574fcb12d95303321209c06bc89884581d52282f11e1a988e99a",
+      "bytes": 12134
+    },
+    "exp015-phase2c-final/compare/patch_1_2/stages.csv": {
+      "sha256": "dd328349eb27bc2af33431d1a59dc8dc8a84081937e6626b792f39444bab2823",
+      "bytes": 10245
+    },
+    "exp015-phase2c-final/compare/patch_1_2/summary.csv": {
+      "sha256": "a9466625eb9abe828a28dfdc42bfc557471508f33443413f73a9f4c763609b73",
+      "bytes": 5967
+    },
+    "exp015-phase2c-final/compare/patch_1_2/timings.csv": {
+      "sha256": "1081eceb3cf3ea95c5a05e98f6af3938aea44d1c73366207d3a257e7cad83fee",
+      "bytes": 8315
+    },
+    "exp015-phase2c-final/compare/patch_1_2/validation.json": {
+      "sha256": "859fed5793e5bc908395f1b1ed62b38195dff8bf3dcf524332ba34b02355c05a",
+      "bytes": 4581
+    },
+    "exp015-phase2c-final/compare/patch_3_2/comparison.json": {
+      "sha256": "4ebf3f0603d8869b330a1da41b3a0f2f7bcf2cc94a05c6b2d9a1745e614ba398",
+      "bytes": 14778
+    },
+    "exp015-phase2c-final/compare/patch_3_2/manifest.json": {
+      "sha256": "22997c6671a4332ac5aed86433c4423025ed1104d61f55f814808062da79b866",
+      "bytes": 12134
+    },
+    "exp015-phase2c-final/compare/patch_3_2/stages.csv": {
+      "sha256": "8808916bfe0059060bb763175f32aa4ea73c1712c8df04ac7bc06560c70309a2",
+      "bytes": 10280
+    },
+    "exp015-phase2c-final/compare/patch_3_2/summary.csv": {
+      "sha256": "36b0fa274c4fc1865d7aa761be4f876a82405bec1ef696844c18fb13e9f32b73",
+      "bytes": 5995
+    },
+    "exp015-phase2c-final/compare/patch_3_2/timings.csv": {
+      "sha256": "d4a9a3ef4066c645dea3d6f175effd530d38fa7d6219e295c11dfcbbcead466b",
+      "bytes": 8343
+    },
+    "exp015-phase2c-final/compare/patch_3_2/validation.json": {
+      "sha256": "0dfc766cc82b201b06a3251eac70502e8b581eaf8c283d46222db8363414b8f1",
+      "bytes": 4581
+    },
+    "exp015-phase2c-final/compare/patch_3_5/comparison.json": {
+      "sha256": "2ec66ed6d1f18dbc47789f336caf9d7e9b84a6decaa00aedc79c091eacfd12d6",
+      "bytes": 14661
+    },
+    "exp015-phase2c-final/compare/patch_3_5/manifest.json": {
+      "sha256": "e38d4960e88dca9b236cdfcf9e05ce3272c5901e4c7f8efa64f0878e93007341",
+      "bytes": 12134
+    },
+    "exp015-phase2c-final/compare/patch_3_5/stages.csv": {
+      "sha256": "4fb8afa3442f389e745195e5bce6568fbdad875bb90d0576ca1d355194995f7c",
+      "bytes": 10208
+    },
+    "exp015-phase2c-final/compare/patch_3_5/summary.csv": {
+      "sha256": "5745aeff839dc8e3a19e568e8a22b6381399621b40bca53f21909ef4f2191085",
+      "bytes": 5891
+    },
+    "exp015-phase2c-final/compare/patch_3_5/timings.csv": {
+      "sha256": "244b86ec8df22b500a062eb84783426c47686597145751623981cc55dbf4312e",
+      "bytes": 8177
+    },
+    "exp015-phase2c-final/compare/patch_3_5/validation.json": {
+      "sha256": "1a2d600012c1ccb2ecf507adc780bf699a5271d6a54b6367c4ae2bc8ce5a23db",
+      "bytes": 4575
+    },
+    "exp015-phase2c-final/compare/patch_5_5/comparison.json": {
+      "sha256": "7c097085c7530519fac54bbf0a0cfbffcc70fbfa05d13b0f3de761165a965045",
+      "bytes": 14753
+    },
+    "exp015-phase2c-final/compare/patch_5_5/manifest.json": {
+      "sha256": "0963e2d2fc6364403755d2c64c7f7033a082003ebf2b79e5561a30f7681099cb",
+      "bytes": 12134
+    },
+    "exp015-phase2c-final/compare/patch_5_5/stages.csv": {
+      "sha256": "d6d58de536bea851a88cc84f4f882cfd9c59edb3bfc432e6373fb299e1218c6f",
+      "bytes": 10258
+    },
+    "exp015-phase2c-final/compare/patch_5_5/summary.csv": {
+      "sha256": "dd410b51b516f4455a0f5b2ea8c3ae8506bc6111f48c9bb985edbd0d4fd7008d",
+      "bytes": 5967
+    },
+    "exp015-phase2c-final/compare/patch_5_5/timings.csv": {
+      "sha256": "a7f5129f02107afaa7b6ce1d09320477086593932933f490dd280e05020c259b",
+      "bytes": 8320
+    },
+    "exp015-phase2c-final/compare/patch_5_5/validation.json": {
+      "sha256": "9a6cd606766f47f098e2e4351a4b1609aeaf76ee74f800d4872f6280aeb8f0e2",
+      "bytes": 4580
+    },
+    "exp015-phase2c-final/device-join.csv": {
+      "sha256": "16b704376a354c089d3f73cb0ffd8e898aea345520339a42e0dbde5c9b29034a",
+      "bytes": 1308
+    },
+    "exp015-phase2c-final/full/patch_1_2/manifest.json": {
+      "sha256": "5362dca529a1cc1da660a4f573776b8a32cb9124a2612a76b9f05b7ecc24cd20",
+      "bytes": 12140
+    },
+    "exp015-phase2c-final/full/patch_1_2/stages.csv": {
+      "sha256": "904703b2b740f460479ac5ca42fc1db3d2b8b8d363413f9180b86482e5313947",
+      "bytes": 6573
+    },
+    "exp015-phase2c-final/full/patch_1_2/summary.csv": {
+      "sha256": "80d96cdc6627f534167eb3b3d2588e14ec565720b9ad088c369c91355d635b7c",
+      "bytes": 3591
+    },
+    "exp015-phase2c-final/full/patch_1_2/timings.csv": {
+      "sha256": "da419a5daf9d991f79fdcc62744b8bd28f59e70cd0c11478144b0e7c94bf572c",
+      "bytes": 1241
+    },
+    "exp015-phase2c-final/full/patch_1_2/validation.json": {
+      "sha256": "d1eb49b6e5c30f7bb1e5b0da3312e448c25b248ac1bb44b093d815ee9cfdd24f",
+      "bytes": 1750
+    },
+    "exp015-phase2c-final/full/patch_3_2/manifest.json": {
+      "sha256": "908437bbdcffab400b7f6026da9ac00fe375460c02a75b203abffc851f1ecdd0",
+      "bytes": 12140
+    },
+    "exp015-phase2c-final/full/patch_3_2/stages.csv": {
+      "sha256": "b21bf0c1f5fa5ae6b2dcf51414347d0ae86d9891d8e44b7e772152fb95459c1f",
+      "bytes": 6600
+    },
+    "exp015-phase2c-final/full/patch_3_2/summary.csv": {
+      "sha256": "088aeb208a4e65d66ff50d627de37936655826e4cfc81ca6987de2ec5485ab1a",
+      "bytes": 3619
+    },
+    "exp015-phase2c-final/full/patch_3_2/timings.csv": {
+      "sha256": "1c1329bfb3b1313f7e7fd8ce44a135fff29de3b02245f5901aabaccec9a2d63a",
+      "bytes": 1244
+    },
+    "exp015-phase2c-final/full/patch_3_2/validation.json": {
+      "sha256": "f7097fd57695762bfe31e1366eda33c25ef6979e82708bcde94f779a74df5ad2",
+      "bytes": 1750
+    },
+    "exp015-phase2c-final/full/patch_3_5/manifest.json": {
+      "sha256": "c685cf8c325cf357833706453e15bce2b6299e679c37e8598b3ab80aa50942c8",
+      "bytes": 12140
+    },
+    "exp015-phase2c-final/full/patch_3_5/stages.csv": {
+      "sha256": "78efb4277d5f7b87dfaedc64817c8e14a5adfbd50f4a39230672590a4bb72b9d",
+      "bytes": 6561
+    },
+    "exp015-phase2c-final/full/patch_3_5/summary.csv": {
+      "sha256": "60010d313798ef56589615e2c680b5f5f27879bb14fcf805e654dcd71bb3be6f",
+      "bytes": 3581
+    },
+    "exp015-phase2c-final/full/patch_3_5/timings.csv": {
+      "sha256": "f7de326c18e809bc6505a98f688dceac345ba092d5821e952130e7375a664881",
+      "bytes": 1242
+    },
+    "exp015-phase2c-final/full/patch_3_5/validation.json": {
+      "sha256": "3a22df4922aecd54294be5a002dd8e55aeb393ddb1e7c278248d6aaccb6de7f6",
+      "bytes": 1750
+    },
+    "exp015-phase2c-final/full/patch_5_5/manifest.json": {
+      "sha256": "2acbbe0ce504aeede370d0dee6cc23fc42c4fc9e6ba26c13b010a9c41de7d880",
+      "bytes": 12140
+    },
+    "exp015-phase2c-final/full/patch_5_5/stages.csv": {
+      "sha256": "d3c8336968668907cd590a9ccb66b79095321e77877dd6e193c7b4751b7cc828",
+      "bytes": 6584
+    },
+    "exp015-phase2c-final/full/patch_5_5/summary.csv": {
+      "sha256": "1c53832c03c6e4513300a1057cb654d27e76a92207eb7a973493f438f6affffb",
+      "bytes": 3588
+    },
+    "exp015-phase2c-final/full/patch_5_5/timings.csv": {
+      "sha256": "7eddb9da60f113ea8d1b0687d19d7adb038f9dd3d9e14f8a110312e2ca0b43da",
+      "bytes": 1241
+    },
+    "exp015-phase2c-final/full/patch_5_5/validation.json": {
+      "sha256": "c8240f5c562e9bc5023422a42206c11c3648e2f5fe912cb8281abe6a4647c56b",
+      "bytes": 1750
+    },
+    "exp015-phase2c-final/host-handoff.json": {
+      "sha256": "ff3ba2870154a0c10f1eaa7d17fd1f85f5c942c6f0188aeb8b0070abcba17799",
+      "bytes": 86710
+    },
+    "exp015-phase2c-final/host-repeats.csv": {
+      "sha256": "b8e6cc99aba7ce9ce352208051418dc7b318d5526af7696107d7cfb36aebafc3",
+      "bytes": 37671
+    },
+    "exp015-phase2c-final/host-stage-summary.csv": {
+      "sha256": "f8f886d9d69d47ea3ba05d6fe4472d74c60c860ab57ede45ba9f881aa52125fe",
+      "bytes": 42218
+    },
+    "exp015-phase2c-final/host-summary.csv": {
+      "sha256": "7a285dde098b3dbb74665c3c4677fdeac5b4f6299ac5b95382f07706e939f337",
+      "bytes": 1822
+    },
+    "exp015-phase2c-final/selection.json": {
+      "sha256": "3757b071bdb4bdc0365579a3bdcf8e3420b96bf9df1b8179d00d829e4eddd669",
+      "bytes": 2415
+    },
+    "exp015-phase3-final/assumptions.json": {
+      "sha256": "c2e5db1d30bc760f6ad93ed7468b78e0ce10683f64a6dee011cfaa98632edb72",
+      "bytes": 17227
+    },
+    "exp015-phase3-final/audit.json": {
+      "sha256": "7c17382453f962c3fe1328274d380f7f2da31b00f268cdac09da1c8f4a781abf",
+      "bytes": 6996
+    },
+    "exp015-phase3-final/conditional-thresholds.csv": {
+      "sha256": "e3db40fb6c91277b52663cb9f74fc0dc518af33b17ecab7b18a6d7d2f96bfd98",
+      "bytes": 144704
+    },
+    "exp015-phase3-final/design-effects.csv": {
+      "sha256": "8b2d7e395610c9bf7548e00cdb53262eb9d3771c26b3c216fe4713ea409d7ce0",
+      "bytes": 15668
+    },
+    "exp015-phase3-final/device-services.csv": {
+      "sha256": "1de010bd472b86a887475251a473d56f516d3a1a14c31a4060e2d318985a0253",
+      "bytes": 44613
+    },
+    "exp015-phase3-final/format-effects.svg": {
+      "sha256": "e8cd14f9d738f8cc961a43e06b65020932279b139132172af288bb289ef62b8d",
+      "bytes": 5559
+    },
+    "exp015-phase3-final/host-projections.csv": {
+      "sha256": "e18a93f08d080a75571e4eed2e0be42119dbed08479616abdaba1c90a36ffc87",
+      "bytes": 565320
+    },
+    "exp015-phase3-final/phase4-handoff.json": {
+      "sha256": "c833fc4041480f671df8de354bd20e24627fa6b3d692caed2d63fbf46bc613cb",
+      "bytes": 2403
+    },
+    "exp015-phase3-final/prepared-c3.svg": {
+      "sha256": "192cf79de16464a5d7a12ac1580ca54b61dcdcce4a0a73af3b330859cfff83f1",
+      "bytes": 4832
+    },
+    "exp015-phase3-final/system-summary.csv": {
+      "sha256": "4bca7adf78b37e13c6c037c39f39977e28f02886f7084a01484b6e216ab153fb",
+      "bytes": 226722
+    },
+    "exp015-phase3-final/traffic-and-rate-sensitivity.csv": {
+      "sha256": "81f116655e1f46029c0663579ed4823b93028a1102895da391e2bfa8166a33ad",
+      "bytes": 151526
+    },
+    "exp015-phase3-final/verified-join.csv": {
+      "sha256": "9badd1e580fe28150927bb93d5f70f248b5d6680750c6771e587a4fa481f1e04",
+      "bytes": 32749
+    },
+    "exp015-phase4-cpu/batch.csv": {
+      "sha256": "513c121b62d9b95301313fa2b4443679476509b9b53275fc73c39b9d20f92f9d",
+      "bytes": 2881
+    },
+    "exp015-phase4-cpu/manifest.json": {
+      "sha256": "5875d47d885b6e328bff802dd57dada2544f77acbc8d684510603f8ad0a67b1e",
+      "bytes": 21636
+    },
+    "exp015-phase4-cpu/stages.csv": {
+      "sha256": "9e6b6e7f95062fd2bd2e58fc8149032e3b230d957fcc74fd70e1918c121d88c7",
+      "bytes": 33671
+    },
+    "exp015-phase4-cpu/tasks.csv": {
+      "sha256": "3f3a527a4366ff1c5dc510ccd2669bc89feeda67a56aa34267107285c483fb92",
+      "bytes": 13646
+    },
+    "exp015-phase4-replay/buffer-lifetimes.csv": {
+      "sha256": "d86ee704e5b1e777ecf5edbeed7002b93d109ff1399f6c65189a4934ccf2e902",
+      "bytes": 5965115
+    },
+    "exp015-phase4-replay/cpu-throughput.svg": {
+      "sha256": "b8ca0911b222bc4d380020b89d5ae30b7ed3684200ed4838ab312fa7a4258df1",
+      "bytes": 2249
+    },
+    "exp015-phase4-replay/design-comparisons.csv": {
+      "sha256": "f32773ca07644eacaf57ef458e2d1cc28a1b9f913f253228249a92eb833fb2a0",
+      "bytes": 22948
+    },
+    "exp015-phase4-replay/event-trace.csv": {
+      "sha256": "83fd3079dd987c277a6f089277662abd78ae57283c3a3bfb583538141981971a",
+      "bytes": 4206205
+    },
+    "exp015-phase4-replay/infeasible.json": {
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    "exp015-phase4-replay/patch-latency.csv": {
+      "sha256": "32afeb00490c5d8fe0da164cb8b1c80042cffc1817c136fa1bcf7c4f193ba901",
+      "bytes": 444744
+    },
+    "exp015-phase4-replay/pe-interface-demands.csv": {
+      "sha256": "2deb55f3eeddd02e2e9337755a6b5d17b6a9bc5575fc71d658210c7df9fd1826",
+      "bytes": 12557
+    },
+    "exp015-phase4-replay/phase5-handoff.json": {
+      "sha256": "a2d3f238f3a38c465ee435684edbe4c33f27bd5a00bf4f89f040a7582b14d381",
+      "bytes": 6039
+    },
+    "exp015-phase4-replay/prepared-gantt.svg": {
+      "sha256": "059090a1ded944499bf4b42e7b89ef098a84e878bf0edd1026be32f9c5064d97",
+      "bytes": 3973
+    },
+    "exp015-phase4-replay/resource-utilization.csv": {
+      "sha256": "f20f7387c93153e39ee716352fd06b31a562daaaa88e6c4019c422df7bf3b7c1",
+      "bytes": 1243192
+    },
+    "exp015-phase4-replay/sequence-repeats.csv": {
+      "sha256": "e3b45a707b6af809e8eb3b5d8ac5ae2bd94b31c9a46de75b961fbd2fdefa6618",
+      "bytes": 542927
+    },
+    "exp015-phase4-replay/sequence-summary.csv": {
+      "sha256": "24d504ca5317b9c7538321d547035944c143610581b403114a54115168477ac5",
+      "bytes": 347279
+    },
+    "exp015-phase4-replay/sequence-throughput.svg": {
+      "sha256": "c0c7f42816d0c731833090bb202e46a053c79d723d7c7ce6d626ff61ecd14703",
+      "bytes": 2075
+    },
+    "exp015-phase5/cpu/batch.csv": {
+      "sha256": "66ee0ad0eef32984b9213c23b2010b498dc659089939f942fe5d8e8a729c8290",
+      "bytes": 2895
+    },
+    "exp015-phase5/cpu/manifest.json": {
+      "sha256": "6196fd4c833d48ab928da1410f5bf31b6ccf1c19ed5bc2702f081c59352d77bd",
+      "bytes": 18336
+    },
+    "exp015-phase5/cpu/stages.csv": {
+      "sha256": "e8ec2dfeb7e8ca172b0d9a6e5ebfd9005241d3cf546844f2367dd7482e0b0e51",
+      "bytes": 41794
+    },
+    "exp015-phase5/cpu/tasks.csv": {
+      "sha256": "111f75bb4b8f95702f4170b50e46f50dc890544fbd9742e197d18f38bbfd7fc4",
+      "bytes": 17022
+    },
+    "exp015-phase5/development-policy.csv": {
+      "sha256": "a2d4b858de19393bb13ef7511f0d0137d82494cd2e0cf51f00b9f51da8f32a92",
+      "bytes": 23571
+    },
+    "exp015-phase5/evaluation/architecture-decision.md": {
+      "sha256": "83f3c4700fe18dde040fb07016723c26b0e763d103739805222ec7b0809ae580",
+      "bytes": 1860
+    },
+    "exp015-phase5/evaluation/bandwidth-crossing.svg": {
+      "sha256": "78647209944fcf27d673b0bec078f1f6fb7f6fc21b75041cf12a369d5d970280",
+      "bytes": 3146
+    },
+    "exp015-phase5/evaluation/break-even.csv": {
+      "sha256": "91fa2f65c268f2bd5bd647462b8723cba109ab7b61253efb8264ed6760f9bcdd",
+      "bytes": 283448
+    },
+    "exp015-phase5/evaluation/buffers.csv": {
+      "sha256": "2d07079085ae50d10128e08bcacc242eff4588a21ca40ed35bd83c11e514941b",
+      "bytes": 11729417
+    },
+    "exp015-phase5/evaluation/design-effects.csv": {
+      "sha256": "b942a2be23a11a43a60f55e8b9dc17c1b20090dadba247be8d7b8ea13d394476",
+      "bytes": 20428
+    },
+    "exp015-phase5/evaluation/development-held-out.csv": {
+      "sha256": "a1658cb1af2aaa0d18bb12ebb95dee2c5c6c2da3396694cf7ff457cad489d536",
+      "bytes": 16004
+    },
+    "exp015-phase5/evaluation/device-services.csv": {
+      "sha256": "8c5883ca2afd908329e0b6c910084b259943994df179dcb464204b5f97bc53e0",
+      "bytes": 265316
+    },
+    "exp015-phase5/evaluation/encode-comparison.csv": {
+      "sha256": "ea73f02a4533e6eb49586d16c68f94d1335f39bfaffa2c85bad8d65f4395651a",
+      "bytes": 1741
+    },
+    "exp015-phase5/evaluation/events.csv": {
+      "sha256": "ee8cd0ea9f8a152aa60ba166b98c0fac267194ecc80e134f0bb6856b793f264d",
+      "bytes": 8358401
+    },
+    "exp015-phase5/evaluation/host-handoff.json": {
+      "sha256": "16aa0eaf914303f3a3dbbec3e885789061de07b1d14760c6c07b8a4b9721c562",
+      "bytes": 3178
+    },
+    "exp015-phase5/evaluation/host-repeats.csv": {
+      "sha256": "583c6a7732277e4f8fa46d2a858d42ef8e917fc6f92b4f1a099e5d7a4f5b2282",
+      "bytes": 34618
+    },
+    "exp015-phase5/evaluation/host-stages.csv": {
+      "sha256": "37689d2eac47a39629d0e51cf70251e84f608d59371c0a8a68b92cfa6eba5851",
+      "bytes": 90731
+    },
+    "exp015-phase5/evaluation/host-summary.csv": {
+      "sha256": "813581fc982fcaffa821edd1556b3ac7ec6449439e28d21b57c25877ed6000a5",
+      "bytes": 2378
+    },
+    "exp015-phase5/evaluation/overlap.svg": {
+      "sha256": "1793578b2c3dc049f74c67c6eb6c4792b51b146d0d48e85bd3cbd82ea301c0bc",
+      "bytes": 3172
+    },
+    "exp015-phase5/evaluation/paired-sync.csv": {
+      "sha256": "bb2a87ab34a57835ca00475142c594009ad1b8b018baeddb161675db583d3d76",
+      "bytes": 605465
+    },
+    "exp015-phase5/evaluation/patch-latencies.csv": {
+      "sha256": "9ac1e0fc983550f3f0fdf6eff98bb7583baf41ae84f6c730bf6a6ea2ba304c96",
+      "bytes": 956799
+    },
+    "exp015-phase5/evaluation/phase6-handoff.json": {
+      "sha256": "b09810c1b5740076a0228c59006c2a4dfd30a4e19105b26e59c8ef25fbd68086",
+      "bytes": 5824
+    },
+    "exp015-phase5/evaluation/research-claims.csv": {
+      "sha256": "e97f1d46ebe84b449f05c0f30a425ea7c15c6aba98cf50ff965adf32c1d445c0",
+      "bytes": 1089
+    },
+    "exp015-phase5/evaluation/resources.csv": {
+      "sha256": "f4b9deeff400d42b3db6a0eb0d666153cf458b22014b46e9aeee5f17723ca519",
+      "bytes": 1955978
+    },
+    "exp015-phase5/evaluation/sensitivity.csv": {
+      "sha256": "d3ab80926f96c7b0821ee65536c0139eb88e128cc838c918aa347c03dbb831c8",
+      "bytes": 101750
+    },
+    "exp015-phase5/evaluation/sequence-summary.csv": {
+      "sha256": "c8a109c16d5387933fb04c72d544f0db5096aa950ee6e8c25d6d0eb54823144f",
+      "bytes": 262837
+    },
+    "exp015-phase5/evaluation/sequences.csv": {
+      "sha256": "010b6adf90782ff6643f9a00a06934387f901f3a1e4512b38a4e77aff1cf617b",
+      "bytes": 710574
+    },
+    "exp015-phase5/evaluation/sync-summary.csv": {
+      "sha256": "e35aee062979f7e1f0729253801a96b91f7636d8eef8b8995ba75b3da5ea5588",
+      "bytes": 107279
+    },
+    "exp015-phase5/evaluation/throughput.svg": {
+      "sha256": "07739278a91b6d609b24aa4d780496564345788e343f2df020a658c470ff4f5e",
+      "bytes": 2303
+    },
+    "exp015-phase5/evaluation/verified-join.csv": {
+      "sha256": "7e2871258a6fcbab2bb70a506462f92dc205c45fac2e241a35190a8c1429a960",
+      "bytes": 37569
+    },
+    "exp015-phase5/evaluation/workloads.csv": {
+      "sha256": "04bc02cbae7b20cf61d7ae4cd4e3fcd98009227c050e9f1c58e17a45e38e06a2",
+      "bytes": 625
+    },
+    "exp015-phase5/frozen.json": {
+      "sha256": "807e6d5dfc7ca73b939ad7502049cb140e90e872302f9f6fcfec4f5a68398f53",
+      "bytes": 4290
+    },
+    "exp015-phase5/host/patch_1_3/manifest.json": {
+      "sha256": "5de2b0347e55b070e3c844e389218c270db207eb2df8c4f63a40a4e6edc20c5b",
+      "bytes": 10888
+    },
+    "exp015-phase5/host/patch_1_3/stages.csv": {
+      "sha256": "dc61aed33684243fb67655ec811fb514b516e11ce70d5dcd9b4bc0d9adf0334c",
+      "bytes": 15354
+    },
+    "exp015-phase5/host/patch_1_3/timings.csv": {
+      "sha256": "e893af0c2d0216067934a0b68e2910c144ee4e23c1ddeff31d21f0b0ab4bb8d9",
+      "bytes": 6527
+    },
+    "exp015-phase5/host/patch_1_3/validation.json": {
+      "sha256": "c87b9f0c69bf493fc4c301f50d123df442949cb2e1efdf4a5dcd34f643316ecb",
+      "bytes": 5202
+    },
+    "exp015-phase5/host/patch_1_3-interrupted/manifest.json": {
+      "sha256": "5de2b0347e55b070e3c844e389218c270db207eb2df8c4f63a40a4e6edc20c5b",
+      "bytes": 10888
+    },
+    "exp015-phase5/host/patch_1_3-interrupted/stages.csv": {
+      "sha256": "9d280f6046402cc6bd685eb9e201864805b9f083240622ed723653449f712945",
+      "bytes": 15350
+    },
+    "exp015-phase5/host/patch_1_3-interrupted/timings.csv": {
+      "sha256": "4dfb1edb67b146c5ed5dd91286d311268c4ed25f1c9e18d66ffff031055249c7",
+      "bytes": 6526
+    },
+    "exp015-phase5/host/patch_1_3-interrupted/validation.json": {
+      "sha256": "c87b9f0c69bf493fc4c301f50d123df442949cb2e1efdf4a5dcd34f643316ecb",
+      "bytes": 5202
+    },
+    "exp015-phase5/host/patch_2_4/manifest.json": {
+      "sha256": "05daa52e2f3ef93738c31eb53675e3c7c62446801c7ed906cf3790b019e72b9d",
+      "bytes": 10888
+    },
+    "exp015-phase5/host/patch_2_4/stages.csv": {
+      "sha256": "832819e3b367f7a490065287c8ac0727f2626a6acd92c0ba6d8b1c533d052eeb",
+      "bytes": 15271
+    },
+    "exp015-phase5/host/patch_2_4/timings.csv": {
+      "sha256": "29d86e251098b4c34b3e243a939effed0217b1a29d40252df65c9aeab500e111",
+      "bytes": 6395
+    },
+    "exp015-phase5/host/patch_2_4/validation.json": {
+      "sha256": "b3f059680f27f23359997ef0dbb5e32a265d0daaffd8923e050430b5ec91f4f6",
+      "bytes": 5187
+    },
+    "exp015-phase5/host/patch_4_5/manifest.json": {
+      "sha256": "a291dd4e4fc06c0aeb88a1716c35bfcb893ad31cf3f7e19cae11c640be7f1f4f",
+      "bytes": 10846
+    },
+    "exp015-phase5/host/patch_4_5/stages.csv": {
+      "sha256": "6c0556e085dfcd90c2235cc90e48dc2e8bbf465ea0f40f097bd1c09f1a16f2cd",
+      "bytes": 15261
+    },
+    "exp015-phase5/host/patch_4_5/timings.csv": {
+      "sha256": "c74277278807f9a1d224c3fe0b17d7ac0a253db2828259af81a502f3bbb3d3b1",
+      "bytes": 6404
+    },
+    "exp015-phase5/host/patch_4_5/validation.json": {
+      "sha256": "7b8fff53b0dc6b62860eaeab4ac3f6c37e54cf5fcc8a7d2f5c2c139457311d82",
+      "bytes": 5196
+    },
+    "exp015-phase5/host/patch_5_0/manifest.json": {
+      "sha256": "deaa75b201f69e103e8256321fc4c6142126c6182d29ba5caaf84333cea4d15e",
+      "bytes": 10888
+    },
+    "exp015-phase5/host/patch_5_0/stages.csv": {
+      "sha256": "3b6e05f040b5cf11caf90e5371292d268f4adba8e60dddc01b9bdc1bbec14d20",
+      "bytes": 15318
+    },
+    "exp015-phase5/host/patch_5_0/timings.csv": {
+      "sha256": "119903876b2cc53cfe651bec1d9b5a067d031b326979867da884fc27e09f8720",
+      "bytes": 6503
+    },
+    "exp015-phase5/host/patch_5_0/validation.json": {
+      "sha256": "8d6695a0ffa861d234bc583b6e75dbd70ea5ede3538a1786e10c12b2c0adc87f",
+      "bytes": 5202
+    },
+    "exp015-phase5/host/patch_5_0-interrupted/manifest.json": {
+      "sha256": "deaa75b201f69e103e8256321fc4c6142126c6182d29ba5caaf84333cea4d15e",
+      "bytes": 10888
+    },
+    "exp015-phase5/host/patch_5_0-interrupted/stages.csv": {
+      "sha256": "357054b1883e63ffad72bdd61c4dcff882d7abc1847a40b32e998d5e9c00ee07",
+      "bytes": 15332
+    },
+    "exp015-phase5/host/patch_5_0-interrupted/timings.csv": {
+      "sha256": "c849977b5b22e35767df2a91d5031241d965e901a9a16e3656354789bd9b2836",
+      "bytes": 6529
+    },
+    "exp015-phase5/host/patch_5_0-interrupted/validation.json": {
+      "sha256": "8d6695a0ffa861d234bc583b6e75dbd70ea5ede3538a1786e10c12b2c0adc87f",
+      "bytes": 5202
+    },
+    "exp015-phase5/host/patch_6_0/manifest.json": {
+      "sha256": "945319973e8820d7b23815f3804b208f43618b46db988b9ea92ebfb1ead5e696",
+      "bytes": 10766
+    },
+    "exp015-phase5/host/patch_6_0/stages.csv": {
+      "sha256": "660ee7c24511dcdcce15949bca32cf28981a378b7fe79ded6f8f39a85cca70f9",
+      "bytes": 14889
+    },
+    "exp015-phase5/host/patch_6_0/timings.csv": {
+      "sha256": "0557f17f88a67d303d09b72cb68f0c3ed7b5db4457b2ef346b03fe151fa11035",
+      "bytes": 6153
+    },
+    "exp015-phase5/host/patch_6_0/validation.json": {
+      "sha256": "c27d27dcc8271c0646b72979a5b8b49188e80e5b7428f758d3214cffd6aed157",
+      "bytes": 5152
+    },
+    "exp015-phase5/measurement-incidents-addendum.json": {
+      "sha256": "b191d38694a75a16ff6452b822a9e4836fee6793151427e668a07befc0dbd3b7",
+      "bytes": 902
+    },
+    "exp015-phase5/measurement-incidents.json": {
+      "sha256": "b05310b5c05d8d78dcc90fd70a6c7fe7370c6d21e6f3d256f6ea78ac2426bbcc",
+      "bytes": 911
+    }
+  },
+  "original_mtime_utc": {
+    "exp015-phase5/cpu/manifest.json": "2026-12-04T01:01:45.505714+00:00",
+    "exp015-phase5/frozen.json": "2026-12-03T14:59:43.009636+00:00",
+    "exp015-phase5/host/patch_1_3/manifest.json": "2026-12-04T01:13:07.101242+00:00",
+    "exp015-phase5/host/patch_1_3/validation.json": "2026-12-04T01:07:50.375049+00:00",
+    "exp015-phase5/host/patch_1_3-interrupted/manifest.json": "2026-12-04T00:39:54.632646+00:00",
+    "exp015-phase5/host/patch_1_3-interrupted/validation.json": "2026-12-04T00:31:23.661657+00:00",
+    "exp015-phase5/host/patch_2_4/manifest.json": "2026-12-04T00:44:54.893662+00:00",
+    "exp015-phase5/host/patch_2_4/validation.json": "2026-12-04T00:40:26.752232+00:00",
+    "exp015-phase5/host/patch_4_5/manifest.json": "2026-12-03T15:08:48.495890+00:00",
+    "exp015-phase5/host/patch_4_5/validation.json": "2026-12-03T15:04:33.586654+00:00",
+    "exp015-phase5/host/patch_5_0/manifest.json": "2026-12-04T01:06:50.543724+00:00",
+    "exp015-phase5/host/patch_5_0/validation.json": "2026-12-04T01:02:36.312668+00:00",
+    "exp015-phase5/host/patch_5_0-interrupted/manifest.json": "2026-12-04T00:30:24.536833+00:00",
+    "exp015-phase5/host/patch_5_0-interrupted/validation.json": "2026-12-03T15:09:41.090976+00:00",
+    "exp015-phase5/host/patch_6_0/manifest.json": "2026-12-03T15:04:00.714170+00:00",
+    "exp015-phase5/host/patch_6_0/validation.json": "2026-12-03T15:00:08.233377+00:00",
+    "exp015-phase5/measurement-incidents-addendum.json": "2026-12-04T00:41:56.180461+00:00",
+    "exp015-phase5/measurement-incidents.json": "2026-12-04T00:30:57.563179+00:00"
+  }
+}

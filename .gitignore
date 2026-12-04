@@ -242,6 +242,7 @@ __marimo__/
 *.npz
 *.zip
 !/results/exp013/reproducibility/evidence.zip
+!/results/exp015/evidence/evidence.zip
 *.tar.gz
 *.tif
 *.tiff

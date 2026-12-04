@@ -1,0 +1,635 @@
+{
+  "schema": 1,
+  "source_registry": {
+    "A": "Phase 3 preregistered analytical assumption; no device measurement",
+    "E": "EXP-014 results/exp014/handoff.md comparison anchor; no device measurement"
+  },
+  "design": "B3 ordered direct, route B, F18/I11 candidate, vector Host",
+  "notes": [
+    "DMA rates describe bulk link and DRAM service and exclude explicit descriptor and startup costs.",
+    "Descriptor bytes is a logical chunk size, not a measured PCIe or DRAM transaction size.",
+    "Host staging is 0 in ideal and nominal as an explicit unavailable-cost assumption; restricted charges 200 us per patch op, split evenly.",
+    "Shared functions on the decoder, accumulator and emitter are charged additively. Issue utilization accounts only for issue availability; no extra stall term is added.",
+    "No extra resource mapping, DMA submit, physical bandwidth, or PE/HLS timing evidence is present."
+  ],
+  "scenarios": {
+    "ideal": {
+      "h2d_gbs": {
+        "value": 8,
+        "unit": "decimal GB/s",
+        "source": "E",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "d2h_gbs": {
+        "value": 8,
+        "unit": "decimal GB/s",
+        "source": "E",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "dram_gbs": {
+        "value": 16,
+        "unit": "decimal GB/s",
+        "source": "E",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "dma_startup_ns": {
+        "value": 0,
+        "unit": "ns",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "descriptor_bytes": {
+        "value": 1048576,
+        "unit": "B",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "descriptor_ns": {
+        "value": 0,
+        "unit": "ns",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "host_staging_ns": {
+        "value": 0,
+        "unit": "ns",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "pe_lanes": {
+        "value": 8,
+        "unit": "lanes",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "clock_mhz": {
+        "value": 250,
+        "unit": "MHz",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "ii": {
+        "value": 1,
+        "unit": "cycles/operation",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "unity_rate_mops": {
+        "value": 2000,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "accumulate_mops": {
+        "value": 1600,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "retire_mops": {
+        "value": 1600,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "spill_mops": {
+        "value": 1600,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "emit_mops": {
+        "value": 1200,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_edges_mops": {
+        "value": 1200,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_b0_x_mops": {
+        "value": 1600,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_c3_x_mops": {
+        "value": 1600,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_pointer_mops": {
+        "value": 1000,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_miss_mops": {
+        "value": 1000,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_map_mops": {
+        "value": 1000,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_oversize_mops": {
+        "value": 1000,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "fill_drain_ns": {
+        "value": 0,
+        "unit": "ns",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "issue_utilization": {
+        "value": 1,
+        "unit": "fraction",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "dma_merge": {
+        "value": "streaming",
+        "unit": "enum",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "kernel_merge": {
+        "value": "overlap",
+        "unit": "enum",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "unity_issue": {
+        "value": "independent",
+        "unit": "enum",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "extra_sram_bytes": {
+        "value": null,
+        "unit": "B",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      }
+    },
+    "nominal": {
+      "h2d_gbs": {
+        "value": 8,
+        "unit": "decimal GB/s",
+        "source": "E",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "d2h_gbs": {
+        "value": 8,
+        "unit": "decimal GB/s",
+        "source": "E",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "dram_gbs": {
+        "value": 16,
+        "unit": "decimal GB/s",
+        "source": "E",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "dma_startup_ns": {
+        "value": 4000,
+        "unit": "ns",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "descriptor_bytes": {
+        "value": 1048576,
+        "unit": "B",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "descriptor_ns": {
+        "value": 100,
+        "unit": "ns",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "host_staging_ns": {
+        "value": 0,
+        "unit": "ns",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "pe_lanes": {
+        "value": 4,
+        "unit": "lanes",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "clock_mhz": {
+        "value": 200,
+        "unit": "MHz",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "ii": {
+        "value": 1,
+        "unit": "cycles/operation",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "unity_rate_mops": {
+        "value": 800,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "accumulate_mops": {
+        "value": 400,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "retire_mops": {
+        "value": 200,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "spill_mops": {
+        "value": 100,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "emit_mops": {
+        "value": 250,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_edges_mops": {
+        "value": 200,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_b0_x_mops": {
+        "value": 500,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_c3_x_mops": {
+        "value": 350,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_pointer_mops": {
+        "value": 250,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_miss_mops": {
+        "value": 100,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_map_mops": {
+        "value": 400,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_oversize_mops": {
+        "value": 50,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "fill_drain_ns": {
+        "value": 5000,
+        "unit": "ns",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "issue_utilization": {
+        "value": 0.8,
+        "unit": "fraction",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "dma_merge": {
+        "value": "streaming",
+        "unit": "enum",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "kernel_merge": {
+        "value": "overlap",
+        "unit": "enum",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "unity_issue": {
+        "value": "shared",
+        "unit": "enum",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "extra_sram_bytes": {
+        "value": null,
+        "unit": "B",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      }
+    },
+    "restricted": {
+      "h2d_gbs": {
+        "value": 4,
+        "unit": "decimal GB/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "d2h_gbs": {
+        "value": 4,
+        "unit": "decimal GB/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "dram_gbs": {
+        "value": 8,
+        "unit": "decimal GB/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "dma_startup_ns": {
+        "value": 20000,
+        "unit": "ns",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "descriptor_bytes": {
+        "value": 262144,
+        "unit": "B",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "descriptor_ns": {
+        "value": 300,
+        "unit": "ns",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "host_staging_ns": {
+        "value": 200000,
+        "unit": "ns",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "pe_lanes": {
+        "value": 2,
+        "unit": "lanes",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "clock_mhz": {
+        "value": 150,
+        "unit": "MHz",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "ii": {
+        "value": 2,
+        "unit": "cycles/operation",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "unity_rate_mops": {
+        "value": 150,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "accumulate_mops": {
+        "value": 90,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "retire_mops": {
+        "value": 75,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "spill_mops": {
+        "value": 50,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "emit_mops": {
+        "value": 80,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_edges_mops": {
+        "value": 80,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_b0_x_mops": {
+        "value": 180,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_c3_x_mops": {
+        "value": 120,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_pointer_mops": {
+        "value": 100,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_miss_mops": {
+        "value": 50,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_map_mops": {
+        "value": 100,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "decode_oversize_mops": {
+        "value": 25,
+        "unit": "million operations/s",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "fill_drain_ns": {
+        "value": 50000,
+        "unit": "ns",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "issue_utilization": {
+        "value": 0.6,
+        "unit": "fraction",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "dma_merge": {
+        "value": "serial",
+        "unit": "enum",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "kernel_merge": {
+        "value": "serial",
+        "unit": "enum",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "unity_issue": {
+        "value": "shared",
+        "unit": "enum",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      },
+      "extra_sram_bytes": {
+        "value": null,
+        "unit": "B",
+        "source": "A",
+        "evidence_level": "conditional_unmeasured",
+        "measured": false
+      }
+    }
+  },
+  "sensitivity": {
+    "traffic": [
+      "logical",
+      "map",
+      "packed16",
+      "section16",
+      "packed64",
+      "section64"
+    ],
+    "nominal_one_axis_scales": {
+      "link": [
+        0.5,
+        2
+      ],
+      "dram": [
+        0.5,
+        2
+      ],
+      "issue": [
+        0.5,
+        2
+      ]
+    }
+  }
+}

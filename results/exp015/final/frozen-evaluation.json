@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "frozen_utc": "2026-12-03T14:59:43.001327+00:00",
+  "held_out": [
+    "patch_6_0",
+    "patch_4_5",
+    "patch_5_0",
+    "patch_1_3",
+    "patch_2_4"
+  ],
+  "development": [
+    "patch_3_2",
+    "patch_3_5",
+    "patch_5_5",
+    "patch_1_2"
+  ],
+  "host_policy": "phase4_downstream",
+  "policy_rule": "Require strict first-result improvement and nominal makespan regression <=1% in both boundaries",
+  "policy_result": "Equivalent: existing non-preemptive downstream scan already selects runnable post first",
+  "variants": [
+    [
+      "B0",
+      "M0"
+    ],
+    [
+      "B0",
+      "M1"
+    ],
+    [
+      "C3",
+      "M1"
+    ]
+  ],
+  "budgets_kib": [
+    64,
+    512
+  ],
+  "base_scenarios": [
+    "ideal",
+    "nominal",
+    "restricted"
+  ],
+  "repetitions": {
+    "original_files": 3,
+    "prepared": 6,
+    "controlled_files": 6,
+    "cpu_batch": 3
+  },
+  "primary_resources": "One Host worker, shared DMA/link/DRAM, one kernel, 1/2 slots",
+  "sensitivity": {
+    "link": [
+      0.5,
+      2
+    ],
+    "dram": [
+      0.5,
+      2
+    ],
+    "issue": [
+      0.5,
+      2,
+      "infinite"
+    ],
+    "decoder": [
+      0.5,
+      2
+    ],
+    "accumulate": [
+      0.5,
+      2
+    ],
+    "emit": [
+      0.5,
+      2
+    ],
+    "lanes": [
+      2,
+      8
+    ],
+    "startup_ns": [
+      0,
+      20000
+    ],
+    "staging_ns": [
+      0,
+      200000
+    ],
+    "internal_gbs": [
+      1,
+      4,
+      16
+    ],
+    "link_dram": [
+      0.0625,
+      0.125,
+      0.25
+    ]
+  },
+  "sensitivity_scope": "nominal / 64 KiB / shared 2, both main boundaries",
+  "byte_caps": "Common C3 2-slot cap and C3 peak single-job requirement; same slot count is separate",
+  "phase4_sha256": "a2d3f238f3a38c465ee435684edbe4c33f27bd5a00bf4f89f040a7582b14d381",
+  "phase4_original_code_sha256": {
+    "phase4.py": "309daddda80bf6239216ae57c957c0228a5e32b657c085704aeec413e3d2011f",
+    "async_model.py": "a7f8b6626d023b4b8686b8f5844c2530d587e7bf60d8cbdf6a8fa1a5501c93b6",
+    "cpu_batch_benchmark.py": "6eeff6626a7e765e4188b07a3bc1421e42bfe7c8fddbfa0725e031b34b91f19b"
+  },
+  "phase3_sha256": "c833fc4041480f671df8de354bd20e24627fa6b3d692caed2d63fbf46bc613cb",
+  "development_rows_sha256": "a2d4b858de19393bb13ef7511f0d0137d82494cd2e0cf51f00b9f51da8f32a92",
+  "development_cpu_medians_ns": {
+    "1": 105368176800,
+    "2": 42369748800,
+    "4": 23546148800
+  },
+  "sources": {
+    "host.py": "ce1186f4d1bf4b21214f85c7e104e5e9db3984e89d5621b471daf19e7255204b",
+    "optimized_host.py": "8601af374bed4530c1f1988c94cf65eef11686f081e7e1f689f8b040087b0899",
+    "phase2c.py": "fac9a8ab1a9659f841c85bfa736ca3d2c1763ff5871016a56f21fef29c79dbf4",
+    "phase2c_finalize.py": "fec09add31e6df4390898f893a56e3bcd3a0cb0ad5fc5ca13402385c8fa4a30f",
+    "output_wire.py": "98e8811cf6c64e6ff08703e3116238abe4acac18264496b2a74c67171f4b0914",
+    "async_model.py": "20fcad9578efc1f45e190d3c1a595760ff7adf38676007cbdd02ebcf9a3d10e6",
+    "phase4.py": "309daddda80bf6239216ae57c957c0228a5e32b657c085704aeec413e3d2011f",
+    "cpu_batch_benchmark.py": "aebd968e388d318649f425b65d4ff2c74efb8264a0c05a3b9f490f1409fa16cb",
+    "phase5.py": "58024dd89eba51b8cd05a2917be69c6192ba4e52923040b3c0bc532c727f97f1",
+    "phase5_host.py": "7f9282a1c5bcaeb52499217e907977ef7a967aea49d027ab6b2b073835bfc4ab",
+    "phase3_assumptions.json": "c9b07e974fb98b55a1b7c74ad27f86d99fbdcd9b19d133dbdfc0ea73026717e1",
+    "model.py": "4e048f4bcc711a84baf7c99d7d511e72fd9782506682f97916ccb1ed16fb1018",
+    "model_inputs.py": "09ecc8264e2099ef73896afa54f597183a9dadc83e9826f9be466568e4b9372e"
+  },
+  "exp014": {
+    "final/system-inputs.csv": "72e0e4bb0c51eb89e28cdd0aa868393a0cca872c3e496d1b2f7c63d262a9c254",
+    "final/handoff.json": "a5047e6601b9a263f4ed585af372b2b2a5e47834dd87a169edd4fdb12af702b6",
+    "phase5/packets.csv": "d15eb67f793e05f876d9876407c4602048dc5583824da399b16cda781eacaf15",
+    "phase5/validation.json": "e63509fb9ced63dd48ba34bb15494cfafeda82bc0db02f77e8831e247abfd8cf",
+    "phase6/supplement/capacity.csv": "7b2df5d5381638743736792f3097721263fe0468f1f1890b9a71958d7225afdc",
+    "phase6/supplement/per-condition.csv": "3f5eb2b8133e4dc6531272cd5c1cc4b81af5b70fc1f4698b5d1649c0cc9023cc"
+  },
+  "evidence_order": "Only development timings and fixed specification used in policy selection"
+}
