@@ -1,0 +1,56 @@
+{
+  "phase3_projections": 1944,
+  "phase4": {
+    "total": 993,
+    "completed": 993,
+    "rejected": 0,
+    "traced": 993,
+    "events": 27804
+  },
+  "phase5": {
+    "total": 1935,
+    "completed": 1875,
+    "rejected": 60,
+    "traced": 1200,
+    "events": 42000
+  },
+  "phase5_device_conditions": 30,
+  "phase5_result_hashes": 25,
+  "independent_host_workloads": [
+    4,
+    5
+  ],
+  "frozen_sha256": "807e6d5dfc7ca73b939ad7502049cb140e90e872302f9f6fcfec4f5a68398f53",
+  "policy_trace_matches": 162,
+  "cpu_held_medians_ns": {
+    "1": 106289815200,
+    "2": 54687094500,
+    "4": 36288157500
+  },
+  "exp014_normalized_sources": 15,
+  "exp014_raw_sources": 45,
+  "incident_checks": {
+    "patch_1_3": {
+      "original_and_repeated_rows": 65,
+      "original_measured_max_ns": 220302094700,
+      "repeated_measured_max_ns": 28558416600,
+      "recorded_ns": {
+        "full_block1_cpu": 220302094700
+      }
+    },
+    "patch_5_0": {
+      "original_and_repeated_rows": 65,
+      "original_measured_max_ns": 201585886400,
+      "repeated_measured_max_ns": 22689986000,
+      "recorded_ns": {
+        "full_warmup_post": 31601247258200,
+        "full_warmup_c3": 1618988450200,
+        "full_block1_cpu": 201585886400
+      }
+    }
+  },
+  "archive_members": 218,
+  "replay_scope": "Real Host observations archived; no ENACT original or FPGA measurement needed",
+  "phase4_replayed_raw_matches": 12,
+  "phase5_replayed_raw_matches": 25
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="172" viewBox="0 0 820 172">
+<rect width="820" height="172" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#182532" font-size="12">
+<text x="18" y="26" font-weight="bold" font-size="19">Packet size and modeled throughput</text>
+<text x="18" y="48">Nominal 64 KiB shared two slots. The five-patch and four-patch batches are separate.</text>
+<rect x="12" y="94" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="112">development · D</text>
+<rect x="12" y="125" width="796" height="29" rx="2" fill="#edf5f7"/><text x="21" y="143">held_out · H</text>
+<text x="131" y="70" font-weight="bold">H2D packet (MB)</text>
+<path d="M131.00 92 V157" stroke="#8b98a5"/>
+<rect x="131" y="80" width="7" height="7" fill="#576b80"/><text x="141" y="87" font-size="10">B0/M0</text>
+<rect x="131.00" y="96" width="280.00" height="5" fill="#576b80"><title>B0/M0 · 87.2925</title></rect><text x="414.00" y="101" font-size="7">87.3</text>
+<rect x="131.00" y="127" width="252.91" height="5" fill="#576b80"><title>B0/M0 · 78.8462</title></rect><text x="386.91" y="132" font-size="7">78.8</text>
+<rect x="239" y="80" width="7" height="7" fill="#167a78"/><text x="249" y="87" font-size="10">B0/M1</text>
+<rect x="131.00" y="103" width="280.00" height="5" fill="#167a78"><title>B0/M1 · 87.2925</title></rect><text x="414.00" y="108" font-size="7">87.3</text>
+<rect x="131.00" y="134" width="252.91" height="5" fill="#167a78"><title>B0/M1 · 78.8462</title></rect><text x="386.91" y="139" font-size="7">78.8</text>
+<rect x="347" y="80" width="7" height="7" fill="#bf5936"/><text x="357" y="87" font-size="10">C3/M1</text>
+<rect x="131.00" y="110" width="192.56" height="5" fill="#bf5936"><title>C3/M1 · 60.0329</title></rect><text x="326.56" y="115" font-size="7">60</text>
+<rect x="131.00" y="141" width="173.21" height="5" fill="#bf5936"><title>C3/M1 · 53.9988</title></rect><text x="307.21" y="146" font-size="7">54</text>
+<text x="476" y="70" font-weight="bold">Prepared makespan (s)</text>
+<path d="M476.00 92 V157" stroke="#8b98a5"/>
+<rect x="476" y="80" width="7" height="7" fill="#576b80"/><text x="486" y="87" font-size="10">B0/M0</text>
+<rect x="476.00" y="96" width="268.54" height="5" fill="#576b80"><title>B0/M0 · 0.83148</title></rect><text x="747.54" y="101" font-size="7">0.831</text>
+<rect x="476.00" y="127" width="188.84" height="5" fill="#576b80"><title>B0/M0 · 0.584719</title></rect><text x="667.84" y="132" font-size="7">0.585</text>
+<rect x="584" y="80" width="7" height="7" fill="#167a78"/><text x="594" y="87" font-size="10">B0/M1</text>
+<rect x="476.00" y="103" width="268.54" height="5" fill="#167a78"><title>B0/M1 · 0.83148</title></rect><text x="747.54" y="108" font-size="7">0.831</text>
+<rect x="476.00" y="134" width="188.84" height="5" fill="#167a78"><title>B0/M1 · 0.584719</title></rect><text x="667.84" y="139" font-size="7">0.585</text>
+<rect x="692" y="80" width="7" height="7" fill="#bf5936"/><text x="702" y="87" font-size="10">C3/M1</text>
+<rect x="476.00" y="110" width="280.00" height="5" fill="#bf5936"><title>C3/M1 · 0.866978</title></rect><text x="759.00" y="115" font-size="7">0.867</text>
+<rect x="476.00" y="141" width="202.97" height="5" fill="#bf5936"><title>C3/M1 · 0.628456</title></rect><text x="681.97" y="146" font-size="7">0.628</text>
+</g></svg>

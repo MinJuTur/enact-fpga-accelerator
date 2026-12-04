@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="475" height="234" viewBox="0 0 475 234">
+<rect width="475" height="234" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#182532" font-size="12">
+<text x="18" y="26" font-weight="bold" font-size="19">PCIe and DRAM sensitivity</text>
+<text x="18" y="48">PCIe / DRAM GB/s. Conditional prepared-input, 64 KiB, shared two-slot projections.</text>
+<rect x="12" y="94" width="451" height="29" rx="2" fill="#edf5f7"/><text x="21" y="112">0.5 / 1 · H</text>
+<rect x="12" y="125" width="451" height="29" rx="2" fill="#edf5f7"/><text x="21" y="143">1 / 2 · H</text>
+<rect x="12" y="156" width="451" height="29" rx="2" fill="#edf5f7"/><text x="21" y="174">2 / 4 · H</text>
+<rect x="12" y="187" width="451" height="29" rx="2" fill="#edf5f7"/><text x="21" y="205">8 / 16 · H</text>
+<text x="131" y="70" font-weight="bold">Makespan (s)</text>
+<path d="M131.00 92 V219" stroke="#8b98a5"/>
+<rect x="131" y="80" width="7" height="7" fill="#576b80"/><text x="141" y="87" font-size="10">B0/M0</text>
+<rect x="131.00" y="96" width="280.00" height="5" fill="#576b80"><title>B0/M0 · 0.782806</title></rect><text x="414.00" y="101" font-size="7">0.783</text>
+<rect x="131.00" y="127" width="224.36" height="5" fill="#576b80"><title>B0/M0 · 0.627247</title></rect><text x="358.36" y="132" font-size="7">0.627</text>
+<rect x="131.00" y="158" width="215.66" height="5" fill="#576b80"><title>B0/M0 · 0.602921</title></rect><text x="349.66" y="163" font-size="7">0.603</text>
+<rect x="131.00" y="189" width="209.15" height="5" fill="#576b80"><title>B0/M0 · 0.584719</title></rect><text x="343.15" y="194" font-size="7">0.585</text>
+<rect x="239" y="80" width="7" height="7" fill="#167a78"/><text x="249" y="87" font-size="10">B0/M1</text>
+<rect x="131.00" y="103" width="280.00" height="5" fill="#167a78"><title>B0/M1 · 0.782806</title></rect><text x="414.00" y="108" font-size="7">0.783</text>
+<rect x="131.00" y="134" width="224.36" height="5" fill="#167a78"><title>B0/M1 · 0.627247</title></rect><text x="358.36" y="139" font-size="7">0.627</text>
+<rect x="131.00" y="165" width="215.66" height="5" fill="#167a78"><title>B0/M1 · 0.602921</title></rect><text x="349.66" y="170" font-size="7">0.603</text>
+<rect x="131.00" y="196" width="209.15" height="5" fill="#167a78"><title>B0/M1 · 0.584719</title></rect><text x="343.15" y="201" font-size="7">0.585</text>
+<rect x="347" y="80" width="7" height="7" fill="#bf5936"/><text x="357" y="87" font-size="10">C3/M1</text>
+<rect x="131.00" y="110" width="277.99" height="5" fill="#bf5936"><title>C3/M1 · 0.777185</title></rect><text x="411.99" y="115" font-size="7">0.777</text>
+<rect x="131.00" y="141" width="239.98" height="5" fill="#bf5936"><title>C3/M1 · 0.670926</title></rect><text x="373.98" y="146" font-size="7">0.671</text>
+<rect x="131.00" y="172" width="231.30" height="5" fill="#bf5936"><title>C3/M1 · 0.646657</title></rect><text x="365.30" y="177" font-size="7">0.647</text>
+<rect x="131.00" y="203" width="224.79" height="5" fill="#bf5936"><title>C3/M1 · 0.628456</title></rect><text x="358.79" y="208" font-size="7">0.628</text>
+</g></svg>

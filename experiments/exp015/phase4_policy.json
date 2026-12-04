@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "source": "Phase 4 preregistered policy; no device concurrency measurement",
+  "patch_order": ["patch_3_2", "patch_3_5", "patch_5_5", "patch_1_2"],
+  "scenarios": ["ideal", "nominal", "restricted"],
+  "boundaries": {"original_files": 3, "prepared": 6},
+  "core_policies": [
+    {"name": "sync", "mode": "sync", "slots": 1, "duplex": false, "shared_dram": true},
+    {"name": "independent_1", "mode": "independent", "slots": 1, "duplex": true, "shared_dram": false},
+    {"name": "independent_2", "mode": "independent", "slots": 2, "duplex": true, "shared_dram": false},
+    {"name": "shared_1", "mode": "shared", "slots": 1, "duplex": false, "shared_dram": true},
+    {"name": "shared_2", "mode": "shared", "slots": 2, "duplex": false, "shared_dram": true}
+  ],
+  "same_bytes_policy": "shared_2 with the same C3 host and DRAM combined byte budget for every format",
+  "sensitivities": "Reverse order and preencoded host input: nominal C3 64 KiB only",
+  "scheduler": "Nonpreemptive; downstream-first with stable patch order; oldest resident input output headroom",
+  "sram_policy": "One active kernel, existing Phase 3 conservative occupancy, fixed partition, no extra banks",
+  "storage_policy": "Input/output slots per side; combined byte budgets; prep reserves packed output storage early; pinned duplication unknown"
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="172" viewBox="0 0 820 172">
+<rect width="820" height="172" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#182532" font-size="12">
+<text x="18" y="26" font-weight="bold" font-size="19">Synchronous / asynchronous makespan</text>
+<text x="18" y="48">Conditional modeled speedup, nominal 64 KiB, fixed order.</text>
+<rect x="12" y="94" width="796" height="29" rx="2" fill="#f6f7f9"/><text x="21" y="112">development · D</text>
+<rect x="12" y="125" width="796" height="29" rx="2" fill="#edf5f7"/><text x="21" y="143">held_out · H</text>
+<text x="131" y="70" font-weight="bold">Original files</text>
+<path d="M131.00 92 V157" stroke="#8b98a5"/>
+<rect x="131" y="80" width="7" height="7" fill="#576b80"/><text x="141" y="87" font-size="10">B0 1 slot</text>
+<rect x="131.00" y="96" width="279.97" height="5" fill="#576b80"><title>B0 1 slot · 1.00056</title></rect><text x="413.97" y="101" font-size="7">1</text>
+<rect x="131.00" y="127" width="279.96" height="5" fill="#576b80"><title>B0 1 slot · 1.00052</title></rect><text x="413.96" y="132" font-size="7">1</text>
+<rect x="212" y="80" width="7" height="7" fill="#167a78"/><text x="222" y="87" font-size="10">B0 2 slot</text>
+<rect x="131.00" y="103" width="280.00" height="5" fill="#167a78"><title>B0 2 slot · 1.00067</title></rect><text x="414.00" y="108" font-size="7">1</text>
+<rect x="131.00" y="134" width="279.97" height="5" fill="#167a78"><title>B0 2 slot · 1.00056</title></rect><text x="413.97" y="139" font-size="7">1</text>
+<rect x="293" y="80" width="7" height="7" fill="#bf5936"/><text x="303" y="87" font-size="10">C3 1 slot</text>
+<rect x="131.00" y="110" width="279.97" height="5" fill="#bf5936"><title>C3 1 slot · 1.00057</title></rect><text x="413.97" y="115" font-size="7">1</text>
+<rect x="131.00" y="141" width="279.95" height="5" fill="#bf5936"><title>C3 1 slot · 1.0005</title></rect><text x="413.95" y="146" font-size="7">1</text>
+<rect x="374" y="80" width="7" height="7" fill="#725799"/><text x="384" y="87" font-size="10">C3 2 slot</text>
+<rect x="131.00" y="117" width="280.00" height="5" fill="#725799"><title>C3 2 slot · 1.00066</title></rect><text x="414.00" y="122" font-size="7">1</text>
+<rect x="131.00" y="148" width="279.96" height="5" fill="#725799"><title>C3 2 slot · 1.00054</title></rect><text x="413.96" y="153" font-size="7">1</text>
+<text x="476" y="70" font-weight="bold">Prepared input</text>
+<path d="M476.00 92 V157" stroke="#8b98a5"/>
+<rect x="476" y="80" width="7" height="7" fill="#576b80"/><text x="486" y="87" font-size="10">B0 1 slot</text>
+<rect x="476.00" y="96" width="269.77" height="5" fill="#576b80"><title>B0 1 slot · 1.06432</title></rect><text x="748.77" y="101" font-size="7">1.06</text>
+<rect x="476.00" y="127" width="277.40" height="5" fill="#576b80"><title>B0 1 slot · 1.09445</title></rect><text x="756.40" y="132" font-size="7">1.09</text>
+<rect x="557" y="80" width="7" height="7" fill="#167a78"/><text x="567" y="87" font-size="10">B0 2 slot</text>
+<rect x="476.00" y="103" width="273.37" height="5" fill="#167a78"><title>B0 2 slot · 1.07853</title></rect><text x="752.37" y="108" font-size="7">1.08</text>
+<rect x="476.00" y="134" width="280.00" height="5" fill="#167a78"><title>B0 2 slot · 1.10469</title></rect><text x="759.00" y="139" font-size="7">1.1</text>
+<rect x="638" y="80" width="7" height="7" fill="#bf5936"/><text x="648" y="87" font-size="10">C3 1 slot</text>
+<rect x="476.00" y="110" width="269.52" height="5" fill="#bf5936"><title>C3 1 slot · 1.06335</title></rect><text x="748.52" y="115" font-size="7">1.06</text>
+<rect x="476.00" y="141" width="275.02" height="5" fill="#bf5936"><title>C3 1 slot · 1.08506</title></rect><text x="754.02" y="146" font-size="7">1.09</text>
+<rect x="719" y="80" width="7" height="7" fill="#725799"/><text x="729" y="87" font-size="10">C3 2 slot</text>
+<rect x="476.00" y="117" width="272.26" height="5" fill="#725799"><title>C3 2 slot · 1.07417</title></rect><text x="751.26" y="122" font-size="7">1.07</text>
+<rect x="476.00" y="148" width="277.41" height="5" fill="#725799"><title>C3 2 slot · 1.09445</title></rect><text x="756.41" y="153" font-size="7">1.09</text>
+</g></svg>

@@ -74,26 +74,35 @@ def load_legacy(args):
             for name, counts in (("all", full), ("reference", reference))}, coordinates(args)
 
 
-def load_assignment_c(args):
-    root = args.data_root
-    paths = {role: root / "paper_results/chunks" / folder / f"{args.patch}.csv"
-             for role, folder in ROLE_DIRS.items()}
+def read_geometry(paths):
     bins = pd.read_csv(paths["bins"], usecols=["index", "geometry", "array_row", "array_col"],
                        dtype={"index": str})
     cells = pd.read_csv(paths["cells"], usecols=["id", "geometry"], dtype={"id": str})
     if cells.id.isna().any() or not cells.id.is_unique:
         raise ValueError("Missing or duplicate geometry cell ID")
+    return bins, cells
+
+
+def canonical_counts(counts):
+    counts.check_format(full_check=True)
+    if not np.issubdtype(counts.dtype, np.integer) or np.any(counts.data < 0):
+        raise ValueError("Expected nonnegative integer H5 counts")
+    if not counts.has_canonical_format:
+        counts = counts.astype(np.int64)
+        counts.sum_duplicates()
+    counts.eliminate_zeros()
+    return counts
+
+
+def load_assignment_c(args):
+    root = args.data_root
+    paths = {role: root / "paper_results/chunks" / folder / f"{args.patch}.csv"
+             for role, folder in ROLE_DIRS.items()}
+    bins, cells = read_geometry(paths)
     columns = pd.read_csv(paths["reference"], index_col=0, nrows=0).columns
     with h5py.File(root / "input_files/filtered_feature_bc_matrix.h5", "r") as handle:
         source = CountSource(handle["matrix"])
-        counts = source.read_patch(pd.Index(bins["index"]))
-        counts.check_format(full_check=True)
-        if not np.issubdtype(counts.dtype, np.integer) or np.any(counts.data < 0):
-            raise ValueError("Expected nonnegative integer H5 counts")
-        if not counts.has_canonical_format:
-            counts = counts.astype(np.int64)
-            counts.sum_duplicates()
-        counts.eliminate_zeros()
+        counts = canonical_counts(source.read_patch(pd.Index(bins["index"])))
         reference = select_counts(counts, source.names, columns)
         reference_positions = source.names.get_indexer_for(columns)
         identities = dict(bin_ids=identity_hash(bins["index"]), cell_ids=identity_hash(cells.id))
