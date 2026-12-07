@@ -1,0 +1,21 @@
+criterion,item,status,evidence,note
+1,기존 봉인 및 평가 결과의 무결성 확인,PASS,evidence-audit.md; integrity-audit.json; checkpoint-audit.csv,"프로토콜·manifest·Phase 5 지문, 소스 118개, artifact 6개, 체크포인트 162개, 원본 입력 지문 일치"
+2,Phase 6-B 원래 28개 기준의 근거별 판정 완료,PASS,phase6b-acceptance-audit.csv,"28개 판정 완료. 결과는 26 PASS와 2 PARTIAL(23번 비교 정규화, 26번 선정 근거 정리). PARTIAL은 Phase 6-B 시점의 판정이며 Phase 7이 보완"
+3,최종 평가 수치 및 집계 범위 검산,PASS,recomputed-figures.csv; evidence-audit.md 4절,수치는 확인했고 9개 항목은 후보 4개 합산이라는 범위 정정. 게시 CSV는 원시 체크포인트에서 재유도한 값과 일치
+4,12개 주 후보의 정확한 종합 비교표 작성,PASS,final-candidate-comparison.csv; summary.md,정수 바이트와 시간(ns) 유지
+5,A/B/C 동일 계약 비교 및 Pareto 관계 검증,PASS,pareto-pairs.csv; pareto-versus-A.csv; pareto-all-candidates.csv,B/C 8개가 같은 정밀도·형식의 A에 엄격 지배. 비용 경계의 비대칭(A의 색인·정렬 미계상)은 한계로 기록
+6,인터페이스 선정 근거 확보,PARTIAL,interface-selection.md,봉인된 모델 범위에서는 A 선정 근거 충분. 하드웨어 실현 비용(A의 색인과 정렬)이 반영되지 않아 일반 결론으로는 PARTIAL
+7,F18/F23 정밀도 비교 및 C4 미확인 상태 보존,PASS,precision-selection.md,C4 BLOCKED 유지. 두 관점으로 권고
+8,B0/C3 동일 분할 비교 및 조건부 선정,PASS,input-format-selection.md; partition-comparison.csv,
+9,F23 5B/8B 저장폭 비교,PASS,storage-width-selection.md; storage-sensitivity-comparison.csv,
+10,봉인된 선정 정책 적용,PASS,final-design-decision.md,새 가중치나 임계값 없음
+11,불확실한 순위 및 동률 처리,PASS,selection-uncertainty.md; host-interval-overlap.csv,겹침 군 3개(prepared)와 1개(raw)
+12,CPU 대비 성능 주장의 적절한 범위 설정,PASS,cpu-vs-model.csv; final-design-decision.md 4절,경계가 다름과 겹침 명시. 속도 이득 주장 없음
+13,최종 아키텍처 명세 및 그림 작성,PASS,final-architecture-spec.md; final-system-architecture.svg; final-pe-memory-flow.svg,"검증/계약/미정 구분. 미정 항목이 남음(색인, 정렬, F23 내부 워드)"
+14,두 연구자의 기존 기여 보존,PASS,contributions.md,
+15,연구 주장과 근거 추적표 작성,PASS,claims-and-evidence.csv,15개 주장
+16,개발군 및 보류군 비교 범위의 일관성 확보,PASS,development-heldout-normalized.csv,기여당 정규화와 A 대비 비율. 짝이 되는 구현이 있는 F18/B0/M0만 구현 개선 비교 가능
+17,후속 C4 및 하드웨어 검증 계획 정리,PASS,hardware-validation-roadmap.md,계획만. 착수하지 않음
+18,Phase 8 인수인계 자료 확보,PASS,handoff.md; manifest.json,
+19,기존 원본 및 연구 결과 보존,PASS,integrity-audit.json; manifest.json,기존 체크포인트 해시 불변. 신규는 experiments/exp019/phase7.py와 results/exp019/phase7/
+20,평가 이후 추가 튜닝 또는 선정 기준 변경 없음,PASS,evidence-audit.md; 봉인 지문,봉인 소스와 프로토콜 변경 없음. 새 기준 없음

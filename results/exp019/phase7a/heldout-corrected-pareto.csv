@@ -1,0 +1,13 @@
+group,candidate,peak_sram,dram,h2d,d2h,dominated_by,max_row_genes,no_spill_guarantee,evidence
+F18-B0-M0-4B,A_new (derived),51320,319948346,125098920,144734848,,2638,True,"exact given max row <= 3,072; probe-dependent time costs excluded"
+F18-B0-M0-4B,B,60676,393884607,127750957,216633936,A_new (derived),2638,True,"exact given max row <= 3,072; probe-dependent time costs excluded"
+F18-B0-M0-4B,C,65148,1477211559,127750957,144734848,A_new (derived),2638,True,"exact given max row <= 3,072; probe-dependent time costs excluded"
+F18-C3-M1-4B,A_new (derived),51392,273418532,85457340,144734848,,2638,True,"exact given max row <= 3,072; probe-dependent time costs excluded"
+F18-C3-M1-4B,B,60780,347354793,88109377,216633936,A_new (derived),2638,True,"exact given max row <= 3,072; probe-dependent time costs excluded"
+F18-C3-M1-4B,C,65070,1431711757,88109377,144734848,A_new (derived),2638,True,"exact given max row <= 3,072; probe-dependent time costs excluded"
+F23-B0-M0-8B,A_new (derived),53880,392274910,125098920,217008824,,2638,True,"exact given max row <= 3,072; probe-dependent time costs excluded"
+F23-B0-M0-8B,B,60680,466232927,127751809,288928816,A_new (derived),2638,True,"exact given max row <= 3,072; probe-dependent time costs excluded"
+F23-B0-M0-8B,C,65148,2706729799,127751809,217008824,A_new (derived),2638,True,"exact given max row <= 3,072; probe-dependent time costs excluded"
+F23-C3-M1-8B,A_new (derived),53952,345730284,85457340,217008824,,2638,True,"exact given max row <= 3,072; probe-dependent time costs excluded"
+F23-C3-M1-8B,B,60784,419688301,88110229,288928816,A_new (derived),2638,True,"exact given max row <= 3,072; probe-dependent time costs excluded"
+F23-C3-M1-8B,C,65070,2662244973,88110229,217008824,A_new (derived),2638,True,"exact given max row <= 3,072; probe-dependent time costs excluded"

@@ -1,0 +1,21 @@
+criterion,item,status,evidence,note
+1,기존 봉인 소스 및 원시 결과 보존,PASS,regression-results.json (integrity); manifest.json,프로토콜·manifest·Phase 5·PE 참고 지문 일치. 소스 118개와 artifact 6개 통과. Phase 6-B 체크포인트 170개와 Phase 7 산출물 32개 해시 불변
+2,기존 162개 및 신규 회귀 통과,PASS,regression-results.json,170/170 (기존 162 + 신규 8). 제거·완화한 테스트 없음. 신규 테스트의 변이(mutant) 점검에서 오류 27건 검출
+3,A의 gene 색인 비용 누락 범위 확인,PASS,missing-cost-inventory.csv; evidence-audit.md 2절,A에만 누락 5건과 공통 누락 1건. 코드 위치를 줄 번호로 기록
+4,A의 drain 및 정렬 비용 누락 범위 확인,PASS,missing-cost-inventory.csv (M09); drain-contract.md,sorted(row)가 비용 없는 추상 연산이었음. C와 B의 정렬은 이미 계상
+5,기존 비용과 신규 비용의 중복 계상 방지,PASS,baseline-cost-comparison.csv; functional-validation.csv,36조건에서 DRAM·H2D·D2H와 해시가 참조 Phase 5 A와 일치. 이벤트·cache 해시는 30조건에서 비교 (6조건은 Phase 4 보존 기록이라 해당 필드 없음)
+6,실제 유한 색인 및 drain 구조 명세,PASS,selected-index-contract.md; drain-contract.md; index-alternatives.md,필드·폭·크기·한도·spill 규칙·비용 규칙 명시
+7,신규 구조의 실제 기능 실행,PASS,functional-validation.csv; bounded_cell_index.py,색인이 곱·포화 누적·overflow를 수행하고 drain 결과로 출력 행이 만들어짐. 참조 dict와 모든 cell에서 비교. 입력·cache·출력 장부는 참조 커널이 계산
+8,독립 oracle과 전체 결과 bit-exact,PASS,functional-validation.csv; reproducibility.json,36/36 indptr·indices·값·overflow 일치. Phase 2-B 독립 기준 해시와도 일치. 대표 3조건 재실행 일치
+9,총 64 KiB 예약 및 영역별 live 검증,PASS,memory-partition.csv; functional-validation.csv,고정 구조 포함 peak 최대 53952 B (<=65536). live 최대 47020 B. 영역별 한도 검사 통과
+10,Lookup 삽입 초기화 및 정렬 비용 계상,PASS,corrected-cost-ledger.csv; lookup-operation-counts.csv; drain-operation-counts.csv,탐사 읽기·entry 쓰기·bitmap RMW·스캔 word·정리 쓰기·사전 검사·flush를 분리 계상
+11,Spill/fallback의 정확성과 비용 검증,PARTIAL,test_bounded_cell.py; lookup-operation-counts.csv,강제 용량 fixture에서 정확성과 flush 비용 카운터 검증. 개발군과 보류군 실제 데이터에서는 spill 0건이라 실데이터 비용은 없음
+12,전체 개발군 비교,PASS,functional-validation.csv; baseline-cost-comparison.csv,4패치 x 9조건 = 36조건 전부 완료
+13,B/C와의 공정한 비용 경계 확보,PARTIAL,bc-index-sensitivity.csv; corrected-pareto-comparison.csv,B/C 대안(소형 해시 색인)은 구현하지 않고 하한 민감도만 제시. 그 하한은 A의 SRAM보다 낮아 SRAM 지배는 B/C 구현 한정
+14,신규 비용을 반영한 조건부 성능 및 민감도,PASS,system-sensitivity.csv; system-ranks.csv; break-even.csv; host-envelope-dev.csv,sealed 8개 시나리오와 색인 연산 배율(1~0.0156)과 손익분기. 장치 율은 가정
+15,기존 보류군의 사후 분석 가능 범위 확인,PASS,heldout-posthoc-analysis.md; heldout-corrected-pareto.csv; heldout-posthoc-estimate.csv,정확·가정·도출 불가를 구분. 보류 kernel 실행 없음
+16,Whole-row LRU hit rate 근거 검증,PASS,cache-hit-audit.csv; cache-ablation.csv,정의·분모·개발군/보류군 값·캐시 제거 측정. EXP-012/013의 B3 순서 효과와 분리 불가한 부분은 명시
+17,기존 선정 결론의 강건성 또는 미확정 사유 정리,PASS,selection-limitations.md; updated-design-recommendation.md,A 유지 (G1-G4 통과)와 SRAM 지배의 비강건성을 함께 정리
+18,대표 결정적 재실행,PASS,reproducibility.json,대표 3조건(F18/F23 B0/C3 5B/8B 포함)을 별도 프로세스로 재실행. 출력·packet·cache·색인 장부·분할·이벤트 일치
+19,C4 및 물리 FPGA 한계 보존,PASS,summary.md; selection-limitations.md,C4 BLOCKED 유지. clock/II/자원/포트/전력 주장 없음
+20,Phase 8 착수에 필요한 구체적인 인수인계,PASS,handoff.md,팀 결정 항목과 재현 명령

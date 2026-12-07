@@ -1,0 +1,118 @@
+{
+  "patch": "patch_3_2",
+  "selection": {
+    "first_nonempty": 0,
+    "first_shared_and_exact_unity": 1,
+    "first_f23_zero": 575,
+    "largest_contribution_count": 5324
+  },
+  "contributions_by_cell": {
+    "0": 1479,
+    "1": 306,
+    "575": 899,
+    "5324": 2369
+  },
+  "cells_by_fraction": {
+    "16": {
+      "0": {
+        "zero": 0,
+        "exact_unity": 1479,
+        "rounded_unity": 0,
+        "keys": 1196,
+        "zero_keys": 0
+      },
+      "1": {
+        "zero": 0,
+        "exact_unity": 214,
+        "rounded_unity": 0,
+        "keys": 282,
+        "zero_keys": 0
+      },
+      "575": {
+        "zero": 72,
+        "exact_unity": 710,
+        "rounded_unity": 0,
+        "keys": 789,
+        "zero_keys": 56
+      },
+      "5324": {
+        "zero": 0,
+        "exact_unity": 2369,
+        "rounded_unity": 0,
+        "keys": 1803,
+        "zero_keys": 0
+      }
+    },
+    "18": {
+      "0": {
+        "zero": 0,
+        "exact_unity": 1479,
+        "rounded_unity": 0,
+        "keys": 1196,
+        "zero_keys": 0
+      },
+      "1": {
+        "zero": 0,
+        "exact_unity": 214,
+        "rounded_unity": 0,
+        "keys": 282,
+        "zero_keys": 0
+      },
+      "575": {
+        "zero": 72,
+        "exact_unity": 710,
+        "rounded_unity": 0,
+        "keys": 789,
+        "zero_keys": 56
+      },
+      "5324": {
+        "zero": 0,
+        "exact_unity": 2369,
+        "rounded_unity": 0,
+        "keys": 1803,
+        "zero_keys": 0
+      }
+    },
+    "23": {
+      "0": {
+        "zero": 0,
+        "exact_unity": 1479,
+        "rounded_unity": 0,
+        "keys": 1196,
+        "zero_keys": 0
+      },
+      "1": {
+        "zero": 0,
+        "exact_unity": 214,
+        "rounded_unity": 0,
+        "keys": 282,
+        "zero_keys": 0
+      },
+      "575": {
+        "zero": 72,
+        "exact_unity": 710,
+        "rounded_unity": 0,
+        "keys": 789,
+        "zero_keys": 56
+      },
+      "5324": {
+        "zero": 0,
+        "exact_unity": 2369,
+        "rounded_unity": 0,
+        "keys": 1803,
+        "zero_keys": 0
+      }
+    }
+  },
+  "input_sha256": {
+    "bins": "6417dcb3d9cd4effde1215a618f06d2f6225c307ef3077dc0904b4e1b681e273",
+    "cells": "b63eb18d9485e97ea4f52c3d8ad25b5f16c6e861001cba8075ea1487ffc5bfe9",
+    "reference": "19d30d38df23b34e6be7cca87680aa7b12a2f282a6fa747cd9decd6df23abf18",
+    "lookup": "2829f51548fe452e9a48483f7119f3655e3356cbcdaa00c3e3a08e4eeaed230c",
+    "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+  },
+  "legacy_cross_check": {
+    "18": "PASS",
+    "23": "PASS"
+  }
+}

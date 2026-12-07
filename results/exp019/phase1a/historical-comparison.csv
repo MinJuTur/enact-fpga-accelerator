@@ -1,0 +1,16 @@
+patch,condition,metric,reported,measured,delta,status,scope
+patch_3_2,G1-D1,reference_cells,11840,11840,0,일치,ENACT lookup rows
+patch_3_2,G1-D1,count_max,236,236,0,일치,G1-D1 input
+patch_3_2,G1-D1,unit_upper_bound,1218,1218,0,일치,Integer W@X with all retained edge weights set to one
+patch_3_2,G1-D1,x_nnz,6791791,6791791,0,일치,"Full X, all patch bins and 18085 feature ordinals"
+patch_3_2,G1-D1,edges,169733,169733,0,일치,G1-D1 input
+patch_3_2,G1-D1,contributions_all,4402740,4402740,0,일치,All retained edges; includes q=0 records
+patch_3_2,G1-D1,keys_all,3837945,3837945,0,일치,"All touched keys, including zero-only quantized keys"
+patch_3_2,G1-D1,f16_zero_edges,126,126,0,일치,All q=0 edges; audit assumes ties to even
+patch_3_2,G1-D1,f16_zero_keys,3232,3232,0,일치,Keys whose F16 integer sum is zero
+patch_1_4,G1-D1,contributions_all,3182467,3182467,0,일치,All retained edges; includes q=0 records
+patch_1_4,G1-D1,keys_all,2772511,2772511,0,일치,"All touched keys, including zero-only quantized keys"
+patch_1_4,G1-D1,count_max,439,439,0,일치,G1-D1 input
+patch_1_4,G1-D1,unit_upper_bound,2024,2024,0,일치,Integer W@X with all retained edge weights set to one
+patch_1_1,G1-D1,contributions_all,10138418,10138418,0,일치,All retained edges; includes q=0 records
+patch_1_1,G1-D1,keys_all,8560904,8560904,0,일치,"All touched keys, including zero-only quantized keys"

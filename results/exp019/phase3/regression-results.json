@@ -1,0 +1,14 @@
+{
+  "previous_tests": 135,
+  "new_integration_tests": 7,
+  "combined_passed": 142,
+  "combined_failed": 0,
+  "combined_test_seconds": 2.445,
+  "previous_evidence_rechecked": {"pe_conditions": 82, "precision_conditions": 714, "precision_replays": 14},
+  "spill_fixture": {
+    "partition_accumulator_bytes": 56,
+    "F18_4B": {"external_rows": 1, "write_bytes_including_descriptor": 68, "read_bytes": 40, "overflow_keys": 1},
+    "F23_5B": {"external_rows": 1, "write_bytes_including_descriptor": 81, "read_bytes": 50, "overflow_keys": 1},
+    "F23_8B": {"external_rows": 1, "write_bytes_including_descriptor": 120, "read_bytes": 80, "overflow_keys": 1}
+  }
+}

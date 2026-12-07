@@ -1,0 +1,7 @@
+region,scope,covered,remaining
+external A state,synthetic all widths,model init/copy/RMW/drain offsets,real development dense path not traced
+B/C key spill,forced fixture and C patch_5_5 F23,"point request order, raw payload, read/clear","allocator base, banks and bursts unknown"
+C row fallback,forced fixture and patch_5_5 F23 5B/8B,"init, individual copy/write, full scan",16 B metadata physical address unknown
+B key stream,fixtures and patch_3_5 F23/5B,"record offsets 64+n*stride, header, DMA logical span",actual issued bursts unknown
+SRAM lookup and slots,B/C observed operations,directional logical counters and install/victim operations,"bank/port allocation, conflict and A full SRAM trace unknown"
+X and map,Phase 5 retained,existing EXP-014 packet offsets and scoped estimates,no combined whole-kernel DRAM or SRAM metric

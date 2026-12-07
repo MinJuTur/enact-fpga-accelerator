@@ -1,0 +1,21 @@
+phase,criterion,item,original_status,original_reason,followup_phase,new_evidence,resolved_scope,remaining_limit,status_now
+Phase 1-A,5,역사적 보고값 재현 범위,PASS,요약값 15/15 일치. 역사적 원본 stream 비트 동일성은 미확인,-,-,-,원본 stream·정렬 지문 미확보,PASS (기존 판정 유지)
+Phase 2-A,-,무작위 순서 역사적 비교,기록 (판정표 없음),역사적 seed와 RNG 미확보. 독립 seed 1901 결과는 보고값과 다름,-,-,-,역사적 무작위 결과 비트 재현 불가,기록 유지
+Phase 2-B,C4,독립 C4 응용 정확성,BLOCKED,역사적 마커 그룹·점수식·동점 규칙 미확보,없음,-,-,C4 필수 응용의 정밀도 적격성 미확정,BLOCKED
+Phase 5,13,비용 검산,PARTIAL,SRAM 포트별 trace와 dense 상태 물리 주소 열 미확보,Phase 6-A,fixture와 개발 3조건의 주소 기반 검산,scoped fixture와 개발 조건의 offset·순서,전체 장치 주소와 SRAM 포트 trace,PARTIAL (기존 판정 유지)
+Phase 6-A,4,주소 기반 물리 검산,PARTIAL,전체 장치 주소와 SRAM 포트 trace 미해결,없음 (Phase 6-B C12 UNVERIFIED),-,-,물리 포트·banking·burst·RAW·II·clock,PARTIAL
+Phase 6-B,C11,독립 C4,BLOCKED,역사적 채점 규약 없음,없음,-,-,Phase 2-B C4와 같음,BLOCKED
+Phase 6-B,C12,물리 메모리 접근·포트·banking·RAW·II·clock,UNVERIFIED,모델 값은 nominal,없음,-,-,HLS/RTL 필요,UNVERIFIED
+Phase 6-B,C13,선택적 CPU 병렬 계측,NOT_SCHEDULED,봉인 규약상 계획하지 않음,없음,-,-,수행하지 않음,NOT_SCHEDULED
+Phase 6-B,C14,실제 FPGA 실행·합성,NOT_PERFORMED,HLS·합성·장치 측정 없음,없음,-,-,후속 연구,NOT_PERFORMED
+Phase 6-B (Phase 7 감사),23,개발군과 보류군 비교·가설 검증,PARTIAL,패치 수가 다른 합계 비교뿐. 'B/C 이득 재현 실패' 서술 근거 부족,Phase 7,development-heldout-normalized.csv; evidence-audit.md 4절,F18/B0/M0 기여당 정규화 비교와 서술 정정 (R02 R03),다른 정밀도·형식의 B/C는 개발군에 짝 구현이 없음,PARTIAL (기존 판정 유지)
+Phase 6-B (Phase 7 감사),26,선정 근거와 미해결 사항,PARTIAL,Pareto 상세·Host 구간·정규화 비교 부족,Phase 7,pareto-pairs.csv; host-interval-overlap.csv; interface-selection.md,선정 근거 표와 구간 분석,A 색인·정렬 비용은 Phase 7 #6으로 이월,PARTIAL (기존 판정 유지)
+Phase 7,6,인터페이스 선정 근거,PARTIAL,A의 색인·정렬 하드웨어 비용 미계상,Phase 7-A; Phase 8-A,"P7A missing-cost-inventory.csv, 개발 36조건; P8A 보류 54조건, corrected-pareto-comparison.csv",A 쪽 비용 계상 (개발·보류)과 보류군 기능 확인 (사후),B/C compact index 미구현. 독립 검증 없음. 시간 우위는 Host 비용 구조에 의존,PARTIAL (삭제하지 않음)
+Phase 7-A,11,spill/fallback 정확성과 비용,PARTIAL,실제 데이터 spill 0. 단위 fixture만,Phase 8-A,forced-fixtures.csv (운영 분할·18085열·5구성); 보류 54조건 spill 0,운영 분할에서 3072 경계·flush 비용·sticky overflow 확인,실데이터 spill 비용 측정값 없음,PARTIAL
+Phase 7-A,13,B/C와의 공정한 비용 경계,PARTIAL,B/C 소형 해시 색인 미구현. 하한 30.8–37.1 KB < A,Phase 8-A (변경 없음),-,-,B/C compact index 미구현 (Phase 8-B 범위 결정 1),PARTIAL
+Phase 8-A,13,용량 경계와 fallback,PARTIAL,실데이터 spill 미발생,Phase 8-B (재검토만),forced-fixtures.csv 재확인,-,실데이터 spill 비용 없음,PARTIAL
+Phase 8-A,17,Pareto와 강건성,PARTIAL,SRAM 지배는 평가한 B/C 구현 한정,Phase 8-B (재검토만),-,-,B/C compact index 미구현,PARTIAL
+Phase 8-A,8,누락·중복·잔류·I11 overflow,PASS,-,Phase 8-B 재검토,"phase8a.py run_condition 검사: 발행 기여 수 = active 기여, 출력 수 = 출력 index 수, D2H 길이 = payload, 잔류 상태 합 0, overflow 0, insert 수 = 출력 entry 수, 모든 cell drain = 참조 행, 모든 cell 후 assert_empty (stale 검사), CSR bit-exact",근거 충분,sticky overflow 경로는 fixture에서만 실행,PASS 확인
+Phase 8-A,18,대표 결정적 재실행,PASS,-,Phase 8-B 재검토,"reproducibility.json: 실제 데이터 4조건을 별도 프로세스·별도 폴더로 재실행. 비교 14필드(CSR 해시, packet, cache, output, d 장부, index 장부, apply/drain 탐사 히스토그램, partition, events, 고정 구조 peak, live peak, spill, region peak)와 고정 Host timeline 해시 일치. 대상은 protocol.json replay_cases에 실행 전 고정",근거 충분,선정 이유(F18/B0 최대 행 patch_2_1; F23/C3/5B; F23/B0/8B; F18/C3)는 목록으로만 고정되고 선정 규칙 문장은 프로토콜에 없음. fixture 5구성 재실행은 같은 프로세스 2회로 실제 데이터 재실행과 별개,PASS 확인 (주석 추가)
+Phase 8-A,2,회귀,PASS,-,Phase 8-B,regression-results.json 173/173 재실행,-,-,PASS 확인
+Phase 8-A,(요약 서술),probe lookup 수,-,pooled 63.6 M (F18) / 127.3 M (F23)를 lookup 수로 서술,Phase 8-B,integrity-audit.json probe_stream_identity,같은 스트림의 반복 집계임을 확인 (R09),고유 lookup은 F18 21213199 / F23 21220017. 분포 통계는 불변,정정 기록

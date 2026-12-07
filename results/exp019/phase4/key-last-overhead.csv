@@ -1,0 +1,25 @@
+case,scope,policy,fraction,format,memory,width,active,keys,prepare_ns,host_live_array_bytes,metadata_bytes,validation
+full-B-F18-B0-M0-4B,full,B,18,B0,M0,4,4401076,3836572,968241600,151658365,550199,independent decoded coordinates and stable last positions
+full-B-F18-C3-M1-4B,full,B,18,C3,M1,4,4401076,3836572,918679300,151658365,550199,independent decoded coordinates and stable last positions
+full-B-F23-B0-M0-5B,full,B,23,B0,M0,5,4402481,3837729,951156700,151706422,550375,independent decoded coordinates and stable last positions
+full-B-F23-B0-M0-8B,full,B,23,B0,M0,8,4402481,3837729,970111700,151706422,550375,independent decoded coordinates and stable last positions
+full-B-F23-C3-M1-5B,full,B,23,C3,M1,5,4402481,3837729,325172100,151706422,550375,independent decoded coordinates and stable last positions
+full-B-F23-C3-M1-8B,full,B,23,C3,M1,8,4402481,3837729,321364800,151706422,550375,independent decoded coordinates and stable last positions
+full-C-F18-B0-M0-4B,full,C,18,B0,M0,4,4401076,3836572,386132700,151658365,550199,independent decoded coordinates and stable last positions
+full-C-F18-C3-M1-4B,full,C,18,C3,M1,4,4401076,3836572,349137800,151658365,550199,independent decoded coordinates and stable last positions
+full-C-F23-B0-M0-5B,full,C,23,B0,M0,5,4402481,3837729,421735100,151706422,550375,independent decoded coordinates and stable last positions
+full-C-F23-B0-M0-8B,full,C,23,B0,M0,8,4402481,3837729,318110500,151706422,550375,independent decoded coordinates and stable last positions
+full-C-F23-C3-M1-5B,full,C,23,C3,M1,5,4402481,3837729,352365300,151706422,550375,independent decoded coordinates and stable last positions
+full-C-F23-C3-M1-8B,full,C,23,C3,M1,8,4402481,3837729,351936300,151706422,550375,independent decoded coordinates and stable last positions
+smoke-B-F18-B0-M0-4B,smoke,B,18,B0,M0,4,4981,4014,1700500,312680,687,independent decoded coordinates and stable last positions
+smoke-B-F18-C3-M1-4B,smoke,B,18,C3,M1,4,4981,4014,1582500,312680,687,independent decoded coordinates and stable last positions
+smoke-B-F23-B0-M0-5B,smoke,B,23,B0,M0,5,4981,4014,1811800,312680,687,independent decoded coordinates and stable last positions
+smoke-B-F23-B0-M0-8B,smoke,B,23,B0,M0,8,4981,4014,1975100,312680,687,independent decoded coordinates and stable last positions
+smoke-B-F23-C3-M1-5B,smoke,B,23,C3,M1,5,4981,4014,1404700,312680,687,independent decoded coordinates and stable last positions
+smoke-B-F23-C3-M1-8B,smoke,B,23,C3,M1,8,4981,4014,1114900,312680,687,independent decoded coordinates and stable last positions
+smoke-C-F18-B0-M0-4B,smoke,C,18,B0,M0,4,4981,4014,1826000,312680,687,independent decoded coordinates and stable last positions
+smoke-C-F18-C3-M1-4B,smoke,C,18,C3,M1,4,4981,4014,1796400,312680,687,independent decoded coordinates and stable last positions
+smoke-C-F23-B0-M0-5B,smoke,C,23,B0,M0,5,4981,4014,1147100,312680,687,independent decoded coordinates and stable last positions
+smoke-C-F23-B0-M0-8B,smoke,C,23,B0,M0,8,4981,4014,1178000,312680,687,independent decoded coordinates and stable last positions
+smoke-C-F23-C3-M1-5B,smoke,C,23,C3,M1,5,4981,4014,1094800,312680,687,independent decoded coordinates and stable last positions
+smoke-C-F23-C3-M1-8B,smoke,C,23,C3,M1,8,4981,4014,1125100,312680,687,independent decoded coordinates and stable last positions

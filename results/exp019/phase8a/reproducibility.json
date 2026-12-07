@@ -1,0 +1,70 @@
+{
+ "phase8a": [
+  {
+   "case_id": "patch_2_1-A-F18-B0-M0-4B",
+   "status": "PASS",
+   "differing": [],
+   "fixed_host_timeline_equal": true,
+   "output_sha256": "e04865366c0c8756b932186fcbb08b5a4d4f5ec8662561df2651aa24f9991772",
+   "index_ledger_sha256": "6d3209449b7f842c92e412a89a06506a0b60981a3a6b288f30af9237166cb23f",
+   "wall_s_main": 115.9,
+   "wall_s_replay": 83.9
+  },
+  {
+   "case_id": "patch_1_5-A-F23-C3-M1-5B",
+   "status": "PASS",
+   "differing": [],
+   "fixed_host_timeline_equal": true,
+   "output_sha256": "ef8662a50fb25bc06d4a9dd767e386ca676ffccf728e589c2fb9e09594233a7a",
+   "index_ledger_sha256": "409e7943a7712aebae1e2e01962dcf377b7eda40fb26be9537b0bb88cd1870e9",
+   "wall_s_main": 10.3,
+   "wall_s_replay": 8.6
+  },
+  {
+   "case_id": "patch_6_3-A-F23-B0-M0-8B",
+   "status": "PASS",
+   "differing": [],
+   "fixed_host_timeline_equal": true,
+   "output_sha256": "0b9843492a766717f6d53efdef913aa400d2f657c177dcd7e1b5d33beeb435e7",
+   "index_ledger_sha256": "ced7cd7e7e6edb61532d4cf2462c38902092be39b2e866a37439b02a48a4c8f7",
+   "wall_s_main": 27.7,
+   "wall_s_replay": 21.6
+  },
+  {
+   "case_id": "patch_5_1-A-F18-C3-M1-4B",
+   "status": "PASS",
+   "differing": [],
+   "fixed_host_timeline_equal": true,
+   "output_sha256": "082ea82c5ca1a36cda8e36b5b07a040a508357f05d9053923969e9421803e91a",
+   "index_ledger_sha256": "45e9ab097cdf5ec5f7d4c8573049e28cb1a02ab772dd3d2b0a505e9d919a11eb",
+   "wall_s_main": 117.3,
+   "wall_s_replay": 114.8
+  }
+ ],
+ "phase7a": [
+  {
+   "patch": "patch_3_2",
+   "case": "bounded-A-F18-B0-M0-4B",
+   "status": "PASS",
+   "differing": [],
+   "output_sha256": "c7dc03944e63d017ccdc6e19aed96b2aa111a86698c7b53f595ba24966a389cf",
+   "index_ledger_sha256": "585340a39eddde5810bf71a73fadd0973b9b0fb13bc1773715e460aa14cf18bd"
+  },
+  {
+   "patch": "patch_3_5",
+   "case": "bounded-A-F23-C3-M1-5B",
+   "status": "PASS",
+   "differing": [],
+   "output_sha256": "af87b1748c4baf2f526fd07fce465257b02086e3c8908a6fe895d0940f2ec427",
+   "index_ledger_sha256": "14d486bb8088ed1c3d732121f7c407fd6c140b0881efb9f6b4b95b8cd6ed4c98"
+  },
+  {
+   "patch": "patch_5_5",
+   "case": "bounded-A-F23-B0-M0-8B",
+   "status": "PASS",
+   "differing": [],
+   "output_sha256": "2f744cbbc214356065fbaa888f77e4d975a17882a010e6094e93a39bbb5ddd26",
+   "index_ledger_sha256": "9461cd363c7d5151d281ad73dbb7e4313dc736c39ea0c1c0d69ae973e3dd9830"
+  }
+ ]
+}

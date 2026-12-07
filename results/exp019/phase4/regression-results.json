@@ -1,0 +1,6 @@
+{
+  "previous": {"passed": 142, "failed": 0, "seconds": 5.927},
+  "new_tests": {"count": 8, "includes": ["I6 spill", "failed handoff", "exact row fill"]},
+  "combined": {"passed": 150, "failed": 0, "seconds": 8.313},
+  "previous_phase3_evidence": {"full": 7, "representatives": 3}
+}

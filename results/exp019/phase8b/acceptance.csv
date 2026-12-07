@@ -1,0 +1,21 @@
+criterion,item,status,evidence,note
+1,기존 봉인 소스 및 원시 결과 무결성 확인,PASS,integrity-audit.json; reproducibility-audit.md 1절,"프로토콜·소스 manifest·Phase 5·PE 참고 전체 SHA-256 일치. 봉인 소스 118, artifact 6, 보류 입력 6패치 재해시, 개발 입력 4패치 파일 지문, Phase 6-B 체크포인트 170, Phase 7 32, Phase 7-A 37 (프로토콜 전체 SHA 포함), Phase 8-A 28 산출물과 원시 54·재실행 4. Git staged 없음"
+2,기존 173개 회귀 테스트 통과,PASS,regression-results.json,37 모듈 173 tests OK. 이번 단계에서 추가한 테스트 없음
+3,전체 실험 이력 및 재사용 범위 정리,PASS,experiment-history.csv; figures/fig14-experiment-scope.svg; integrity-audit.json scope_counts,"고유 패치(정밀도 42, 아키텍처 10), 정밀도·아키텍처 조건 수, 신규·재사용, 별도 프로세스 재실행, 합성 fixture를 분리. 조건 수를 합산하지 않음. 행 수는 공개 표에서 재계수"
+4,각 단계의 원래 판정 및 후속 보완 근거 추적,PASS,acceptance-traceability.csv,"원래 판정을 바꾸지 않고 후속 근거·해소 범위·남은 제한을 별도 열로 기록. Phase 8-A #8과 #18은 실제 근거를 재검토해 PASS 확인 (#18의 선정 규칙 문장 부재는 주석)"
+5,기존 수치 및 집계 범위 정정 이력 보존,PASS,correction-history.md,R01~R13. 기존 문서 수정 없음. 이번 단계 신규 정정 R09 (probe pooled 수의 반복 집계)
+6,최종 유한 색인 A 아키텍처 명세 완성,PASS,final-architecture-spec.md; figures/fig01~fig03,"해시 함수, 선형 탐사, EMPTY 표현, 필드 폭, 초기화, lookup·삽입, drain, spill, overflow, 출력 인계를 코드 기준으로 기술하고 [V]/[C]/[M]/[H] 표시"
+7,최종 메모리 및 저장폭 계약 검산,PASS,final-architecture-spec.md 6절; phase8a/packed-aligned-capacity.csv,"62/67 bit, 31,744/34,304 B packed, 32,768/36,864 B aligned, bitmap 2,264 B, 고정 색인 34,040/36,600 B를 산식으로 재계산. 고정 예약·live·고정 구조 포함 peak를 분리"
+8,전체 42패치 정밀도 결과 및 C4 상태 보존,PASS,final-precision-comparison.csv; final-research-report.md 11절,"C1~C3 정의·임계값, F18 최소, F18/F23 42/42, FP32, 역사적 C4(F18 38/42, F23 42/42)와 독립 C4 BLOCKED 분리"
+9,최종 A/B/C 비교 및 비용 근거 검산,PASS,final-candidate-comparison.csv; figures/fig06~fig08,"16행 (4구성 x 유한 A, 기존 A, B, C). 절감률을 실제 바이트로 재계산 (F18/B0: DRAM B 대비 18.77%, C 대비 78.34%)"
+10,조건부 성능 모델 및 물리 구현 한계 명시,PASS,final-research-report.md 12절; final-architecture-spec.md 8절; research-limitations.md,"Host 재사용 근거, nominal 가정, 1 ns 대리 비용 정의, lookup 4배 민감도, 병목과 이용률, 모델 한계 기술"
+11,A의 최종 연구 범위 내 권고 근거 정리,PASS,final-design-decision.md,선정 규칙 순서별 근거와 이 결정이 의존하는 조건. Phase 7 #6 PARTIAL 유지
+12,CPU 대비 성능 주장의 적절한 제한,PASS,final-research-report.md 12절; correction-history.md R10; figures/fig13,"CPU 실측, Host 실측, 기능 모델 실행 시간, 조건부 장치 시간, makespan을 구분. 가속 배수와 에너지 주장 없음. 선택적 CPU 병렬은 not scheduled"
+13,장민주 및 김예지 기여의 정확한 정리,PARTIAL,contributions.md; joint-research-document-draft.md,"저장소 근거로 정리했으나 김예지 기여는 비공개 보고서 기반 참고 명세와 독립 재구현으로만 확인했고, 두 연구자의 검토와 팀 공식 승인 기록이 없음"
+14,최종 주장과 근거 추적표 작성,PASS,final-claims-and-evidence.csv,"21개 주장. 비교 기준, 데이터 범위, 근거 파일, 가정, 상태, 허용·금지 표현, 남은 한계"
+15,최종 연구 보고서 및 요약 완성,PASS,final-research-report.md; executive-summary-ko.md; abstract-en.md; summary.md,19절 보고서와 요약. 기각된 가설·비용 누락·정정·미해결 포함
+16,최종 그림 및 표의 정확성 확인,PASS,figures/; phase8b_report.py,"14개 SVG를 CSV에서 생성하고 Edge headless로 렌더링해 축·단위·범례·겹침 확인. 탐사 분포는 실행 히스토그램이며 측정·모델·민감도를 그림마다 표시"
+17,실제 재현 명령과 검증 범위 정리,PASS,reproducibility-guide.md; reproducibility-audit.md,"19개 CLI를 --help로 확인. 재현 수준 L1~L3 정의. 원본 없는 복사본에서 151 tests 통과, 3 모듈의 필요 파일 명시. 깨끗한 새 환경 검증은 아님"
+18,공개 가능 파일 및 제외 파일 감사,PASS,public-file-inventory.csv; excluded-file-inventory.csv,"개인 경로·데이터 폴더명·토큰 형식·비공개 명세 원문 줄 검사. 95.7 MB 파생 파일 1건 제외 권고, environment.json 2건 확인 권고"
+19,후속 하드웨어 검증 계획 정리,PASS,hardware-validation-roadmap.md,18개 항목에 현재 근거·남은 질문·다음 검증 방법과 권장 순서
+20,Phase 9 인수인계 완료,PASS,handoff.md; github-readme-draft.md; experiment-record-draft.md,"GitHub 파일 목록·제외 목록·크기·민감 정보·README 초안·커밋 범위와 메시지, 공동 기록 초안. Git 작업과 Google 문서 수정은 하지 않음"

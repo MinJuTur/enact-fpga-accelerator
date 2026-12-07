@@ -1,0 +1,156 @@
+{
+  "patch_3_2": {
+    "files": {
+      "bins": "6417dcb3d9cd4effde1215a618f06d2f6225c307ef3077dc0904b4e1b681e273",
+      "cells": "b63eb18d9485e97ea4f52c3d8ad25b5f16c6e861001cba8075ea1487ffc5bfe9",
+      "reference": "19d30d38df23b34e6be7cca87680aa7b12a2f282a6fa747cd9decd6df23abf18",
+      "lookup": "2829f51548fe452e9a48483f7119f3655e3356cbcdaa00c3e3a08e4eeaed230c",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+    },
+    "ordinals": {
+      "bins": "29c10205f4949c70770f949da159165ffdb55a8c059addc8aeb2fa056a437b57",
+      "cells": "ece0f5399756e4e122593f150713383face0eb15e9c45b0ea41f418feb778b0d",
+      "feature_ordinal_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678",
+      "reference_ordinals": "86f35eabba4db30cfd0827f53faa52d0894b726e3d5b7b7e1043b09f048fea18",
+      "barcode_h5_positions": "492f5cfae5528b7967a492f246a8d1de89bf7c85d3257e6416adf3a2be969936"
+    },
+    "x": {
+      "shape": "d3be29d8f1af591f1db1ec45d500b06d328b23c77f2bd1917c3b82b50596e281",
+      "indptr": "848bf697724e7ce4274f0e64f6daa1753885e6efb586c8440db1329bdd166aae",
+      "indices": "7be00e53a8c2edc1e8fbb1e73d898632312c993138112dd9ebcffbc59ace0d75",
+      "data": "0cfb50cf826908eafc6934dc7d39c8db1a70e4dcf5b5ffe37d1f353064a9700e"
+    },
+    "edge_sha256": "b0f7e3a39869b92671ff8a6157ab69087eacaf2698e5ad034771a11688aa0d69",
+    "weight_sha256": "c3f181e3db3e9061fb5a535e414efd602def986740be013889a9a55a12507151",
+    "geometry": "G1-D1",
+    "contributions": 4402740,
+    "keys": 3837945,
+    "cells": 11840,
+    "count_max": 236,
+    "unit_bound": 1218,
+    "fractions": {
+      "18": {
+        "zero_contributions": 1664,
+        "positive_keys": 3836572,
+        "zero_keys": 1373,
+        "exact_unity_edges": 136398,
+        "rounded_unity_edges": 0,
+        "exact_unity_contributions": 3496897,
+        "rounded_unity_contributions": 0,
+        "stream_sha256": "7931ce940f75955073da7bb086b9ae31beb2d1cd2de812a85c843817e1c02c00",
+        "effective_sha256": "b67a7c3c61f539c6f664ea8ea43ad3e0ca85ea9210d6e7d060afd9a6ea9351e4"
+      },
+      "16": {
+        "zero_contributions": 4092,
+        "positive_keys": 3834713,
+        "zero_keys": 3232,
+        "exact_unity_edges": 136398,
+        "rounded_unity_edges": 1,
+        "exact_unity_contributions": 3496897,
+        "rounded_unity_contributions": 21,
+        "stream_sha256": "645ceb65770f258fc689978d823835c79400f3a23ebb52bc8444b0e2bd17c495",
+        "effective_sha256": "2f9f69c3d24dd8a942013db4c2daf9cb6d1da4adae15102feb6e6ae3e061ba45"
+      },
+      "23": {
+        "zero_contributions": 259,
+        "positive_keys": 3837729,
+        "zero_keys": 216,
+        "exact_unity_edges": 136398,
+        "rounded_unity_edges": 0,
+        "exact_unity_contributions": 3496897,
+        "rounded_unity_contributions": 0,
+        "stream_sha256": "9b5b7e7e150a81f7c0e96ee5456abc7d85fcd679ee5256c768bd1bd4e058a7a4",
+        "effective_sha256": "de2b251f1f9252c5a4a0759ec23bc9b7118e1f0612a21ee7a11282e877e4b978"
+      }
+    },
+    "input_seconds": 29.516478699995787
+  },
+  "patch_1_4": {
+    "files": {
+      "bins": "4511124652acad0124d344e7f8082ff48b6018c63e56fa4ec18e5bf41e4ea90a",
+      "cells": "d246c3f386b04aac30e14b52a1aa2fe16fba5a11e6c6e06afdcfbc5cc7944d33",
+      "reference": "a7037804c118d155ad1808c76a12b67f2eaaf1e8d41a41304cbc0d33707150bd",
+      "lookup": "b7b3042eb2ea33f45c583034c6aaf5bb8b7e4aac2288026e3e60fba2d53013c8",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+    },
+    "ordinals": {
+      "bins": "a8208b20ae4201fc81a168d96810cf7c27fded06463dffd3d9aae6c8bb149f27",
+      "cells": "5900aeada1a095c2cfeeb4e8a59610439d9b7c4df6686c2682b86ef61fc91fb8",
+      "feature_ordinal_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678",
+      "reference_ordinals": "86f35eabba4db30cfd0827f53faa52d0894b726e3d5b7b7e1043b09f048fea18",
+      "barcode_h5_positions": "d8552c95a003b74d797c59d488693e229d986c122a6322e167e0ace7b761e1e4"
+    },
+    "x": {
+      "shape": "9b3233b54c419f4fe258e4379f14678e8c08c9b1c63c0fb951cedc80229105be",
+      "indptr": "0beaa14e50bb5b33bb1901974ee7ce543898c11bb3cc71bba7e36a6ca16dab0f",
+      "indices": "23b20eb0a3de45d92f6b120240463e985cf823c7b53272adc0fadc3f764378d4",
+      "data": "8eaecec7455f4d0e69b0330a490a1af710e7ed8a456f4e50946a769807fc77fb"
+    },
+    "edge_sha256": "3cf7a7a492839066d7664f9c31dae4f42bd82a8fe77ca91f5e6a969254037590",
+    "weight_sha256": "f1321f1a59f7dc92d9e1e312d8eb6a24270b5ecbccea52f6e58bc69b52e1c2a3",
+    "geometry": "G1-D1",
+    "contributions": 3182467,
+    "keys": 2772511,
+    "cells": 9235,
+    "count_max": 439,
+    "unit_bound": 2024,
+    "fractions": {
+      "18": {
+        "zero_contributions": 1030,
+        "positive_keys": 2771704,
+        "zero_keys": 807,
+        "exact_unity_edges": 93640,
+        "rounded_unity_edges": 0,
+        "exact_unity_contributions": 2445479,
+        "rounded_unity_contributions": 0,
+        "stream_sha256": "31bde88b60f0bcd436eef0249f5fe6fec97c10e3e46411560f57965e06d1ded8",
+        "effective_sha256": "6bca12245350ec20ba1431ed9a376631cd04c02f30a6886f90c0db62cf152d58"
+      }
+    },
+    "input_seconds": 27.494010000002163
+  },
+  "patch_1_1": {
+    "files": {
+      "bins": "19892645d7688e39f3006a544f095e70c05ba349c5c600cce7bedc3bdd6c778e",
+      "cells": "65609ef245a85386e86b34fb863165a7887f7d8f648a694321582d0464f770fe",
+      "reference": "0ba3875851ea03e956378cc0e8076f8c1014efbb0200f6218d556c314ba43cc5",
+      "lookup": "d405ab6a74a1b5c92baafc84464b95c6251c381a805cf024b61b372a2248b86d",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+    },
+    "ordinals": {
+      "bins": "69a196b6f439a568cb86c3942dece8ef14b1d9ae4bb6055b0020df7a3493742e",
+      "cells": "09f580e271d2a70b229de6ff50a983aef42080d3188a313a655fe2ffb504751a",
+      "feature_ordinal_id_name": "1e36fd0ac783c7fd1c5fb5b185d5a9b41d6315e4d17d67309d4ca6fde6c03678",
+      "reference_ordinals": "86f35eabba4db30cfd0827f53faa52d0894b726e3d5b7b7e1043b09f048fea18",
+      "barcode_h5_positions": "54dc05cec323f72c2fbb841b51984c3fd74dac2cf6931916f5912a9d51921174"
+    },
+    "x": {
+      "shape": "3784d48d4347eb99a6fd064d3517f8c1f7af9c2a3c44c7a02b96ddee4f82388f",
+      "indptr": "69e86af6088035a4e0b1b9ad4c09156ffdc648fcd99a15567b22afd533845ce0",
+      "indices": "3d2e14249309b89880b48a4fc1a987fa6bf6215c37b38f8710c260c4cfbb6084",
+      "data": "1d6393de47f7cecf9f49da217a4b4fb479c7da75e2d4621f8375485270326ed7"
+    },
+    "edge_sha256": "84e60dbf6ae8cd71bb28cfe479f84fc47530aa6593c69a86fb28b021443451c2",
+    "weight_sha256": "3ae9999142ddf4f37f5fc4b5a5bca27847207fc4806657bad54617d8c8de4420",
+    "geometry": "G1-D1",
+    "contributions": 10138418,
+    "keys": 8560904,
+    "cells": 12577,
+    "count_max": 152,
+    "unit_bound": 548,
+    "fractions": {
+      "18": {
+        "zero_contributions": 4475,
+        "positive_keys": 8557587,
+        "zero_keys": 3317,
+        "exact_unity_edges": 142854,
+        "rounded_unity_edges": 1,
+        "exact_unity_contributions": 7850150,
+        "rounded_unity_contributions": 69,
+        "stream_sha256": "4df17f71a1e103905972ca19f58acab54998df3dcc3379c67f755033580f2ce3",
+        "effective_sha256": "9e54503cfb4dde784c1823cc35b6ac88998d6a48e3e3e23e2ae321391a2e7e94"
+      }
+    },
+    "input_seconds": 36.2221212000004
+  }
+}

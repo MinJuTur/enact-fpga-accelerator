@@ -44,3 +44,8 @@
 # Two archived source snapshots include a terminal blank line in their raw SHA-256.
 /experiments/exp015/output_wire.py whitespace=trailing-space,space-before-tab,cr-at-eol,-blank-at-eof
 /experiments/exp015/validate.py whitespace=trailing-space,space-before-tab,cr-at-eol,-blank-at-eof
+
+# EXP-019 sealed sources, protocols and results are hashed over the exact working-tree bytes (mixed LF and CRLF).
+# Keep the committed blobs identical to those bytes so that checkouts reproduce the recorded SHA-256 values.
+/experiments/exp019/** -text
+/results/exp019/** -text

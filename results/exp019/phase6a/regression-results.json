@@ -1,0 +1,12 @@
+{
+  "python": "3.11.9",
+  "previous": {"passed": 154, "failed": 0, "seconds": 2.862},
+  "combined": {"passed": 158, "failed": 0, "seconds": 3.412},
+  "new": 4,
+  "runner": "python -B -m unittest -q with explicit experiment test modules",
+  "warnings": ["Existing anndata duplicate observation-name warnings"],
+  "forced_address_fixtures": 9,
+  "new_dev_variant_conditions": 16,
+  "new_dev_address_conditions": 3,
+  "new_holdout_architecture_executions": 0
+}

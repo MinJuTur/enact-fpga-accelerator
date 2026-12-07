@@ -1,0 +1,9 @@
+scenario,pcie_GBps,dram_GBps,lookup_rate_scale,F23_compute_rate_scale,row_rate_scale
+nominal,8,16,1,1,1
+pcie,4,16,1,1,1
+dram,8,8,1,1,1
+joint,4,8,1,1,1
+lookup_slow,8,16,0.25,1,1
+f23_slow,8,16,1,0.5,1
+row_slow,8,16,1,1,0.25
+joint_slow,4,8,0.25,0.5,0.25

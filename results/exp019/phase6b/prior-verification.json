@@ -1,0 +1,15 @@
+{
+  "phase5_counts": {
+    "executed": 102,
+    "retained Phase 4": 18
+  },
+  "phase5_replay": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+  ],
+  "phase6a_address_ledger_rows": 334,
+  "phase6a_variant_records": 28,
+  "sealed_prior_holdout_kernel_runs": 0
+}

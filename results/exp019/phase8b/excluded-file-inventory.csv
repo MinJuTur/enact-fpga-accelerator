@@ -1,0 +1,18 @@
+item,path,present,bytes,sha256_matches,git_ignored,reason,files
+private PE reference,references/exp019_yeji_pe_reference.md,True,16347,True,True,report-based private reference; .git/info/exclude; never publish or quote,
+raw checkpoints and scratch,results/tmp/exp019-phase1a,True,193142,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",10
+raw checkpoints and scratch,results/tmp/exp019-phase1b,True,167355,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",21
+raw checkpoints and scratch,results/tmp/exp019-phase2a,True,2129889,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",103
+raw checkpoints and scratch,results/tmp/exp019-phase2b,True,109027194,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",1004
+raw checkpoints and scratch,results/tmp/exp019-phase3,True,383430,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",19
+raw checkpoints and scratch,results/tmp/exp019-phase4,True,777898,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",44
+raw checkpoints and scratch,results/tmp/exp019-phase5,True,1179435,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",152
+raw checkpoints and scratch,results/tmp/exp019-phase6a,True,169755,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",20
+raw checkpoints and scratch,results/tmp/exp019-phase6b,True,5208512,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",337
+raw checkpoints and scratch,results/tmp/exp019-phase7,True,268417,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",11
+raw checkpoints and scratch,results/tmp/exp019-phase7a,True,262855,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",50
+raw checkpoints and scratch,results/tmp/exp019-phase8a,True,438503,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",63
+raw checkpoints and scratch,results/tmp/exp019-phase8b,True,23624821,,True,"raw per-condition checkpoints, Host JSON and scratch; local only (results/tmp in .gitignore)",1403
+"ENACT supporting files (H5, geometry, lookup, reference CSV)","<local data root, outside the repository>",,,,,raw input data; publicly downloadable is not the same as redistributable; pass by --data-root,
+virtual environments,C:/dev/venvs/... and .venv,,,,,local environment; .gitignore,
+team member code location,precision_pe,True,,,,team member area; not modified; only README present (not integrated code),1

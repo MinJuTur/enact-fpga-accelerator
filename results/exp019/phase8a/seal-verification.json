@@ -1,0 +1,44 @@
+{
+ "evaluation_protocol": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+ "source_manifest": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+ "phase5_protocol": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+ "pe_reference": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+ "phase7a_protocol_full_sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+ "phase7a_protocol_matches_phase7a_manifest": true,
+ "phase8a_protocol_sha256": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea",
+ "phase8a_protocol_equals_run_manifest": true,
+ "sealed_sources": 118,
+ "artifacts": 6,
+ "phase6b_checkpoints_checked": 170,
+ "phase6b_changed": [],
+ "phase7_outputs_checked": 32,
+ "phase7_changed": [],
+ "phase7a_outputs_checked": 37,
+ "phase7a_changed": [],
+ "phase7a_sources_unchanged": {
+  "bounded_cell_drain.py": true,
+  "bounded_cell_index.py": true,
+  "cell_cost_audit.py": true,
+  "phase7a.py": true,
+  "phase7a_cache_audit.py": true,
+  "phase7a_report.py": true,
+  "test_bounded_cell.py": true,
+  "phase7a_protocol.json": true
+ },
+ "run_inputs_equal_sealed": {
+  "patch_1_5": true,
+  "patch_2_2": true,
+  "patch_6_3": true,
+  "patch_2_1": true,
+  "patch_6_1": true,
+  "patch_5_1": true
+ },
+ "phase7a_gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS"
+ },
+ "phase7a_dev_conditions_pass": 36,
+ "phase7a_replays_pass": 3
+}

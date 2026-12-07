@@ -1,0 +1,92 @@
+{
+  "runs": {
+    "patch_3_2": {
+      "command": "python -B -m experiments.exp019.input_audit --data-root <local> --patch patch_3_2 --output <new-local-directory>",
+      "commit": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+      "branch": "main",
+      "tracked_changes": [],
+      "source_sha256": {
+        "input_audit": "32072a511e682b72114357b592ba511a06e310276167ddb73e63e024beaecce9"
+      },
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "pandas": "2.2.2",
+      "shapely": "2.0.5",
+      "geos": "3.11.4",
+      "h5py": "3.11.0",
+      "psutil": "7.2.2",
+      "threads": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "logical_cpu_count": 16,
+      "ram_bytes": 33898283008,
+      "seed": null,
+      "wall_seconds_including_h5_hash": 55.725799100000586,
+      "patch_audit_wall_seconds": 55.00962069999878,
+      "process_peak_working_set_bytes": 1550606336
+    },
+    "patch_1_4": {
+      "command": "python -B -m experiments.exp019.input_audit --data-root <local> --patch patch_1_4 --output <new-local-directory>",
+      "commit": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+      "branch": "main",
+      "tracked_changes": [],
+      "source_sha256": {
+        "input_audit": "32072a511e682b72114357b592ba511a06e310276167ddb73e63e024beaecce9"
+      },
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "pandas": "2.2.2",
+      "shapely": "2.0.5",
+      "geos": "3.11.4",
+      "h5py": "3.11.0",
+      "psutil": "7.2.2",
+      "threads": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "logical_cpu_count": 16,
+      "ram_bytes": 33898283008,
+      "seed": null,
+      "wall_seconds_including_h5_hash": 48.16596160000336,
+      "patch_audit_wall_seconds": 47.386691699997755,
+      "process_peak_working_set_bytes": 1505476608
+    },
+    "patch_1_1": {
+      "command": "python -B -m experiments.exp019.input_audit --data-root <local> --patch patch_1_1 --output <new-local-directory>",
+      "commit": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+      "branch": "main",
+      "tracked_changes": [],
+      "source_sha256": {
+        "input_audit": "32072a511e682b72114357b592ba511a06e310276167ddb73e63e024beaecce9"
+      },
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "pandas": "2.2.2",
+      "shapely": "2.0.5",
+      "geos": "3.11.4",
+      "h5py": "3.11.0",
+      "psutil": "7.2.2",
+      "threads": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "logical_cpu_count": 16,
+      "ram_bytes": 33898283008,
+      "seed": null,
+      "wall_seconds_including_h5_hash": 69.0304044000004,
+      "patch_audit_wall_seconds": 68.21503550000125,
+      "process_peak_working_set_bytes": 1724420096
+    }
+  },
+  "representative_replay": true
+}

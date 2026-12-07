@@ -1,0 +1,78 @@
+metric,reported,measured,status,note
+patches,42,42,MATCH,
+reference_cells,317101,317101,MATCH,
+h5_bins,8731400,8731400,MATCH,
+contributions,168144117,168144117,MATCH,
+count_max,439,439,MATCH,
+patches_count_over_255,9,9,MATCH,
+counts_over_255,32,32,MATCH,
+unit_bound,2024,2024,MATCH,
+ENACT_pass,42,42,MATCH,
+ENACT_max_abs,2.0e-11,2.0179413695586845e-11,ROUNDED_MATCH,"1,089 aligned features"
+F14_C2,24,24,MATCH,
+F14_C3,42,42,MATCH,
+F14_C4,32,,BLOCKED,Historical C4 scoring contract unavailable
+F14_C2_to_C4,22,,BLOCKED,Historical C4 scoring contract unavailable
+F14_C4_changed_cells,17,,BLOCKED,Historical C4 scoring contract unavailable
+F16_C2,37,37,MATCH,
+F16_C3,42,42,MATCH,
+F16_C4,34,,BLOCKED,Historical C4 scoring contract unavailable
+F16_C2_to_C4,30,,BLOCKED,Historical C4 scoring contract unavailable
+F16_C4_changed_cells,9,,BLOCKED,Historical C4 scoring contract unavailable
+F17_C2,39,39,MATCH,
+F17_C3,42,42,MATCH,
+F17_C4,37,,BLOCKED,Historical C4 scoring contract unavailable
+F17_C2_to_C4,34,,BLOCKED,Historical C4 scoring contract unavailable
+F17_C4_changed_cells,6,,BLOCKED,Historical C4 scoring contract unavailable
+F18_C2,42,42,MATCH,
+F18_C3,42,42,MATCH,
+F18_C4,38,,BLOCKED,Historical C4 scoring contract unavailable
+F18_C2_to_C4,38,,BLOCKED,Historical C4 scoring contract unavailable
+F18_C4_changed_cells,5,,BLOCKED,Historical C4 scoring contract unavailable
+F20_C2,42,42,MATCH,
+F20_C3,42,42,MATCH,
+F20_C4,40,,BLOCKED,Historical C4 scoring contract unavailable
+F20_C2_to_C4,40,,BLOCKED,Historical C4 scoring contract unavailable
+F20_C4_changed_cells,2,,BLOCKED,Historical C4 scoring contract unavailable
+F22_C2,42,42,MATCH,
+F22_C3,42,42,MATCH,
+F22_C4,41,,BLOCKED,Historical C4 scoring contract unavailable
+F22_C2_to_C4,41,,BLOCKED,Historical C4 scoring contract unavailable
+F22_C4_changed_cells,1,,BLOCKED,Historical C4 scoring contract unavailable
+F23_C2,42,42,MATCH,
+F23_C3,42,42,MATCH,
+F23_C4,42,,BLOCKED,Historical C4 scoring contract unavailable
+F23_C2_to_C4,42,,BLOCKED,Historical C4 scoring contract unavailable
+F23_C4_changed_cells,0,,BLOCKED,Historical C4 scoring contract unavailable
+c2_persistent_min_F,18,18,MATCH,
+c3_persistent_min_F,11,11,MATCH,
+c4_persistent_min_F,23,,BLOCKED,
+c1_to_c4_persistent_min_F,23,,BLOCKED,
+F16_C2_worst,6.4e-4,0.0006416432772046429,ROUNDED_MATCH,
+F16_C3_lost_max,2.6e-5,2.629208936130645e-05,ROUNDED_MATCH,
+F16_C2_failing_cells,5,5,MATCH,
+patch_3_2_F8_max_abs,0.489,0.48878980763367963,ROUNDED_MATCH,
+patch_3_2_F8_relative_l1,2.2e-4,0.00022113789369142012,ROUNDED_MATCH,
+patch_3_2_F8_lost_percent,0.99,0.9936828172368286,ROUNDED_MATCH,
+patch_3_2_F8_c2_max,7.1e-3,0.007111270983846773,ROUNDED_MATCH,
+patch_3_2_F12_max_abs,0.0200,0.02001381588439699,ROUNDED_MATCH,
+patch_3_2_F12_relative_l1,1.4e-5,1.3930129629246316e-05,ROUNDED_MATCH,
+patch_3_2_F12_lost_percent,0.25,0.25091552901357367,ROUNDED_MATCH,
+patch_3_2_F12_c2_max,2.7e-4,0.0002700810666033891,ROUNDED_MATCH,
+patch_3_2_F14_max_abs,5.1e-3,0.005098381786297068,ROUNDED_MATCH,
+patch_3_2_F14_relative_l1,3.5e-6,3.493924370174175e-06,ROUNDED_MATCH,
+patch_3_2_F14_lost_percent,0.13,0.13408217157880065,ROUNDED_MATCH,
+patch_3_2_F14_c2_max,8.3e-5,8.33592637624924e-05,ROUNDED_MATCH,
+patch_3_2_F16_max_abs,9.4e-4,0.0009385636223839811,ROUNDED_MATCH,
+patch_3_2_F16_relative_l1,8.8e-7,8.770021637416225e-07,ROUNDED_MATCH,
+patch_3_2_F16_lost_percent,0.084,0.08421173310195952,ROUNDED_MATCH,
+patch_3_2_F16_c2_max,2.0e-5,1.9656156044587922e-05,ROUNDED_MATCH,
+patch_3_2_F20_max_abs,7.8e-5,7.795207091021439e-05,ROUNDED_MATCH,
+patch_3_2_F20_relative_l1,5.5e-8,5.484202229640472e-08,ROUNDED_MATCH,
+patch_3_2_F20_lost_percent,0.013,0.01287147158179703,ROUNDED_MATCH,
+patch_3_2_F20_c2_max,1.4e-6,1.353128307646919e-06,ROUNDED_MATCH,
+patch_3_2_FP32_max_abs,6.7e-5,6.693183638617484e-05,SETTING_DIFF,Historical FP32 summation order unavailable
+patch_3_2_F16_lost_max,1.3e-5,1.3280329659505258e-05,ROUNDED_MATCH,
+storage_F18_4B_percent,-0.22,-0.23842739971192684,SETTING_DIFF,Explicit canonical CSR with measured support; historical pointer/index scope incomplete
+storage_F23_5B_percent,7.2,7.193608667148266,SETTING_DIFF,Explicit canonical CSR with measured support; historical pointer/index scope incomplete
+storage_F23_8B_percent,29.46,29.45237895361421,SETTING_DIFF,Explicit canonical CSR with measured support; historical pointer/index scope incomplete

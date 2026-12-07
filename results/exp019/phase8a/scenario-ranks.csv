@@ -1,0 +1,193 @@
+scenario,boundary,rank,candidate,makespan_ns,kind
+dram,prepared,1,A_new-A-F23-B0-M0-8B,1193222000.0,A bounded
+dram,prepared,2,A_new-A-F18-B0-M0-4B,1205393098.0,A bounded
+dram,prepared,3,A_new-A-F23-C3-M1-8B,1244456827.7857144,A bounded
+dram,prepared,4,A_new-A-F18-C3-M1-4B,1270099513.4285715,A bounded
+dram,prepared,5,C-F18-C3-M1-4B,2665171888.5,B/C Phase 6-B
+dram,prepared,6,C-F23-C3-M1-8B,2699444430.75,B/C Phase 6-B
+dram,prepared,7,C-F18-B0-M0-4B,2797844813.0,B/C Phase 6-B
+dram,prepared,8,C-F23-B0-M0-8B,3003310386.125,B/C Phase 6-B
+dram,prepared,9,B-F23-C3-M1-8B,3921951868.9107146,B/C Phase 6-B
+dram,prepared,10,B-F18-C3-M1-4B,4064557675.678571,B/C Phase 6-B
+dram,prepared,11,B-F18-B0-M0-4B,4182643428.25,B/C Phase 6-B
+dram,prepared,12,B-F23-B0-M0-8B,4220816009.125,B/C Phase 6-B
+dram,raw,1,A_new-A-F23-B0-M0-8B,130112939995.25,A bounded
+dram,raw,2,A_new-A-F18-B0-M0-4B,130122179281.25,A bounded
+dram,raw,3,A_new-A-F23-C3-M1-8B,130159890106.35715,A bounded
+dram,raw,4,A_new-A-F18-C3-M1-4B,130184011109.85715,A bounded
+dram,raw,5,C-F23-C3-M1-8B,131466685311.0,B/C Phase 6-B
+dram,raw,6,C-F18-C3-M1-4B,131480773862.375,B/C Phase 6-B
+dram,raw,7,C-F18-B0-M0-4B,131608484268.875,B/C Phase 6-B
+dram,raw,8,C-F23-B0-M0-8B,131791618089.5,B/C Phase 6-B
+dram,raw,9,B-F23-C3-M1-8B,132835322128.60716,B/C Phase 6-B
+dram,raw,10,B-F18-C3-M1-4B,132974407445.10716,B/C Phase 6-B
+dram,raw,11,B-F18-B0-M0-4B,133093273184.5,B/C Phase 6-B
+dram,raw,12,B-F23-B0-M0-8B,133152914585.5,B/C Phase 6-B
+f23_slow,prepared,1,A_new-A-F18-B0-M0-4B,1205393098.0,A bounded
+f23_slow,prepared,2,A_new-A-F23-B0-M0-8B,1216946990.0,A bounded
+f23_slow,prepared,3,A_new-A-F23-C3-M1-8B,1257504240.5,A bounded
+f23_slow,prepared,4,A_new-A-F18-C3-M1-4B,1270099513.4285715,A bounded
+f23_slow,prepared,5,C-F23-C3-M1-8B,2580602249.0,B/C Phase 6-B
+f23_slow,prepared,6,C-F18-C3-M1-4B,2599126218.375,B/C Phase 6-B
+f23_slow,prepared,7,C-F18-B0-M0-4B,2729881648.625,B/C Phase 6-B
+f23_slow,prepared,8,C-F23-B0-M0-8B,2892086648.125,B/C Phase 6-B
+f23_slow,prepared,9,B-F23-C3-M1-8B,3934999281.625,B/C Phase 6-B
+f23_slow,prepared,10,B-F18-C3-M1-4B,4064557675.678571,B/C Phase 6-B
+f23_slow,prepared,11,B-F18-B0-M0-4B,4182643428.25,B/C Phase 6-B
+f23_slow,prepared,12,B-F23-B0-M0-8B,4244626031.125,B/C Phase 6-B
+f23_slow,raw,1,A_new-A-F18-B0-M0-4B,130122179281.25,A bounded
+f23_slow,raw,2,A_new-A-F23-B0-M0-8B,130126409149.25,A bounded
+f23_slow,raw,3,A_new-A-F23-C3-M1-8B,130166746357.5,A bounded
+f23_slow,raw,4,A_new-A-F18-C3-M1-4B,130184011109.85715,A bounded
+f23_slow,raw,5,C-F23-C3-M1-8B,131399606517.25,B/C Phase 6-B
+f23_slow,raw,6,C-F18-C3-M1-4B,131444219196.3125,B/C Phase 6-B
+f23_slow,raw,7,C-F18-B0-M0-4B,131570836792.9375,B/C Phase 6-B
+f23_slow,raw,8,C-F23-B0-M0-8B,131724930937.25,B/C Phase 6-B
+f23_slow,raw,9,B-F23-C3-M1-8B,132842178379.75,B/C Phase 6-B
+f23_slow,raw,10,B-F18-C3-M1-4B,132974407445.10716,B/C Phase 6-B
+f23_slow,raw,11,B-F18-B0-M0-4B,133093273184.5,B/C Phase 6-B
+f23_slow,raw,12,B-F23-B0-M0-8B,133166436871.5,B/C Phase 6-B
+joint,prepared,1,A_new-A-F23-B0-M0-8B,1221908978.0,A bounded
+joint,prepared,2,A_new-A-F18-B0-M0-4B,1228745360.0,A bounded
+joint,prepared,3,A_new-A-F23-C3-M1-8B,1269105604.2857144,A bounded
+joint,prepared,4,A_new-A-F18-C3-M1-4B,1289066573.9285715,A bounded
+joint,prepared,5,C-F18-C3-M1-4B,2684378497.25,B/C Phase 6-B
+joint,prepared,6,C-F23-C3-M1-8B,2723784808.375,B/C Phase 6-B
+joint,prepared,7,C-F18-B0-M0-4B,2821572598.25,B/C Phase 6-B
+joint,prepared,8,C-F23-B0-M0-8B,3034314198.0,B/C Phase 6-B
+joint,prepared,9,B-F23-C3-M1-8B,3952490065.0357146,B/C Phase 6-B
+joint,prepared,10,B-F18-C3-M1-4B,4089412441.928571,B/C Phase 6-B
+joint,prepared,11,B-F18-B0-M0-4B,4211038244.0,B/C Phase 6-B
+joint,prepared,12,B-F23-B0-M0-8B,4254894254.75,B/C Phase 6-B
+joint,raw,1,A_new-A-F23-B0-M0-8B,130149004984.5,A bounded
+joint,raw,2,A_new-A-F18-B0-M0-4B,130150360798.5,A bounded
+joint,raw,3,A_new-A-F23-C3-M1-8B,130192002651.85715,A bounded
+joint,raw,4,A_new-A-F18-C3-M1-4B,130207893183.35715,A bounded
+joint,raw,5,C-F23-C3-M1-8B,131497772292.0,B/C Phase 6-B
+joint,raw,6,C-F18-C3-M1-4B,131504889664.875,B/C Phase 6-B
+joint,raw,7,C-F18-B0-M0-4B,131637035490.125,B/C Phase 6-B
+joint,raw,8,C-F23-B0-M0-8B,131825333047.75,B/C Phase 6-B
+joint,raw,9,B-F23-C3-M1-8B,132875858188.85716,B/C Phase 6-B
+joint,raw,10,B-F18-C3-M1-4B,133006710476.10716,B/C Phase 6-B
+joint,raw,11,B-F18-B0-M0-4B,133129030507.25,B/C Phase 6-B
+joint,raw,12,B-F23-B0-M0-8B,133196904937.5,B/C Phase 6-B
+joint_slow,prepared,1,A_new-A-F18-B0-M0-4B,1558461806.5,A bounded
+joint_slow,prepared,2,A_new-A-F23-B0-M0-8B,1579942667.0,A bounded
+joint_slow,prepared,3,A_new-A-F23-C3-M1-8B,1611053425.2142859,A bounded
+joint_slow,prepared,4,A_new-A-F18-C3-M1-4B,1621252918.7142859,A bounded
+joint_slow,prepared,5,C-F18-C3-M1-4B,3736096671.0,B/C Phase 6-B
+joint_slow,prepared,6,C-F23-C3-M1-8B,3813709050.625,B/C Phase 6-B
+joint_slow,prepared,7,C-F18-B0-M0-4B,3881019716.0,B/C Phase 6-B
+joint_slow,prepared,8,C-F23-B0-M0-8B,4086066714.875,B/C Phase 6-B
+joint_slow,prepared,9,B-F23-C3-M1-8B,4524379142.464286,B/C Phase 6-B
+joint_slow,prepared,10,B-F18-C3-M1-4B,4608911143.964285,B/C Phase 6-B
+joint_slow,prepared,11,B-F18-B0-M0-4B,4734312399.75,B/C Phase 6-B
+joint_slow,prepared,12,B-F23-B0-M0-8B,4791805884.25,B/C Phase 6-B
+joint_slow,raw,1,A_new-A-F18-B0-M0-4B,130307221402.5,A bounded
+joint_slow,raw,2,A_new-A-F23-B0-M0-8B,130319383504.5,A bounded
+joint_slow,raw,3,A_new-A-F23-C3-M1-8B,130355768269.0,A bounded
+joint_slow,raw,4,A_new-A-F18-C3-M1-4B,130364753787.35715,A bounded
+joint_slow,raw,5,C-F23-C3-M1-8B,131954564082.0,B/C Phase 6-B
+joint_slow,raw,6,C-F18-C3-M1-4B,131957744187.875,B/C Phase 6-B
+joint_slow,raw,7,C-F18-B0-M0-4B,132086955948.625,B/C Phase 6-B
+joint_slow,raw,8,C-F23-B0-M0-8B,132282112822.75,B/C Phase 6-B
+joint_slow,raw,9,B-F23-C3-M1-8B,133203453960.5,B/C Phase 6-B
+joint_slow,raw,10,B-F18-C3-M1-4B,133327354144.35716,B/C Phase 6-B
+joint_slow,raw,11,B-F18-B0-M0-4B,133449674175.5,B/C Phase 6-B
+joint_slow,raw,12,B-F23-B0-M0-8B,133531166744.0,B/C Phase 6-B
+lookup_slow,prepared,1,A_new-A-F23-B0-M0-8B,1523537208.5,A bounded
+lookup_slow,prepared,2,A_new-A-F18-B0-M0-4B,1533935534.5,A bounded
+lookup_slow,prepared,3,A_new-A-F23-C3-M1-8B,1573997246.0,A bounded
+lookup_slow,prepared,4,A_new-A-F18-C3-M1-4B,1601681844.2142859,A bounded
+lookup_slow,prepared,5,C-F23-C3-M1-8B,3297413465.8125,B/C Phase 6-B
+lookup_slow,prepared,6,C-F18-C3-M1-4B,3300869205.035714,B/C Phase 6-B
+lookup_slow,prepared,7,C-F18-B0-M0-4B,3433967764.5,B/C Phase 6-B
+lookup_slow,prepared,8,C-F23-B0-M0-8B,3562344302.9375,B/C Phase 6-B
+lookup_slow,prepared,9,B-F23-C3-M1-8B,4482577327.125,B/C Phase 6-B
+lookup_slow,prepared,10,B-F18-C3-M1-4B,4584595808.839285,B/C Phase 6-B
+lookup_slow,prepared,11,B-F18-B0-M0-4B,4705041867.125,B/C Phase 6-B
+lookup_slow,prepared,12,B-F23-B0-M0-8B,4730569757.625,B/C Phase 6-B
+lookup_slow,raw,1,A_new-A-F23-B0-M0-8B,130269849361.25,A bounded
+lookup_slow,raw,2,A_new-A-F18-B0-M0-4B,130279039885.25,A bounded
+lookup_slow,raw,3,A_new-A-F23-C3-M1-8B,130316799472.35715,A bounded
+lookup_slow,raw,4,A_new-A-F18-C3-M1-4B,130340871713.85715,A bounded
+lookup_slow,raw,5,C-F23-C3-M1-8B,131719226127.0,B/C Phase 6-B
+lookup_slow,raw,6,C-F18-C3-M1-4B,131763096086.4375,B/C Phase 6-B
+lookup_slow,raw,7,C-F18-B0-M0-4B,131888240093.3125,B/C Phase 6-B
+lookup_slow,raw,8,C-F23-B0-M0-8B,132043076957.25,B/C Phase 6-B
+lookup_slow,raw,9,B-F23-C3-M1-8B,133156061649.10716,B/C Phase 6-B
+lookup_slow,raw,10,B-F18-C3-M1-4B,133295051113.35716,B/C Phase 6-B
+lookup_slow,raw,11,B-F18-B0-M0-4B,133413916852.75,B/C Phase 6-B
+lookup_slow,raw,12,B-F23-B0-M0-8B,133473654106.0,B/C Phase 6-B
+nominal,prepared,1,A_new-A-F23-B0-M0-8B,1193222000.0,A bounded
+nominal,prepared,2,A_new-A-F18-B0-M0-4B,1205393098.0,A bounded
+nominal,prepared,3,A_new-A-F23-C3-M1-8B,1244456827.7857144,A bounded
+nominal,prepared,4,A_new-A-F18-C3-M1-4B,1270099513.4285715,A bounded
+nominal,prepared,5,C-F23-C3-M1-8B,2580602249.0,B/C Phase 6-B
+nominal,prepared,6,C-F18-C3-M1-4B,2599126218.375,B/C Phase 6-B
+nominal,prepared,7,C-F18-B0-M0-4B,2729881648.625,B/C Phase 6-B
+nominal,prepared,8,C-F23-B0-M0-8B,2892086648.125,B/C Phase 6-B
+nominal,prepared,9,B-F23-C3-M1-8B,3921951868.9107146,B/C Phase 6-B
+nominal,prepared,10,B-F18-C3-M1-4B,4064557675.678571,B/C Phase 6-B
+nominal,prepared,11,B-F18-B0-M0-4B,4182643428.25,B/C Phase 6-B
+nominal,prepared,12,B-F23-B0-M0-8B,4220816009.125,B/C Phase 6-B
+nominal,raw,1,A_new-A-F23-B0-M0-8B,130112939995.25,A bounded
+nominal,raw,2,A_new-A-F18-B0-M0-4B,130122179281.25,A bounded
+nominal,raw,3,A_new-A-F23-C3-M1-8B,130159890106.35715,A bounded
+nominal,raw,4,A_new-A-F18-C3-M1-4B,130184011109.85715,A bounded
+nominal,raw,5,C-F23-C3-M1-8B,131399606517.25,B/C Phase 6-B
+nominal,raw,6,C-F18-C3-M1-4B,131444219196.3125,B/C Phase 6-B
+nominal,raw,7,C-F18-B0-M0-4B,131570836792.9375,B/C Phase 6-B
+nominal,raw,8,C-F23-B0-M0-8B,131724930937.25,B/C Phase 6-B
+nominal,raw,9,B-F23-C3-M1-8B,132835322128.60716,B/C Phase 6-B
+nominal,raw,10,B-F18-C3-M1-4B,132974407445.10716,B/C Phase 6-B
+nominal,raw,11,B-F18-B0-M0-4B,133093273184.5,B/C Phase 6-B
+nominal,raw,12,B-F23-B0-M0-8B,133152914585.5,B/C Phase 6-B
+pcie,prepared,1,A_new-A-F23-B0-M0-8B,1221908978.0,A bounded
+pcie,prepared,2,A_new-A-F18-B0-M0-4B,1228745360.0,A bounded
+pcie,prepared,3,A_new-A-F23-C3-M1-8B,1269105604.2857144,A bounded
+pcie,prepared,4,A_new-A-F18-C3-M1-4B,1289066573.9285715,A bounded
+pcie,prepared,5,C-F23-C3-M1-8B,2605490661.125,B/C Phase 6-B
+pcie,prepared,6,C-F18-C3-M1-4B,2618332827.125,B/C Phase 6-B
+pcie,prepared,7,C-F18-B0-M0-4B,2753609433.875,B/C Phase 6-B
+pcie,prepared,8,C-F23-B0-M0-8B,2921149270.0,B/C Phase 6-B
+pcie,prepared,9,B-F23-C3-M1-8B,3952490065.0357146,B/C Phase 6-B
+pcie,prepared,10,B-F18-C3-M1-4B,4089412441.928571,B/C Phase 6-B
+pcie,prepared,11,B-F18-B0-M0-4B,4211038244.0,B/C Phase 6-B
+pcie,prepared,12,B-F23-B0-M0-8B,4254894254.75,B/C Phase 6-B
+pcie,raw,1,A_new-A-F23-B0-M0-8B,130149004984.5,A bounded
+pcie,raw,2,A_new-A-F18-B0-M0-4B,130150360798.5,A bounded
+pcie,raw,3,A_new-A-F23-C3-M1-8B,130192002651.85715,A bounded
+pcie,raw,4,A_new-A-F18-C3-M1-4B,130207893183.35715,A bounded
+pcie,raw,5,C-F23-C3-M1-8B,131431952876.5,B/C Phase 6-B
+pcie,raw,6,C-F18-C3-M1-4B,131468334998.8125,B/C Phase 6-B
+pcie,raw,7,C-F18-B0-M0-4B,131599388014.1875,B/C Phase 6-B
+pcie,raw,8,C-F23-B0-M0-8B,131761365748.5,B/C Phase 6-B
+pcie,raw,9,B-F23-C3-M1-8B,132875858188.85716,B/C Phase 6-B
+pcie,raw,10,B-F18-C3-M1-4B,133006710476.10716,B/C Phase 6-B
+pcie,raw,11,B-F18-B0-M0-4B,133129030507.25,B/C Phase 6-B
+pcie,raw,12,B-F23-B0-M0-8B,133196904937.5,B/C Phase 6-B
+row_slow,prepared,1,A_new-A-F23-B0-M0-8B,1193222000.0,A bounded
+row_slow,prepared,2,A_new-A-F18-B0-M0-4B,1205393098.0,A bounded
+row_slow,prepared,3,A_new-A-F23-C3-M1-8B,1244456827.7857144,A bounded
+row_slow,prepared,4,A_new-A-F18-C3-M1-4B,1270099513.4285715,A bounded
+row_slow,prepared,5,C-F23-C3-M1-8B,2892990297.5625,B/C Phase 6-B
+row_slow,prepared,6,C-F18-C3-M1-4B,2896697073.785714,B/C Phase 6-B
+row_slow,prepared,7,C-F18-B0-M0-4B,3029812575.75,B/C Phase 6-B
+row_slow,prepared,8,C-F23-B0-M0-8B,3157938077.1875,B/C Phase 6-B
+row_slow,prepared,9,B-F23-C3-M1-8B,3921951868.9107146,B/C Phase 6-B
+row_slow,prepared,10,B-F18-C3-M1-4B,4064557675.678571,B/C Phase 6-B
+row_slow,prepared,11,B-F18-B0-M0-4B,4182643428.25,B/C Phase 6-B
+row_slow,prepared,12,B-F23-B0-M0-8B,4220816009.125,B/C Phase 6-B
+row_slow,raw,1,A_new-A-F23-B0-M0-8B,130112939995.25,A bounded
+row_slow,raw,2,A_new-A-F18-B0-M0-4B,130122179281.25,A bounded
+row_slow,raw,3,A_new-A-F23-C3-M1-8B,130159890106.35715,A bounded
+row_slow,raw,4,A_new-A-F18-C3-M1-4B,130184011109.85715,A bounded
+row_slow,raw,5,C-F23-C3-M1-8B,131534257941.0,B/C Phase 6-B
+row_slow,raw,6,C-F18-C3-M1-4B,131580102574.8125,B/C Phase 6-B
+row_slow,raw,7,C-F18-B0-M0-4B,131706720171.4375,B/C Phase 6-B
+row_slow,raw,8,C-F23-B0-M0-8B,131858120786.25,B/C Phase 6-B
+row_slow,raw,9,B-F23-C3-M1-8B,132835322128.60716,B/C Phase 6-B
+row_slow,raw,10,B-F18-C3-M1-4B,132974407445.10716,B/C Phase 6-B
+row_slow,raw,11,B-F18-B0-M0-4B,133093273184.5,B/C Phase 6-B
+row_slow,raw,12,B-F23-B0-M0-8B,133152914585.5,B/C Phase 6-B

@@ -1,0 +1,186 @@
+{
+ "seal": {
+  "protocol_sha256": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+  "expected_protocol": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+  "manifest_sha256": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+  "expected_manifest": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+  "phase5_sha256": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+  "expected_phase5": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+  "reference_sha256": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+  "sources_checked": 118,
+  "artifacts_checked": 6,
+  "inputs_verified_against_h5_and_csv": true,
+  "holdouts": [
+   "patch_1_5",
+   "patch_2_2",
+   "patch_6_3",
+   "patch_2_1",
+   "patch_6_1",
+   "patch_5_1"
+  ]
+ },
+ "checkpoints": "see checkpoint-audit.csv (162 rows)",
+ "csr_same_within_patch_precision": true,
+ "replay": {
+  "count": 7,
+  "all_pass": true,
+  "matches_sealed_selection_rule": true,
+  "cases": [
+   "patch_1_5-A-F18-B0-M0-4B",
+   "patch_1_5-B-F23-C3-M1-8B",
+   "patch_1_5-C-F18-B0-M0-4B",
+   "patch_1_5-C-F23-C3-M1-5B",
+   "patch_2_2-A-F18-B0-M0-4B",
+   "patch_2_2-B-F23-C3-M1-8B",
+   "patch_2_2-C-F23-C3-M1-5B"
+  ],
+  "event_hash_equal": true
+ },
+ "host": {
+  "last_functional_finish_utc": "2026-12-06T08:43:01.538415+00:00",
+  "functional_start_order": [
+   "patch_1_5",
+   "patch_2_2",
+   "patch_6_3",
+   "patch_2_1",
+   "patch_6_1",
+   "patch_5_1"
+  ],
+  "functional_order_matches_seal": true,
+  "host_files": [
+   {
+    "file": "patch_1_5.json",
+    "mtime_utc": "2026-12-06T08:48:50.163302+00:00",
+    "after_last_functional_finish": true
+   },
+   {
+    "file": "patch_1_5-stages.json",
+    "mtime_utc": "2026-12-06T08:49:16.813377+00:00",
+    "after_last_functional_finish": true
+   },
+   {
+    "file": "patch_2_2.json",
+    "mtime_utc": "2026-12-06T09:19:37.487065+00:00",
+    "after_last_functional_finish": true
+   },
+   {
+    "file": "patch_2_2-stages.json",
+    "mtime_utc": "2026-12-06T09:20:06.202567+00:00",
+    "after_last_functional_finish": true
+   },
+   {
+    "file": "patch_6_3.json",
+    "mtime_utc": "2026-12-06T09:21:31.765113+00:00",
+    "after_last_functional_finish": true
+   },
+   {
+    "file": "patch_6_3-stages.json",
+    "mtime_utc": "2026-12-06T09:21:51.470864+00:00",
+    "after_last_functional_finish": true
+   },
+   {
+    "file": "patch_2_1.json",
+    "mtime_utc": "2026-12-06T09:25:43.034863+00:00",
+    "after_last_functional_finish": true
+   },
+   {
+    "file": "patch_2_1-stages.json",
+    "mtime_utc": "2026-12-06T09:26:12.151818+00:00",
+    "after_last_functional_finish": true
+   },
+   {
+    "file": "patch_6_1.json",
+    "mtime_utc": "2026-12-06T09:27:10.183708+00:00",
+    "after_last_functional_finish": true
+   },
+   {
+    "file": "patch_6_1-stages.json",
+    "mtime_utc": "2026-12-06T09:27:27.760220+00:00",
+    "after_last_functional_finish": true
+   },
+   {
+    "file": "patch_5_1.json",
+    "mtime_utc": "2026-12-06T09:32:20.618960+00:00",
+    "after_last_functional_finish": true
+   },
+   {
+    "file": "patch_5_1-stages.json",
+    "mtime_utc": "2026-12-06T09:32:53.779378+00:00",
+    "after_last_functional_finish": true
+   }
+  ],
+  "cpu_prepared_repeats": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "cpu_raw_repeats": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "host_manifest_prepared": [
+   1,
+   5
+  ],
+  "host_manifest_raw": [
+   1,
+   2
+  ],
+  "host_workers": 1,
+  "optional_parallel": "not scheduled"
+ },
+ "git": {
+  "head": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+  "branch": "main",
+  "status": "?? experiments/exp019/\n?? results/exp019/",
+  "staged": ""
+ },
+ "model": {
+  "model_rows": 432,
+  "model_match": true,
+  "aggregate_rows": 27,
+  "aggregate_match": true
+ },
+ "physical": {
+  "rows": 162,
+  "whole_kernel_known": 0,
+  "b_key_state_bounds": 54,
+  "b_rows": 54,
+  "c_fallback_scan": 54,
+  "c_rows": 54,
+  "dense_trace_samples": 3
+ },
+ "invariants": {
+  "first_le_makespan": true,
+  "throughput_consistent": true,
+  "max_utilization": 0.9996,
+  "ok": true,
+  "bottleneck_counts": {
+   "host_worker": 432
+  }
+ },
+ "regression": {
+  "modules": 34,
+  "tests": 162,
+  "returncode": 0,
+  "ok": true
+ },
+ "environment": {
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "threads": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  },
+  "note": "current environment at Phase 7 audit time; not asserted as the earlier run environment",
+  "checked_at": "2026-12-06T10:20:28.009088+00:00"
+ }
+}

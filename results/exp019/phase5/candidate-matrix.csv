@@ -1,0 +1,121 @@
+patch,case,group,status,evidence,output_sha256
+patch_3_2,baseline-A-F18-B0-M0-4B,baseline,PASS,retained Phase 4,c7dc03944e63d017ccdc6e19aed96b2aa111a86698c7b53f595ba24966a389cf
+patch_3_2,baseline-A-F18-C3-M1-4B,baseline,PASS,retained Phase 4,c7dc03944e63d017ccdc6e19aed96b2aa111a86698c7b53f595ba24966a389cf
+patch_3_2,control-A-F18-B0-M1-4B,control,PASS,executed,c7dc03944e63d017ccdc6e19aed96b2aa111a86698c7b53f595ba24966a389cf
+patch_3_2,baseline-A-F23-B0-M0-5B,baseline,PASS,retained Phase 4,b3d6addd919a99c725a16b2bd5ca6e4c89e960ae1652589d0b67b934e912da02
+patch_3_2,baseline-A-F23-C3-M1-5B,baseline,PASS,retained Phase 4,b3d6addd919a99c725a16b2bd5ca6e4c89e960ae1652589d0b67b934e912da02
+patch_3_2,control-A-F23-B0-M1-5B,control,PASS,executed,b3d6addd919a99c725a16b2bd5ca6e4c89e960ae1652589d0b67b934e912da02
+patch_3_2,baseline-A-F23-B0-M0-8B,baseline,PASS,retained Phase 4,a7c1911483e10e53af68215e5eec88287ca0436676614e46cf32d25e178a163c
+patch_3_2,baseline-A-F23-C3-M1-8B,baseline,PASS,retained Phase 4,a7c1911483e10e53af68215e5eec88287ca0436676614e46cf32d25e178a163c
+patch_3_2,control-A-F23-B0-M1-8B,control,PASS,executed,a7c1911483e10e53af68215e5eec88287ca0436676614e46cf32d25e178a163c
+patch_3_2,baseline-B-F18-B0-M0-4B,baseline,PASS,retained Phase 4,238ed26488c77306038873b5f7431df9224cdf04d99cda7a813f728468880e37
+patch_3_2,baseline-B-F18-C3-M1-4B,baseline,PASS,retained Phase 4,238ed26488c77306038873b5f7431df9224cdf04d99cda7a813f728468880e37
+patch_3_2,control-B-F18-B0-M1-4B,control,PASS,executed,238ed26488c77306038873b5f7431df9224cdf04d99cda7a813f728468880e37
+patch_3_2,baseline-B-F23-B0-M0-5B,baseline,PASS,retained Phase 4,0288fa7ca6c8d160681a8960f6892bdb681577960b81673b7b0c6cb950a34371
+patch_3_2,baseline-B-F23-C3-M1-5B,baseline,PASS,retained Phase 4,0288fa7ca6c8d160681a8960f6892bdb681577960b81673b7b0c6cb950a34371
+patch_3_2,control-B-F23-B0-M1-5B,control,PASS,executed,0288fa7ca6c8d160681a8960f6892bdb681577960b81673b7b0c6cb950a34371
+patch_3_2,baseline-B-F23-B0-M0-8B,baseline,PASS,retained Phase 4,07aa2f07e2945d7e16c05bc6bda646f7e9c6518c705a16984c2e351e9fe26216
+patch_3_2,baseline-B-F23-C3-M1-8B,baseline,PASS,retained Phase 4,07aa2f07e2945d7e16c05bc6bda646f7e9c6518c705a16984c2e351e9fe26216
+patch_3_2,control-B-F23-B0-M1-8B,control,PASS,executed,07aa2f07e2945d7e16c05bc6bda646f7e9c6518c705a16984c2e351e9fe26216
+patch_3_2,baseline-C-F18-B0-M0-4B,baseline,PASS,retained Phase 4,c7dc03944e63d017ccdc6e19aed96b2aa111a86698c7b53f595ba24966a389cf
+patch_3_2,baseline-C-F18-C3-M1-4B,baseline,PASS,retained Phase 4,c7dc03944e63d017ccdc6e19aed96b2aa111a86698c7b53f595ba24966a389cf
+patch_3_2,control-C-F18-B0-M1-4B,control,PASS,executed,c7dc03944e63d017ccdc6e19aed96b2aa111a86698c7b53f595ba24966a389cf
+patch_3_2,baseline-C-F23-B0-M0-5B,baseline,PASS,retained Phase 4,b3d6addd919a99c725a16b2bd5ca6e4c89e960ae1652589d0b67b934e912da02
+patch_3_2,baseline-C-F23-C3-M1-5B,baseline,PASS,retained Phase 4,b3d6addd919a99c725a16b2bd5ca6e4c89e960ae1652589d0b67b934e912da02
+patch_3_2,control-C-F23-B0-M1-5B,control,PASS,executed,b3d6addd919a99c725a16b2bd5ca6e4c89e960ae1652589d0b67b934e912da02
+patch_3_2,baseline-C-F23-B0-M0-8B,baseline,PASS,retained Phase 4,a7c1911483e10e53af68215e5eec88287ca0436676614e46cf32d25e178a163c
+patch_3_2,baseline-C-F23-C3-M1-8B,baseline,PASS,retained Phase 4,a7c1911483e10e53af68215e5eec88287ca0436676614e46cf32d25e178a163c
+patch_3_2,control-C-F23-B0-M1-8B,control,PASS,executed,a7c1911483e10e53af68215e5eec88287ca0436676614e46cf32d25e178a163c
+patch_3_2,B-B-F18-B0-M0-4B,B,PASS,executed,238ed26488c77306038873b5f7431df9224cdf04d99cda7a813f728468880e37
+patch_3_2,C-C-F18-B0-M0-4B,C,PASS,executed,c7dc03944e63d017ccdc6e19aed96b2aa111a86698c7b53f595ba24966a389cf
+patch_3_2,C-wide-C-F18-B0-M0-4B,C-wide,PASS,executed,c7dc03944e63d017ccdc6e19aed96b2aa111a86698c7b53f595ba24966a389cf
+patch_3_5,baseline-A-F18-B0-M0-4B,baseline,PASS,executed,e35dd0bff9bf1326dac6c8ad7d0eb4c1705247463d8a086128c67120467a6eb1
+patch_3_5,baseline-A-F18-C3-M1-4B,baseline,PASS,executed,e35dd0bff9bf1326dac6c8ad7d0eb4c1705247463d8a086128c67120467a6eb1
+patch_3_5,control-A-F18-B0-M1-4B,control,PASS,executed,e35dd0bff9bf1326dac6c8ad7d0eb4c1705247463d8a086128c67120467a6eb1
+patch_3_5,baseline-A-F23-B0-M0-5B,baseline,PASS,executed,af87b1748c4baf2f526fd07fce465257b02086e3c8908a6fe895d0940f2ec427
+patch_3_5,baseline-A-F23-C3-M1-5B,baseline,PASS,executed,af87b1748c4baf2f526fd07fce465257b02086e3c8908a6fe895d0940f2ec427
+patch_3_5,control-A-F23-B0-M1-5B,control,PASS,executed,af87b1748c4baf2f526fd07fce465257b02086e3c8908a6fe895d0940f2ec427
+patch_3_5,baseline-A-F23-B0-M0-8B,baseline,PASS,executed,cec883f053b05698ef9b47223a295355a531d23c665073bafba7c1e455d3b512
+patch_3_5,baseline-A-F23-C3-M1-8B,baseline,PASS,executed,cec883f053b05698ef9b47223a295355a531d23c665073bafba7c1e455d3b512
+patch_3_5,control-A-F23-B0-M1-8B,control,PASS,executed,cec883f053b05698ef9b47223a295355a531d23c665073bafba7c1e455d3b512
+patch_3_5,baseline-B-F18-B0-M0-4B,baseline,PASS,executed,b11675c8a523120ebe560793b2156e9d7ac7dfadd075dd1c8883d5281200affb
+patch_3_5,baseline-B-F18-C3-M1-4B,baseline,PASS,executed,b11675c8a523120ebe560793b2156e9d7ac7dfadd075dd1c8883d5281200affb
+patch_3_5,control-B-F18-B0-M1-4B,control,PASS,executed,b11675c8a523120ebe560793b2156e9d7ac7dfadd075dd1c8883d5281200affb
+patch_3_5,baseline-B-F23-B0-M0-5B,baseline,PASS,executed,195aa4f1786b2736f175610793e025d70630bcebd2852f29a293d444c97286d6
+patch_3_5,baseline-B-F23-C3-M1-5B,baseline,PASS,executed,195aa4f1786b2736f175610793e025d70630bcebd2852f29a293d444c97286d6
+patch_3_5,control-B-F23-B0-M1-5B,control,PASS,executed,195aa4f1786b2736f175610793e025d70630bcebd2852f29a293d444c97286d6
+patch_3_5,baseline-B-F23-B0-M0-8B,baseline,PASS,executed,d024b66044b81dd31e4037919e4e31cb8ddec3ea5f314263704b6bbc80075185
+patch_3_5,baseline-B-F23-C3-M1-8B,baseline,PASS,executed,d024b66044b81dd31e4037919e4e31cb8ddec3ea5f314263704b6bbc80075185
+patch_3_5,control-B-F23-B0-M1-8B,control,PASS,executed,d024b66044b81dd31e4037919e4e31cb8ddec3ea5f314263704b6bbc80075185
+patch_3_5,baseline-C-F18-B0-M0-4B,baseline,PASS,executed,e35dd0bff9bf1326dac6c8ad7d0eb4c1705247463d8a086128c67120467a6eb1
+patch_3_5,baseline-C-F18-C3-M1-4B,baseline,PASS,executed,e35dd0bff9bf1326dac6c8ad7d0eb4c1705247463d8a086128c67120467a6eb1
+patch_3_5,control-C-F18-B0-M1-4B,control,PASS,executed,e35dd0bff9bf1326dac6c8ad7d0eb4c1705247463d8a086128c67120467a6eb1
+patch_3_5,baseline-C-F23-B0-M0-5B,baseline,PASS,executed,af87b1748c4baf2f526fd07fce465257b02086e3c8908a6fe895d0940f2ec427
+patch_3_5,baseline-C-F23-C3-M1-5B,baseline,PASS,executed,af87b1748c4baf2f526fd07fce465257b02086e3c8908a6fe895d0940f2ec427
+patch_3_5,control-C-F23-B0-M1-5B,control,PASS,executed,af87b1748c4baf2f526fd07fce465257b02086e3c8908a6fe895d0940f2ec427
+patch_3_5,baseline-C-F23-B0-M0-8B,baseline,PASS,executed,cec883f053b05698ef9b47223a295355a531d23c665073bafba7c1e455d3b512
+patch_3_5,baseline-C-F23-C3-M1-8B,baseline,PASS,executed,cec883f053b05698ef9b47223a295355a531d23c665073bafba7c1e455d3b512
+patch_3_5,control-C-F23-B0-M1-8B,control,PASS,executed,cec883f053b05698ef9b47223a295355a531d23c665073bafba7c1e455d3b512
+patch_3_5,B-B-F18-B0-M0-4B,B,PASS,executed,b11675c8a523120ebe560793b2156e9d7ac7dfadd075dd1c8883d5281200affb
+patch_3_5,C-C-F18-B0-M0-4B,C,PASS,executed,e35dd0bff9bf1326dac6c8ad7d0eb4c1705247463d8a086128c67120467a6eb1
+patch_3_5,C-wide-C-F18-B0-M0-4B,C-wide,PASS,executed,e35dd0bff9bf1326dac6c8ad7d0eb4c1705247463d8a086128c67120467a6eb1
+patch_5_5,baseline-A-F18-B0-M0-4B,baseline,PASS,executed,5c0d7ed6f5498957b2657c92ddf4139be1297f7feee7d573e154a3b62fa329c9
+patch_5_5,baseline-A-F18-C3-M1-4B,baseline,PASS,executed,5c0d7ed6f5498957b2657c92ddf4139be1297f7feee7d573e154a3b62fa329c9
+patch_5_5,control-A-F18-B0-M1-4B,control,PASS,executed,5c0d7ed6f5498957b2657c92ddf4139be1297f7feee7d573e154a3b62fa329c9
+patch_5_5,baseline-A-F23-B0-M0-5B,baseline,PASS,executed,65739fa307d8bd398d46c2f4b03f24af93a5e5160554fa250c70736d5a8486d8
+patch_5_5,baseline-A-F23-C3-M1-5B,baseline,PASS,executed,65739fa307d8bd398d46c2f4b03f24af93a5e5160554fa250c70736d5a8486d8
+patch_5_5,control-A-F23-B0-M1-5B,control,PASS,executed,65739fa307d8bd398d46c2f4b03f24af93a5e5160554fa250c70736d5a8486d8
+patch_5_5,baseline-A-F23-B0-M0-8B,baseline,PASS,executed,2f744cbbc214356065fbaa888f77e4d975a17882a010e6094e93a39bbb5ddd26
+patch_5_5,baseline-A-F23-C3-M1-8B,baseline,PASS,executed,2f744cbbc214356065fbaa888f77e4d975a17882a010e6094e93a39bbb5ddd26
+patch_5_5,control-A-F23-B0-M1-8B,control,PASS,executed,2f744cbbc214356065fbaa888f77e4d975a17882a010e6094e93a39bbb5ddd26
+patch_5_5,baseline-B-F18-B0-M0-4B,baseline,PASS,executed,14f6972febb08be93b052084a282516eb96932d3d6642ca2214479cf7cec7087
+patch_5_5,baseline-B-F18-C3-M1-4B,baseline,PASS,executed,14f6972febb08be93b052084a282516eb96932d3d6642ca2214479cf7cec7087
+patch_5_5,control-B-F18-B0-M1-4B,control,PASS,executed,14f6972febb08be93b052084a282516eb96932d3d6642ca2214479cf7cec7087
+patch_5_5,baseline-B-F23-B0-M0-5B,baseline,PASS,executed,0b5a415d1db60427fb44b12a5c22654b8fdb88b5f714c6a5a5215e839d57a4fa
+patch_5_5,baseline-B-F23-C3-M1-5B,baseline,PASS,executed,0b5a415d1db60427fb44b12a5c22654b8fdb88b5f714c6a5a5215e839d57a4fa
+patch_5_5,control-B-F23-B0-M1-5B,control,PASS,executed,0b5a415d1db60427fb44b12a5c22654b8fdb88b5f714c6a5a5215e839d57a4fa
+patch_5_5,baseline-B-F23-B0-M0-8B,baseline,PASS,executed,50bf5c91692320a8ab308c98d5ea77cdb0a931746f0f62dfc31bd3c560abd2e6
+patch_5_5,baseline-B-F23-C3-M1-8B,baseline,PASS,executed,50bf5c91692320a8ab308c98d5ea77cdb0a931746f0f62dfc31bd3c560abd2e6
+patch_5_5,control-B-F23-B0-M1-8B,control,PASS,executed,50bf5c91692320a8ab308c98d5ea77cdb0a931746f0f62dfc31bd3c560abd2e6
+patch_5_5,baseline-C-F18-B0-M0-4B,baseline,PASS,executed,5c0d7ed6f5498957b2657c92ddf4139be1297f7feee7d573e154a3b62fa329c9
+patch_5_5,baseline-C-F18-C3-M1-4B,baseline,PASS,executed,5c0d7ed6f5498957b2657c92ddf4139be1297f7feee7d573e154a3b62fa329c9
+patch_5_5,control-C-F18-B0-M1-4B,control,PASS,executed,5c0d7ed6f5498957b2657c92ddf4139be1297f7feee7d573e154a3b62fa329c9
+patch_5_5,baseline-C-F23-B0-M0-5B,baseline,PASS,executed,65739fa307d8bd398d46c2f4b03f24af93a5e5160554fa250c70736d5a8486d8
+patch_5_5,baseline-C-F23-C3-M1-5B,baseline,PASS,executed,65739fa307d8bd398d46c2f4b03f24af93a5e5160554fa250c70736d5a8486d8
+patch_5_5,control-C-F23-B0-M1-5B,control,PASS,executed,65739fa307d8bd398d46c2f4b03f24af93a5e5160554fa250c70736d5a8486d8
+patch_5_5,baseline-C-F23-B0-M0-8B,baseline,PASS,executed,2f744cbbc214356065fbaa888f77e4d975a17882a010e6094e93a39bbb5ddd26
+patch_5_5,baseline-C-F23-C3-M1-8B,baseline,PASS,executed,2f744cbbc214356065fbaa888f77e4d975a17882a010e6094e93a39bbb5ddd26
+patch_5_5,control-C-F23-B0-M1-8B,control,PASS,executed,2f744cbbc214356065fbaa888f77e4d975a17882a010e6094e93a39bbb5ddd26
+patch_5_5,B-B-F18-B0-M0-4B,B,PASS,executed,14f6972febb08be93b052084a282516eb96932d3d6642ca2214479cf7cec7087
+patch_5_5,C-C-F18-B0-M0-4B,C,PASS,executed,5c0d7ed6f5498957b2657c92ddf4139be1297f7feee7d573e154a3b62fa329c9
+patch_5_5,C-wide-C-F18-B0-M0-4B,C-wide,PASS,executed,5c0d7ed6f5498957b2657c92ddf4139be1297f7feee7d573e154a3b62fa329c9
+patch_1_2,baseline-A-F18-B0-M0-4B,baseline,PASS,executed,c06c0b4e56585cfc52845c25d219c368bb85c5a162c9b6f5a971ebdd8a47f3af
+patch_1_2,baseline-A-F18-C3-M1-4B,baseline,PASS,executed,c06c0b4e56585cfc52845c25d219c368bb85c5a162c9b6f5a971ebdd8a47f3af
+patch_1_2,control-A-F18-B0-M1-4B,control,PASS,executed,c06c0b4e56585cfc52845c25d219c368bb85c5a162c9b6f5a971ebdd8a47f3af
+patch_1_2,baseline-A-F23-B0-M0-5B,baseline,PASS,executed,4879fc563d2ee5abf4d27c2050662f1e9ef1fe5b29ce2683a29283e7ea18f0fe
+patch_1_2,baseline-A-F23-C3-M1-5B,baseline,PASS,executed,4879fc563d2ee5abf4d27c2050662f1e9ef1fe5b29ce2683a29283e7ea18f0fe
+patch_1_2,control-A-F23-B0-M1-5B,control,PASS,executed,4879fc563d2ee5abf4d27c2050662f1e9ef1fe5b29ce2683a29283e7ea18f0fe
+patch_1_2,baseline-A-F23-B0-M0-8B,baseline,PASS,executed,fba1d6074ae5a55aff47508cfaa49289502120d87e8b4f6f2b644fc5fdf1e51d
+patch_1_2,baseline-A-F23-C3-M1-8B,baseline,PASS,executed,fba1d6074ae5a55aff47508cfaa49289502120d87e8b4f6f2b644fc5fdf1e51d
+patch_1_2,control-A-F23-B0-M1-8B,control,PASS,executed,fba1d6074ae5a55aff47508cfaa49289502120d87e8b4f6f2b644fc5fdf1e51d
+patch_1_2,baseline-B-F18-B0-M0-4B,baseline,PASS,executed,6d59646adaa5d6639780ff0e925d3253be133ec57620b41e93b6bcee9edc39d0
+patch_1_2,baseline-B-F18-C3-M1-4B,baseline,PASS,executed,6d59646adaa5d6639780ff0e925d3253be133ec57620b41e93b6bcee9edc39d0
+patch_1_2,control-B-F18-B0-M1-4B,control,PASS,executed,6d59646adaa5d6639780ff0e925d3253be133ec57620b41e93b6bcee9edc39d0
+patch_1_2,baseline-B-F23-B0-M0-5B,baseline,PASS,executed,0bc185f382b247b3408de2b500d1b64a50d70bc200269a5fd1b9117c8b1ab22c
+patch_1_2,baseline-B-F23-C3-M1-5B,baseline,PASS,executed,0bc185f382b247b3408de2b500d1b64a50d70bc200269a5fd1b9117c8b1ab22c
+patch_1_2,control-B-F23-B0-M1-5B,control,PASS,executed,0bc185f382b247b3408de2b500d1b64a50d70bc200269a5fd1b9117c8b1ab22c
+patch_1_2,baseline-B-F23-B0-M0-8B,baseline,PASS,executed,8ae560db14d87f6ab2ac8ceb25d066be4ceabf777ea27bed4c4030ff2e8b13a3
+patch_1_2,baseline-B-F23-C3-M1-8B,baseline,PASS,executed,8ae560db14d87f6ab2ac8ceb25d066be4ceabf777ea27bed4c4030ff2e8b13a3
+patch_1_2,control-B-F23-B0-M1-8B,control,PASS,executed,8ae560db14d87f6ab2ac8ceb25d066be4ceabf777ea27bed4c4030ff2e8b13a3
+patch_1_2,baseline-C-F18-B0-M0-4B,baseline,PASS,executed,c06c0b4e56585cfc52845c25d219c368bb85c5a162c9b6f5a971ebdd8a47f3af
+patch_1_2,baseline-C-F18-C3-M1-4B,baseline,PASS,executed,c06c0b4e56585cfc52845c25d219c368bb85c5a162c9b6f5a971ebdd8a47f3af
+patch_1_2,control-C-F18-B0-M1-4B,control,PASS,executed,c06c0b4e56585cfc52845c25d219c368bb85c5a162c9b6f5a971ebdd8a47f3af
+patch_1_2,baseline-C-F23-B0-M0-5B,baseline,PASS,executed,4879fc563d2ee5abf4d27c2050662f1e9ef1fe5b29ce2683a29283e7ea18f0fe
+patch_1_2,baseline-C-F23-C3-M1-5B,baseline,PASS,executed,4879fc563d2ee5abf4d27c2050662f1e9ef1fe5b29ce2683a29283e7ea18f0fe
+patch_1_2,control-C-F23-B0-M1-5B,control,PASS,executed,4879fc563d2ee5abf4d27c2050662f1e9ef1fe5b29ce2683a29283e7ea18f0fe
+patch_1_2,baseline-C-F23-B0-M0-8B,baseline,PASS,executed,fba1d6074ae5a55aff47508cfaa49289502120d87e8b4f6f2b644fc5fdf1e51d
+patch_1_2,baseline-C-F23-C3-M1-8B,baseline,PASS,executed,fba1d6074ae5a55aff47508cfaa49289502120d87e8b4f6f2b644fc5fdf1e51d
+patch_1_2,control-C-F23-B0-M1-8B,control,PASS,executed,fba1d6074ae5a55aff47508cfaa49289502120d87e8b4f6f2b644fc5fdf1e51d
+patch_1_2,B-B-F18-B0-M0-4B,B,PASS,executed,6d59646adaa5d6639780ff0e925d3253be133ec57620b41e93b6bcee9edc39d0
+patch_1_2,C-C-F18-B0-M0-4B,C,PASS,executed,c06c0b4e56585cfc52845c25d219c368bb85c5a162c9b6f5a971ebdd8a47f3af
+patch_1_2,C-wide-C-F18-B0-M0-4B,C-wide,PASS,executed,c06c0b4e56585cfc52845c25d219c368bb85c5a162c9b6f5a971ebdd8a47f3af

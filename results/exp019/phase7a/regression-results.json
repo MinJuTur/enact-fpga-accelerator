@@ -1,0 +1,21 @@
+{
+ "regression": {
+  "modules": 35,
+  "tests": 170,
+  "returncode": 0,
+  "ok": true
+ },
+ "integrity": {
+  "protocol": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+  "manifest": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+  "phase5": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+  "reference": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+  "holdout_checkpoints_checked": 170,
+  "holdout_checkpoints_changed": [],
+  "phase7_outputs_checked": 32,
+  "phase7_outputs_changed": [],
+  "sealed_sources": 118,
+  "artifacts": 6,
+  "phase7a_protocol_sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f"
+ }
+}

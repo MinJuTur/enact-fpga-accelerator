@@ -1,0 +1,1298 @@
+[
+  {
+    "case_id": "patch_1_5-C-F18-B0-M0-4B",
+    "demand": {
+      "active_contributions": 334736,
+      "active_nonunity_contributions": 29183,
+      "active_unity_contributions": 305553,
+      "address_index": 74320,
+      "adjacent_hits": 0,
+      "budget_kib": 64,
+      "cache_evictions": 35764,
+      "cache_hits": 35,
+      "cache_misses": 37142,
+      "cells": 4645,
+      "d2h_bytes": 2541848,
+      "edges": 37179,
+      "format": "B0",
+      "h2d_bytes": 2838452,
+      "inactive_contributions": 12,
+      "ingress_dram_bytes": 2838452,
+      "kernel_bytes": 5852544,
+      "map_lookup_bytes": 2105068,
+      "map_probes": 526267,
+      "output": 2541848,
+      "output_nnz": 313077,
+      "output_reorder": 0,
+      "oversized_streamed_edges": 1,
+      "partial_read": 72340,
+      "partial_write": 76392,
+      "peak_accumulator": 8974,
+      "peak_io_bytes": 16,
+      "peak_total_baseline_bytes": 61728,
+      "preload_bytes": 2838452,
+      "raw_contributions": 334748,
+      "readback_bytes": 2541848,
+      "reload_events": 0,
+      "row_retire": 4645,
+      "schedule_control": 488118,
+      "spill_events": 0,
+      "staging_read_bytes": 0,
+      "staging_write_bytes": 0,
+      "x_payload": 2005254,
+      "x_pointer": 594272
+    },
+    "examples": {
+      "row_drain_read": [
+        [
+          0,
+          72340
+        ]
+      ],
+      "row_spill_init": [
+        [
+          0,
+          72340
+        ]
+      ],
+      "row_state_write": [
+        [
+          728,
+          4
+        ],
+        [
+          1428,
+          4
+        ],
+        [
+          2100,
+          4
+        ],
+        [
+          2488,
+          4
+        ],
+        [
+          3492,
+          4
+        ],
+        [
+          4540,
+          4
+        ],
+        [
+          7596,
+          4
+        ],
+        [
+          7732,
+          4
+        ],
+        [
+          8908,
+          4
+        ],
+        [
+          9932,
+          4
+        ],
+        [
+          10708,
+          4
+        ],
+        [
+          11004,
+          4
+        ]
+      ]
+    },
+    "f": 18,
+    "force": false,
+    "format": "B0",
+    "kind_ids": {
+      "row_drain_read": 2,
+      "row_spill_init": 0,
+      "row_state_write": 1
+    },
+    "memory": "M0",
+    "ordered_sha256": "bfbc8704870ffa1f0dadd72f3f8cab7581c748589c3c8c00d93c8491e2f0209f",
+    "output_sha256": "a376b307e863c801c09d47b0b81a08e3b8172c2716cc88c5da98d93415a7daa0",
+    "patch": null,
+    "policy": "C",
+    "reconciled": {
+      "c_row_copy_and_writes": [
+        4036,
+        4036
+      ],
+      "c_row_drain": [
+        72340,
+        72340
+      ],
+      "dense_accumulate_read": [
+        0,
+        0
+      ],
+      "dense_accumulate_write": [
+        0,
+        0
+      ],
+      "dense_copy": [
+        0,
+        0
+      ],
+      "dense_drain": [
+        0,
+        0
+      ],
+      "dense_init_write": [
+        0,
+        0
+      ],
+      "key_and_row_initialization": [
+        72340,
+        72340
+      ],
+      "key_clear": [
+        0,
+        0
+      ],
+      "key_spill_reads": [
+        0,
+        0
+      ],
+      "key_spill_writes": [
+        0,
+        0
+      ]
+    },
+    "sram_logical_directions": {
+      "bitmap_read_bytes": 938767,
+      "bitmap_write_bytes": 796981,
+      "fifo_ops": 626154,
+      "free_ops": 626154,
+      "lookup_read_bytes": 669472,
+      "lookup_reset_bytes": 17902358,
+      "lookup_write_bytes": 1252308,
+      "row_read_bytes": 3128870,
+      "row_write_bytes": 3128870,
+      "state_read_bytes": 2677888,
+      "state_write_bytes": 5182504
+    },
+    "sram_peak": 61728,
+    "stats": {
+      "allocations": 313077,
+      "bitmap_reads": 938767,
+      "bitmap_writes": 796981,
+      "fifo_ops": 626154,
+      "free_ops": 626154,
+      "lookup_reads": 334736,
+      "lookup_reset_bytes": 17902358,
+      "lookup_writes": 626154,
+      "peak_overlap_bytes": 8974,
+      "peak_pending": 82,
+      "peak_row_bytes": 8190,
+      "peak_row_entries": 819,
+      "peak_slots": 82,
+      "reloads": 0,
+      "reuses": 312995,
+      "row_read": 3128870,
+      "row_spill_cells": 1,
+      "row_write": 3128870,
+      "slot_state_reads": 334736,
+      "slot_state_writes": 647813,
+      "sort_work": 2188087,
+      "spill_cells": 0,
+      "spills": 0,
+      "staged_records": 0,
+      "staging_peak": 0
+    },
+    "traffic": {
+      "row_drain_read": {
+        "adjacent64": 72384,
+        "crossings": 0,
+        "isolated64": 72384,
+        "logical_bytes": 72340,
+        "requests": 1
+      },
+      "row_spill_init": {
+        "adjacent64": 72384,
+        "crossings": 0,
+        "isolated64": 72384,
+        "logical_bytes": 72340,
+        "requests": 1
+      },
+      "row_state_write": {
+        "adjacent64": 64192,
+        "crossings": 0,
+        "isolated64": 64576,
+        "logical_bytes": 4036,
+        "requests": 1009
+      }
+    },
+    "width": 4
+  },
+  {
+    "case_id": "patch_2_2-C-F23-B0-M0-5B",
+    "demand": {
+      "active_contributions": 4348550,
+      "active_nonunity_contributions": 796819,
+      "active_unity_contributions": 3551731,
+      "address_index": 158640,
+      "adjacent_hits": 0,
+      "budget_kib": 64,
+      "cache_evictions": 147471,
+      "cache_hits": 33,
+      "cache_misses": 148405,
+      "cells": 9915,
+      "d2h_bytes": 34091886,
+      "edges": 148448,
+      "format": "B0",
+      "h2d_bytes": 27640641,
+      "inactive_contributions": 310,
+      "ingress_dram_bytes": 27640641,
+      "kernel_bytes": 271820028,
+      "map_lookup_bytes": 9538020,
+      "map_probes": 2384505,
+      "output": 34091886,
+      "output_nnz": 3779166,
+      "output_reorder": 0,
+      "oversized_streamed_edges": 263,
+      "partial_read": 100193990,
+      "partial_write": 106588655,
+      "peak_accumulator": 11614,
+      "peak_io_bytes": 16,
+      "peak_total_baseline_bytes": 64748,
+      "preload_bytes": 27640641,
+      "raw_contributions": 4348860,
+      "readback_bytes": 34091886,
+      "reload_events": 618,
+      "row_retire": 9915,
+      "schedule_control": 2325073,
+      "spill_events": 618,
+      "staging_read_bytes": 0,
+      "staging_write_bytes": 0,
+      "x_payload": 26087304,
+      "x_pointer": 2374480
+    },
+    "examples": {
+      "key_spill_init": [
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ]
+      ],
+      "key_state_read": [
+        [
+          3430,
+          5
+        ],
+        [
+          6175,
+          5
+        ],
+        [
+          27155,
+          5
+        ],
+        [
+          29290,
+          5
+        ],
+        [
+          5435,
+          5
+        ],
+        [
+          5690,
+          5
+        ],
+        [
+          10490,
+          5
+        ],
+        [
+          29975,
+          5
+        ],
+        [
+          21930,
+          5
+        ],
+        [
+          28945,
+          5
+        ],
+        [
+          37600,
+          5
+        ],
+        [
+          51875,
+          5
+        ]
+      ],
+      "key_state_rewrite": [
+        [
+          3430,
+          5
+        ],
+        [
+          6175,
+          5
+        ],
+        [
+          27155,
+          5
+        ],
+        [
+          29290,
+          5
+        ],
+        [
+          5435,
+          5
+        ],
+        [
+          5690,
+          5
+        ],
+        [
+          10490,
+          5
+        ],
+        [
+          29975,
+          5
+        ],
+        [
+          21930,
+          5
+        ],
+        [
+          28945,
+          5
+        ],
+        [
+          37600,
+          5
+        ],
+        [
+          51875,
+          5
+        ]
+      ],
+      "key_state_write": [
+        [
+          3430,
+          5
+        ],
+        [
+          5435,
+          5
+        ],
+        [
+          5690,
+          5
+        ],
+        [
+          6175,
+          5
+        ],
+        [
+          10490,
+          5
+        ],
+        [
+          21930,
+          5
+        ],
+        [
+          27155,
+          5
+        ],
+        [
+          29290,
+          5
+        ],
+        [
+          29975,
+          5
+        ],
+        [
+          130,
+          5
+        ],
+        [
+          2625,
+          5
+        ],
+        [
+          8625,
+          5
+        ]
+      ],
+      "row_drain_read": [
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ]
+      ],
+      "row_spill_init": [
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ],
+        [
+          0,
+          90425
+        ]
+      ],
+      "row_state_write": [
+        [
+          2790,
+          5
+        ],
+        [
+          5005,
+          5
+        ],
+        [
+          6850,
+          5
+        ],
+        [
+          9145,
+          5
+        ],
+        [
+          16240,
+          5
+        ],
+        [
+          17015,
+          5
+        ],
+        [
+          19795,
+          5
+        ],
+        [
+          20395,
+          5
+        ],
+        [
+          23660,
+          5
+        ],
+        [
+          27495,
+          5
+        ],
+        [
+          28175,
+          5
+        ],
+        [
+          29420,
+          5
+        ]
+      ]
+    },
+    "f": 23,
+    "force": false,
+    "format": "B0",
+    "kind_ids": {
+      "key_spill_init": 3,
+      "key_state_read": 5,
+      "key_state_rewrite": 6,
+      "key_state_write": 4,
+      "row_drain_read": 2,
+      "row_spill_init": 0,
+      "row_state_write": 1
+    },
+    "memory": "M0",
+    "ordered_sha256": "2bda3deea02a579f1ff1dcf604d551c50eb501369fd466c7c2916f6be5eb8dda",
+    "output_sha256": "41eaa3d9d0ba34589d064831579334a5494f1b49808f02eddfe4f26c61b78bf5",
+    "patch": null,
+    "policy": "C",
+    "reconciled": {
+      "c_row_copy_and_writes": [
+        5740760,
+        5740760
+      ],
+      "c_row_drain": [
+        100190900,
+        100190900
+      ],
+      "dense_accumulate_read": [
+        0,
+        0
+      ],
+      "dense_accumulate_write": [
+        0,
+        0
+      ],
+      "dense_copy": [
+        0,
+        0
+      ],
+      "dense_drain": [
+        0,
+        0
+      ],
+      "dense_init_write": [
+        0,
+        0
+      ],
+      "key_and_row_initialization": [
+        100823875,
+        100823875
+      ],
+      "key_clear": [
+        3090,
+        3090
+      ],
+      "key_spill_reads": [
+        3090,
+        3090
+      ],
+      "key_spill_writes": [
+        3090,
+        3090
+      ]
+    },
+    "sram_logical_directions": {
+      "bitmap_read_bytes": 8263533,
+      "bitmap_write_bytes": 8189255,
+      "fifo_ops": 7559568,
+      "free_ops": 7558332,
+      "lookup_read_bytes": 8697100,
+      "lookup_reset_bytes": 148137754,
+      "lookup_write_bytes": 15119136,
+      "row_read_bytes": 35384660,
+      "row_write_bytes": 35384660,
+      "state_read_bytes": 34788400,
+      "state_write_bytes": 65021728
+    },
+    "sram_peak": 64748,
+    "stats": {
+      "allocations": 3779784,
+      "bitmap_reads": 8263533,
+      "bitmap_writes": 8189255,
+      "fifo_ops": 7559568,
+      "free_ops": 7558332,
+      "lookup_reads": 4348550,
+      "lookup_reset_bytes": 148137754,
+      "lookup_writes": 7559568,
+      "peak_overlap_bytes": 11614,
+      "peak_pending": 348,
+      "peak_row_bytes": 8190,
+      "peak_row_entries": 819,
+      "peak_slots": 214,
+      "reloads": 618,
+      "reuses": 3779570,
+      "row_read": 35384660,
+      "row_spill_cells": 1108,
+      "row_write": 35384660,
+      "slot_state_reads": 4348550,
+      "slot_state_writes": 8127716,
+      "sort_work": 23921310,
+      "spill_cells": 7,
+      "spills": 618,
+      "staged_records": 0,
+      "staging_peak": 0
+    },
+    "traffic": {
+      "key_spill_init": {
+        "adjacent64": 633024,
+        "crossings": 0,
+        "isolated64": 633024,
+        "logical_bytes": 632975,
+        "requests": 7
+      },
+      "key_state_read": {
+        "adjacent64": 41344,
+        "crossings": 28,
+        "isolated64": 41344,
+        "logical_bytes": 3090,
+        "requests": 618
+      },
+      "key_state_rewrite": {
+        "adjacent64": 41344,
+        "crossings": 28,
+        "isolated64": 41344,
+        "logical_bytes": 3090,
+        "requests": 618
+      },
+      "key_state_write": {
+        "adjacent64": 41024,
+        "crossings": 28,
+        "isolated64": 41344,
+        "logical_bytes": 3090,
+        "requests": 618
+      },
+      "row_drain_read": {
+        "adjacent64": 100198656,
+        "crossings": 0,
+        "isolated64": 100198656,
+        "logical_bytes": 100190900,
+        "requests": 1108
+      },
+      "row_spill_init": {
+        "adjacent64": 100198656,
+        "crossings": 0,
+        "isolated64": 100198656,
+        "logical_bytes": 100190900,
+        "requests": 1108
+      },
+      "row_state_write": {
+        "adjacent64": 77525056,
+        "crossings": 69731,
+        "isolated64": 77944512,
+        "logical_bytes": 5740760,
+        "requests": 1148152
+      }
+    },
+    "width": 5
+  },
+  {
+    "case_id": "patch_2_2-C-F23-B0-M0-8B",
+    "demand": {
+      "active_contributions": 4348550,
+      "active_nonunity_contributions": 796819,
+      "active_unity_contributions": 3551731,
+      "address_index": 158640,
+      "adjacent_hits": 0,
+      "budget_kib": 64,
+      "cache_evictions": 147471,
+      "cache_hits": 33,
+      "cache_misses": 148405,
+      "cells": 9915,
+      "d2h_bytes": 45429384,
+      "edges": 148448,
+      "format": "B0",
+      "h2d_bytes": 27640641,
+      "inactive_contributions": 310,
+      "ingress_dram_bytes": 27640641,
+      "kernel_bytes": 407216409,
+      "map_lookup_bytes": 9538020,
+      "map_probes": 2384505,
+      "output": 45429384,
+      "output_nnz": 3779166,
+      "output_reorder": 0,
+      "oversized_streamed_edges": 263,
+      "partial_read": 160310384,
+      "partial_write": 170531144,
+      "peak_accumulator": 11614,
+      "peak_io_bytes": 16,
+      "peak_total_baseline_bytes": 64748,
+      "preload_bytes": 27640641,
+      "raw_contributions": 4348860,
+      "readback_bytes": 45429384,
+      "reload_events": 618,
+      "row_retire": 9915,
+      "schedule_control": 2325073,
+      "spill_events": 618,
+      "staging_read_bytes": 0,
+      "staging_write_bytes": 0,
+      "x_payload": 26087304,
+      "x_pointer": 2374480
+    },
+    "examples": {
+      "key_spill_init": [
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ]
+      ],
+      "key_state_read": [
+        [
+          5488,
+          8
+        ],
+        [
+          9880,
+          8
+        ],
+        [
+          43448,
+          8
+        ],
+        [
+          46864,
+          8
+        ],
+        [
+          8696,
+          8
+        ],
+        [
+          9104,
+          8
+        ],
+        [
+          16784,
+          8
+        ],
+        [
+          47960,
+          8
+        ],
+        [
+          35088,
+          8
+        ],
+        [
+          46312,
+          8
+        ],
+        [
+          60160,
+          8
+        ],
+        [
+          83000,
+          8
+        ]
+      ],
+      "key_state_rewrite": [
+        [
+          5488,
+          8
+        ],
+        [
+          9880,
+          8
+        ],
+        [
+          43448,
+          8
+        ],
+        [
+          46864,
+          8
+        ],
+        [
+          8696,
+          8
+        ],
+        [
+          9104,
+          8
+        ],
+        [
+          16784,
+          8
+        ],
+        [
+          47960,
+          8
+        ],
+        [
+          35088,
+          8
+        ],
+        [
+          46312,
+          8
+        ],
+        [
+          60160,
+          8
+        ],
+        [
+          83000,
+          8
+        ]
+      ],
+      "key_state_write": [
+        [
+          5488,
+          8
+        ],
+        [
+          8696,
+          8
+        ],
+        [
+          9104,
+          8
+        ],
+        [
+          9880,
+          8
+        ],
+        [
+          16784,
+          8
+        ],
+        [
+          35088,
+          8
+        ],
+        [
+          43448,
+          8
+        ],
+        [
+          46864,
+          8
+        ],
+        [
+          47960,
+          8
+        ],
+        [
+          208,
+          8
+        ],
+        [
+          4200,
+          8
+        ],
+        [
+          13800,
+          8
+        ]
+      ],
+      "row_drain_read": [
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ]
+      ],
+      "row_spill_init": [
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ],
+        [
+          0,
+          144680
+        ]
+      ],
+      "row_state_write": [
+        [
+          4464,
+          8
+        ],
+        [
+          8008,
+          8
+        ],
+        [
+          10960,
+          8
+        ],
+        [
+          14632,
+          8
+        ],
+        [
+          25984,
+          8
+        ],
+        [
+          27224,
+          8
+        ],
+        [
+          31672,
+          8
+        ],
+        [
+          32632,
+          8
+        ],
+        [
+          37856,
+          8
+        ],
+        [
+          43992,
+          8
+        ],
+        [
+          45080,
+          8
+        ],
+        [
+          47072,
+          8
+        ]
+      ]
+    },
+    "f": 23,
+    "force": false,
+    "format": "B0",
+    "kind_ids": {
+      "key_spill_init": 3,
+      "key_state_read": 5,
+      "key_state_rewrite": 6,
+      "key_state_write": 4,
+      "row_drain_read": 2,
+      "row_spill_init": 0,
+      "row_state_write": 1
+    },
+    "memory": "M0",
+    "ordered_sha256": "b922f4d16a0b25717e4e5a1de934442a5223b292e5f93f2768b2a6be8544a485",
+    "output_sha256": "7d5be303d222da72b93c566f2117b9192c3ec29ee24838f9046cdf0c8c6d4208",
+    "patch": null,
+    "policy": "C",
+    "reconciled": {
+      "c_row_copy_and_writes": [
+        9185216,
+        9185216
+      ],
+      "c_row_drain": [
+        160305440,
+        160305440
+      ],
+      "dense_accumulate_read": [
+        0,
+        0
+      ],
+      "dense_accumulate_write": [
+        0,
+        0
+      ],
+      "dense_copy": [
+        0,
+        0
+      ],
+      "dense_drain": [
+        0,
+        0
+      ],
+      "dense_init_write": [
+        0,
+        0
+      ],
+      "key_and_row_initialization": [
+        161318200,
+        161318200
+      ],
+      "key_clear": [
+        4944,
+        4944
+      ],
+      "key_spill_reads": [
+        4944,
+        4944
+      ],
+      "key_spill_writes": [
+        4944,
+        4944
+      ]
+    },
+    "sram_logical_directions": {
+      "bitmap_read_bytes": 8263533,
+      "bitmap_write_bytes": 8189255,
+      "fifo_ops": 7559568,
+      "free_ops": 7558332,
+      "lookup_read_bytes": 8697100,
+      "lookup_reset_bytes": 148137754,
+      "lookup_write_bytes": 15119136,
+      "row_read_bytes": 35384660,
+      "row_write_bytes": 35384660,
+      "state_read_bytes": 34788400,
+      "state_write_bytes": 65021728
+    },
+    "sram_peak": 64748,
+    "stats": {
+      "allocations": 3779784,
+      "bitmap_reads": 8263533,
+      "bitmap_writes": 8189255,
+      "fifo_ops": 7559568,
+      "free_ops": 7558332,
+      "lookup_reads": 4348550,
+      "lookup_reset_bytes": 148137754,
+      "lookup_writes": 7559568,
+      "peak_overlap_bytes": 11614,
+      "peak_pending": 348,
+      "peak_row_bytes": 8190,
+      "peak_row_entries": 819,
+      "peak_slots": 214,
+      "reloads": 618,
+      "reuses": 3779570,
+      "row_read": 35384660,
+      "row_spill_cells": 1108,
+      "row_write": 35384660,
+      "slot_state_reads": 4348550,
+      "slot_state_writes": 8127716,
+      "sort_work": 23921310,
+      "spill_cells": 7,
+      "spills": 618,
+      "staged_records": 0,
+      "staging_peak": 0
+    },
+    "traffic": {
+      "key_spill_init": {
+        "adjacent64": 1012928,
+        "crossings": 0,
+        "isolated64": 1012928,
+        "logical_bytes": 1012760,
+        "requests": 7
+      },
+      "key_state_read": {
+        "adjacent64": 39552,
+        "crossings": 0,
+        "isolated64": 39552,
+        "logical_bytes": 4944,
+        "requests": 618
+      },
+      "key_state_rewrite": {
+        "adjacent64": 39552,
+        "crossings": 0,
+        "isolated64": 39552,
+        "logical_bytes": 4944,
+        "requests": 618
+      },
+      "key_state_write": {
+        "adjacent64": 39232,
+        "crossings": 0,
+        "isolated64": 39552,
+        "logical_bytes": 4944,
+        "requests": 618
+      },
+      "row_drain_read": {
+        "adjacent64": 160332032,
+        "crossings": 0,
+        "isolated64": 160332032,
+        "logical_bytes": 160305440,
+        "requests": 1108
+      },
+      "row_spill_init": {
+        "adjacent64": 160332032,
+        "crossings": 0,
+        "isolated64": 160332032,
+        "logical_bytes": 160305440,
+        "requests": 1108
+      },
+      "row_state_write": {
+        "adjacent64": 73108160,
+        "crossings": 0,
+        "isolated64": 73481728,
+        "logical_bytes": 9185216,
+        "requests": 1148152
+      }
+    },
+    "width": 8
+  }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "patch": "patch_3_2",
+  "case": "bounded-A-F18-B0-M0-4B",
+  "status": "PASS",
+  "differing": [],
+  "output_sha256": "c7dc03944e63d017ccdc6e19aed96b2aa111a86698c7b53f595ba24966a389cf",
+  "index_ledger_sha256": "585340a39eddde5810bf71a73fadd0973b9b0fb13bc1773715e460aa14cf18bd"
+ },
+ {
+  "patch": "patch_3_5",
+  "case": "bounded-A-F23-C3-M1-5B",
+  "status": "PASS",
+  "differing": [],
+  "output_sha256": "af87b1748c4baf2f526fd07fce465257b02086e3c8908a6fe895d0940f2ec427",
+  "index_ledger_sha256": "14d486bb8088ed1c3d732121f7c407fd6c140b0881efb9f6b4b95b8cd6ed4c98"
+ },
+ {
+  "patch": "patch_5_5",
+  "case": "bounded-A-F23-B0-M0-8B",
+  "status": "PASS",
+  "differing": [],
+  "output_sha256": "2f744cbbc214356065fbaa888f77e4d975a17882a010e6094e93a39bbb5ddd26",
+  "index_ledger_sha256": "9461cd363c7d5151d281ad73dbb7e4313dc736c39ea0c1c0d69ae973e3dd9830"
+ }
+]

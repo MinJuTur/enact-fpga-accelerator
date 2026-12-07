@@ -1,0 +1,17 @@
+{
+    "previous":  {
+                     "passed":  150,
+                     "failed":  0,
+                     "seconds":  3.009
+                 },
+    "combined":  {
+                     "passed":  154,
+                     "failed":  0,
+                     "seconds":  2.179
+                 },
+    "new":  4,
+    "runner":  "python -B -m unittest -q with explicit module list",
+    "warnings":  [
+                     "anndata duplicate observation-name fixture warnings"
+                 ]
+}

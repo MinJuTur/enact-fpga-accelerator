@@ -1,0 +1,17 @@
+{
+  "combined": {
+    "failed": 0,
+    "passed": 162,
+    "seconds": 3.097
+  },
+  "existing": {
+    "failed": 0,
+    "passed": 158,
+    "seconds": 2.549
+  },
+  "new_tests": 4,
+  "runner": "Explicit experiment unittest modules, Python -B",
+  "warnings": [
+    "Known anndata duplicate observation names"
+  ]
+}

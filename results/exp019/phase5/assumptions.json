@@ -1,0 +1,13 @@
+{
+  "baseline": "Inherited Phase 4 A, B, C, exact input and output contract.",
+  "input_fingerprint": "Shared H5 hashed once per invocation, four source CSV hashes per development patch, X CSR and G0-D0 edge/weight hashes on fresh preparation.",
+  "memory": "M0 and M1 retain Phase 4 cache and common staging. B/C dirty-block variants reserve 80 B and reduce slots accordingly; C-wide increases the row reservation to 896 entries.",
+  "control": "Direct lookup keeps the DONE check. Dirty reset marks one bit per 32 genes; a cell scans the bitmap, clears the marked blocks, and accounts accesses. No generation wraparound.",
+  "physical": "64 B aligned working assumption. Phase 4 input price model uses packet section addresses and isolated miss requests; output stream shows contiguous and separately issued B records. Uncaptured dense-state addresses preclude a whole-kernel physical byte total.",
+  "host": "Serial timings exclude oracle, hashing and diagnostics. Prepared 1 warm-up and 5 repeats; raw 1 warm-up and 2 repeats. Raw system estimate sums raw preparation and prepared packet stages.",
+  "cpu": "Assignment C plus SciPy FP64 W@X, BLAS one thread. EXP-015 parallel 1/2/4 worker measurements are historical.",
+  "system_model": "EXP-015 nominal clock, II, rates and shared 1-slot pipeline; only the published input axes vary. Host checkpoints used without serial benchmarks are diagnostic timing. Model is uncalibrated against hardware.",
+  "supplementary_crossing_grid_GBps": [1, 2, 4, 8, 16, 32],
+  "b_compact_wire": "Analytical projection only. u16 gene and 0xffff end-of-cell marker, one marker per original row including empty rows; direct emission upon key completion. A complete validated wire implementation and measured costs remain separate.",
+  "c4": "BLOCKED; historical scoring rules unavailable."
+}

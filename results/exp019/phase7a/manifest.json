@@ -1,0 +1,142 @@
+{
+ "phase": "EXP-019 Phase 7-A",
+ "generated_utc": "2026-12-06T12:55:43.193957+00:00",
+ "kind": "post-hoc cost completion after Phase 6-B results; separate from the sealed evaluation",
+ "protocol_sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+ "protocol_frozen_before_development_runs": true,
+ "runner_sources_unchanged_since_development_run": true,
+ "changed_after_run": [],
+ "new_sources": {
+  "bounded_cell_drain.py": "c402a3118dd51396685fc30ed5b49901b7ac1bb2fba14fea8ed1a4484b89f9af",
+  "bounded_cell_index.py": "a46cb7a52b1041f8f25f1de20609d1f4bab2072847175950c3d6ed7609934a9b",
+  "cell_cost_audit.py": "12b1bc1203dbbf6991ecb2e92108e7ac861a9b6d52c077de0854dc4973f6b412",
+  "phase7a.py": "c8b80f910da7420e113d86c3089180019accef63adbec165d2a3a42e82a1083c",
+  "phase7a_cache_audit.py": "0e51d6b21e3b5b5fcbb7603b712ce541792dbd3c5b566ae8d4aa7dc329f22730",
+  "phase7a_report.py": "835a551efc9b35552f9651d8a24c378dc42d69d7f0a3b250abd4d2ec56bbbb65",
+  "test_bounded_cell.py": "2d0e58d47e0ada335b3d359c5e07a84192ad1d660440ed5a9d09d56684a1f9fa",
+  "phase7a_protocol.json": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f"
+ },
+ "sealed": {
+  "protocol": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+  "manifest": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+  "phase5": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+  "reference": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+  "holdout_checkpoints_checked": 170,
+  "holdout_checkpoints_changed": [],
+  "phase7_outputs_checked": 32,
+  "phase7_outputs_changed": [],
+  "sealed_sources": 118,
+  "artifacts": 6,
+  "phase7a_protocol_sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f"
+ },
+ "regression": {
+  "modules": 35,
+  "tests": 170,
+  "returncode": 0,
+  "ok": true
+ },
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS"
+ },
+ "acceptance": {
+  "PARTIAL": 2,
+  "PASS": 18
+ },
+ "commands": [
+  "python -B -m experiments.exp019.phase7a --data-root <local> --output results/tmp/exp019-phase7a/dev --workers 4",
+  "python -B -m experiments.exp019.phase7a --data-root <local> --output results/tmp/exp019-phase7a/replay --replay --workers 3",
+  "python -B -m experiments.exp019.phase7a_cache_audit --data-root <local> --output results/tmp/exp019-phase7a/cache-ablation",
+  "python -B -m experiments.exp019.phase7a_report --run results/tmp/exp019-phase7a/dev --replay results/tmp/exp019-phase7a/replay --output results/exp019/phase7a"
+ ],
+ "development_input_fingerprints": {
+  "patch_1_2": {
+   "bins": "d06f49d6aeb85deec980e804e9f20817702577153752cf9ff21a3abbd7492f25",
+   "cells": "1ea7de653d1cb55c4fc55b41612509cc123d8e1822744b74a87ef25734b57de8",
+   "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+   "lookup": "1a7c75b03967b96afef8704edd1862dbebbd0a3e5506d704eb3dc207098479d6",
+   "reference": "a5acd9db6386d9ebd4fccd9ebf5b0575d3904ca77e7637ebea6e3c8ee39b504e"
+  },
+  "patch_3_2": {
+   "bins": "6417dcb3d9cd4effde1215a618f06d2f6225c307ef3077dc0904b4e1b681e273",
+   "cells": "b63eb18d9485e97ea4f52c3d8ad25b5f16c6e861001cba8075ea1487ffc5bfe9",
+   "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+   "lookup": "2829f51548fe452e9a48483f7119f3655e3356cbcdaa00c3e3a08e4eeaed230c",
+   "reference": "19d30d38df23b34e6be7cca87680aa7b12a2f282a6fa747cd9decd6df23abf18"
+  },
+  "patch_3_5": {
+   "bins": "50bd57f50bb7599188e08b45c8defa55d76bbb6712eadd5c82227ee65f899286",
+   "cells": "bcc047b637862df7d9274500d2a9392bf307791635ee96593530fd2e18726caf",
+   "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+   "lookup": "5f92084daab2d6dec9432e61aa3fd74dc81948126ff2caf35b0732b8fa9deecd",
+   "reference": "c62559b01ff3ff99a1466508912a3550bec74baa5911f707bf4796d439803e2f"
+  },
+  "patch_5_5": {
+   "bins": "1d5e6319c9a700e8022998fca7284a7b95913d70f119cdf8b38341264d3501d9",
+   "cells": "13179dfe30760011591c8cc685d27c1d9c7566dfd535b16075c9984a59c6f58e",
+   "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+   "lookup": "55d1b50daf6a092f5a70577a01443374359e1c1c37994432b64f2cbb909b0e44",
+   "reference": "f4876a8b080933d93bf7dea0966a5dd769e80298246e5b1a1326c58e595caf0e"
+  }
+ },
+ "git": {
+  "head": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+  "branch": "main",
+  "status": [
+   "?? experiments/exp019/",
+   "?? results/exp019/"
+  ],
+  "staged": ""
+ },
+ "environment": {
+  "python": "3.11.9",
+  "note": "environment at Phase 7-A analysis time; the development run recorded python and BLAS threads in its raw manifest",
+  "raw_manifest_python": "3.11.9",
+  "raw_manifest_threads": {
+   "MKL_NUM_THREADS": "1",
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1"
+  }
+ },
+ "outputs": {
+  "acceptance.csv": "38afa2e99293f03ded6e09d2bdf130caa6d9b9886720a66025b668bf42f806bc",
+  "alternative-projections.csv": "6aa948b136f3971ecd48c0b5041ce87c047b74e19ccfa02b11a575983fdde84b",
+  "baseline-cost-comparison.csv": "00c78c8c756b2e784078e5be6d621651c0784f4d49593aa93245643027f2d76a",
+  "bc-index-sensitivity.csv": "ae672a685d4a2ad3388b1509725b0a0a939d2c8519975c33681b88099c183a2e",
+  "break-even.csv": "89df142e41a4540be11cf19e1df33f0507d9d8909bb3e074f73a34ec48e318fa",
+  "cache-ablation.csv": "24886ae7f4d96b33ca49410827fb24501fec02daafa0a80ebdcebcde1c126199",
+  "cache-hit-audit.csv": "a2a2b71e26d0b47b12a6835f6655122f77e387b2ba43c59ca0f9b2422f30f309",
+  "corrected-cost-ledger.csv": "a3cc21ba3b57188e7ed7a81f6452abca6dfbffec6111654658a0dae79e7d9cb5",
+  "corrected-pareto-comparison.csv": "2b542f0ff9eba96db0d388f50c773bcd047a0592b7697e64085db41afbdbd592",
+  "dev-index-ratios.json": "ec570c5476525ed0b1a30adc370dbcc97b5de76db83807bc422c490e15f0b726",
+  "development-run-manifest.json": "fb3afbd44a63561ad41bb2c44b472e6e04b2247ec0335f9e8ad77dc2dc885025",
+  "drain-contract.md": "fdb7a2a744ce14348b65d822c919884571252bab9e7dff7ae02feda24e5e45a9",
+  "drain-operation-counts.csv": "7a2f3a8a0e0435ddca259da136dab6f6154e6627a95507e112a6ce2aea21ca80",
+  "evidence-audit.md": "0d37ef46df8076ed3489a730bd15b85497ed9182cb2810fa8f70d7ac43f1513d",
+  "functional-validation.csv": "3ee485f0fc01475c3b63c427f2be27a4021d60f6afad479734b5c7f2f7b5ec75",
+  "gate-evaluation.csv": "53471a3e6d187f2aa699c0b92a14c0a8b48cd1b7abbabb1a369908b35950a5e1",
+  "handoff.md": "8e57cfee356d9b7e2062dfc04cdf23dd3dbc16158f40d0dda2d12745cfe35ad0",
+  "heldout-corrected-pareto.csv": "52915fc0588755dd1d7282fa47cd723fc9047fa9f6295fe51769d4b80529e437",
+  "heldout-posthoc-analysis.md": "d28c50313b508f32f7ddda57c630c1454ba5bea718c58e1a84ca81107ca7b51a",
+  "heldout-posthoc-estimate.csv": "1658b65c47b62f0a871a6d371dbd7a2211058f242e3c9955ffec8db8601acda8",
+  "host-envelope-dev.csv": "5b6d4551544def530c7fd1c0d367aed2439667afc27563fa90a8ab8c625f2f82",
+  "index-alternatives.md": "8f3498f566c314a78cbcc3ae56d49d5ab893e33fc224c16316702aa82bea12ce",
+  "lookup-operation-counts.csv": "54ad8d1185f69ae754ccb4e6e97b547df0810166f86cf229f04f59c1efdcec1c",
+  "memory-partition.csv": "56d11e732048cb626ee5aea26deaa32191337f67b2637040c247bad2f470a43c",
+  "missing-cost-inventory.csv": "817ec3b421fecd5798f0ee0c532a69af1e9126f33624703d47677bcaedf03070",
+  "phase7-peak-estimate-check.csv": "70c4e2e33435afc8b8c38f433824efcb7cff54580c55103dafbd80a4f8220ba2",
+  "protocol.json": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+  "protocol.sha256": "abfc4292dcb62c6049667e69ab6411a2d82972964fadb979cb5436a68bbac597",
+  "regression-results.json": "2bc61aa0b3a702a99c404fcd79183f937575aa5e539b75af796c1252fa2ddb42",
+  "reproducibility.json": "9c97bcc407ac0447c377cec5956dc7cf8732836ecea0efbe1bda8a289a864960",
+  "selected-index-contract.md": "f96edaa94e6fedfa94b63ed3b38ae3347ebb0bf52bd765144063d7563f674743",
+  "selection-limitations.md": "46fb84c75bfea46dd7cdb811597310ce1a9151aa496ffec63f9f9ac0ac90f006",
+  "sram-access-comparison.csv": "d9db029b0241dc670f175cfec1e4a69fa78a4cbed42c408794db65b3876df7ba",
+  "summary.md": "9feb43090efee0b7816c07959309951a0fc9c55b8e3c73230accfef2f17b4dea",
+  "system-ranks.csv": "4c8541a53517bd23c80c31923a9b57f42c4131c68dbfe012a8e11dae802e15b1",
+  "system-sensitivity.csv": "dcfb12709b22b97ab8b71c35823953bd93424ec073a31278ad6a85cab621c88b",
+  "updated-design-recommendation.md": "a66f10215ba941298458719fac8a31778ade39f274d03cf9d829434144373be2"
+ }
+}

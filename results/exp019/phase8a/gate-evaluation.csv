@@ -1,0 +1,7 @@
+gate,rule,result,evidence
+H1,"54/54 bit-exact, reference ledger unchanged, regression passes",PASS,"54/54; regression {'modules': 37, 'tests': 173, 'returncode': 0, 'ok': True}"
+H2,"fixed-structure peak <= 65,536 B (packed and byte-aligned) and region limits",PASS,max packed 53952 B
+H3,"peak active entries <= 3,072 everywhere (no spill)",PASS,max peak entries 2638
+H4 (fixed-structure/live peak),A not dominated; same-group B and C dominated,PASS,A not dominated: True; B/C dominated by A: True
+H4 (reserved bytes in use),A not dominated; same-group B and C dominated,PASS,A not dominated: True; B/C dominated by A: True
+H5,best prepared candidate is A in all eight scenarios; Host envelope overlap reported,PASS,first place is A in 8/8 scenarios; A tiers [1]

@@ -1,0 +1,25 @@
+case,scope,policy,fraction,format,memory,width,status,sha256,active,one_last_per_key,algorithm
+full-B-F18-B0-M0-4B,full,B,18,B0,M0,4,PASS,08b1a94d24b72879904263d92b9ecfeb3ae2f76e944f047ce5fb43b8b17a3c2a,4401076,3836572,independent decoded coordinates and stable last positions
+full-B-F18-C3-M1-4B,full,B,18,C3,M1,4,PASS,08b1a94d24b72879904263d92b9ecfeb3ae2f76e944f047ce5fb43b8b17a3c2a,4401076,3836572,independent decoded coordinates and stable last positions
+full-B-F23-B0-M0-5B,full,B,23,B0,M0,5,PASS,891267bcc186b18b9d8d2845f5e65262056da839da2518f776b53ff31b01e16c,4402481,3837729,independent decoded coordinates and stable last positions
+full-B-F23-B0-M0-8B,full,B,23,B0,M0,8,PASS,891267bcc186b18b9d8d2845f5e65262056da839da2518f776b53ff31b01e16c,4402481,3837729,independent decoded coordinates and stable last positions
+full-B-F23-C3-M1-5B,full,B,23,C3,M1,5,PASS,891267bcc186b18b9d8d2845f5e65262056da839da2518f776b53ff31b01e16c,4402481,3837729,independent decoded coordinates and stable last positions
+full-B-F23-C3-M1-8B,full,B,23,C3,M1,8,PASS,891267bcc186b18b9d8d2845f5e65262056da839da2518f776b53ff31b01e16c,4402481,3837729,independent decoded coordinates and stable last positions
+full-C-F18-B0-M0-4B,full,C,18,B0,M0,4,PASS,08b1a94d24b72879904263d92b9ecfeb3ae2f76e944f047ce5fb43b8b17a3c2a,4401076,3836572,independent decoded coordinates and stable last positions
+full-C-F18-C3-M1-4B,full,C,18,C3,M1,4,PASS,08b1a94d24b72879904263d92b9ecfeb3ae2f76e944f047ce5fb43b8b17a3c2a,4401076,3836572,independent decoded coordinates and stable last positions
+full-C-F23-B0-M0-5B,full,C,23,B0,M0,5,PASS,891267bcc186b18b9d8d2845f5e65262056da839da2518f776b53ff31b01e16c,4402481,3837729,independent decoded coordinates and stable last positions
+full-C-F23-B0-M0-8B,full,C,23,B0,M0,8,PASS,891267bcc186b18b9d8d2845f5e65262056da839da2518f776b53ff31b01e16c,4402481,3837729,independent decoded coordinates and stable last positions
+full-C-F23-C3-M1-5B,full,C,23,C3,M1,5,PASS,891267bcc186b18b9d8d2845f5e65262056da839da2518f776b53ff31b01e16c,4402481,3837729,independent decoded coordinates and stable last positions
+full-C-F23-C3-M1-8B,full,C,23,C3,M1,8,PASS,891267bcc186b18b9d8d2845f5e65262056da839da2518f776b53ff31b01e16c,4402481,3837729,independent decoded coordinates and stable last positions
+smoke-B-F18-B0-M0-4B,smoke,B,18,B0,M0,4,PASS,b4ddf558a2c863a5be2ecbe7531fc8dc436e4464ed2f2163e1f1ddad0825d85b,4981,4014,independent decoded coordinates and stable last positions
+smoke-B-F18-C3-M1-4B,smoke,B,18,C3,M1,4,PASS,b4ddf558a2c863a5be2ecbe7531fc8dc436e4464ed2f2163e1f1ddad0825d85b,4981,4014,independent decoded coordinates and stable last positions
+smoke-B-F23-B0-M0-5B,smoke,B,23,B0,M0,5,PASS,b4ddf558a2c863a5be2ecbe7531fc8dc436e4464ed2f2163e1f1ddad0825d85b,4981,4014,independent decoded coordinates and stable last positions
+smoke-B-F23-B0-M0-8B,smoke,B,23,B0,M0,8,PASS,b4ddf558a2c863a5be2ecbe7531fc8dc436e4464ed2f2163e1f1ddad0825d85b,4981,4014,independent decoded coordinates and stable last positions
+smoke-B-F23-C3-M1-5B,smoke,B,23,C3,M1,5,PASS,b4ddf558a2c863a5be2ecbe7531fc8dc436e4464ed2f2163e1f1ddad0825d85b,4981,4014,independent decoded coordinates and stable last positions
+smoke-B-F23-C3-M1-8B,smoke,B,23,C3,M1,8,PASS,b4ddf558a2c863a5be2ecbe7531fc8dc436e4464ed2f2163e1f1ddad0825d85b,4981,4014,independent decoded coordinates and stable last positions
+smoke-C-F18-B0-M0-4B,smoke,C,18,B0,M0,4,PASS,b4ddf558a2c863a5be2ecbe7531fc8dc436e4464ed2f2163e1f1ddad0825d85b,4981,4014,independent decoded coordinates and stable last positions
+smoke-C-F18-C3-M1-4B,smoke,C,18,C3,M1,4,PASS,b4ddf558a2c863a5be2ecbe7531fc8dc436e4464ed2f2163e1f1ddad0825d85b,4981,4014,independent decoded coordinates and stable last positions
+smoke-C-F23-B0-M0-5B,smoke,C,23,B0,M0,5,PASS,b4ddf558a2c863a5be2ecbe7531fc8dc436e4464ed2f2163e1f1ddad0825d85b,4981,4014,independent decoded coordinates and stable last positions
+smoke-C-F23-B0-M0-8B,smoke,C,23,B0,M0,8,PASS,b4ddf558a2c863a5be2ecbe7531fc8dc436e4464ed2f2163e1f1ddad0825d85b,4981,4014,independent decoded coordinates and stable last positions
+smoke-C-F23-C3-M1-5B,smoke,C,23,C3,M1,5,PASS,b4ddf558a2c863a5be2ecbe7531fc8dc436e4464ed2f2163e1f1ddad0825d85b,4981,4014,independent decoded coordinates and stable last positions
+smoke-C-F23-C3-M1-8B,smoke,C,23,C3,M1,8,PASS,b4ddf558a2c863a5be2ecbe7531fc8dc436e4464ed2f2163e1f1ddad0825d85b,4981,4014,independent decoded coordinates and stable last positions

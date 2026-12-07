@@ -1,0 +1,104 @@
+{
+  "phase": "8-A",
+  "status": "post-hoc verification written after the Phase 6-B holdout results and the Phase 7-A estimates were known; not the sealed Phase 6-B evaluation and not an independent holdout evaluation",
+  "scope": "Run the frozen Phase 7-A bounded interface A on the 54 sealed holdout A conditions and compare it with the preserved Phase 6-B A, B and C records",
+  "decisions_applied": [
+    "no compact B/C index implementation",
+    "bounded A structure from Phase 7-A is verified on the six holdout patches",
+    "4,096 slots and 3,072 maximum active entries are kept",
+    "whole-row LRU and the existing cache partition are kept; no cache removal or repartition"
+  ],
+  "sealed_references": {
+    "evaluation_protocol_sha256": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+    "source_manifest_sha256": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+    "phase5_protocol_sha256": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+    "pe_reference_sha256": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+    "phase6b_checkpoint_hash_record_sha256": "21484c9cb06f7f5e865c944d8bbc776aba4dc51064a9a2ff962d52d3638b7b78",
+    "phase6b_evaluation_matrix_results_sha256": "047b6c89251fab29e84c80bd1f10c7725c645fdb2cc6e071581d0fffc441bb47",
+    "phase7_manifest_sha256": "b001a7d69f67ec7b7d90171a8da8820fa6cad7061e342c03d6eaf7dd751de603",
+    "phase7a_protocol_sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+    "phase7a_manifest_sha256": "bdf0f99bd8ded17cd5b877ee1f034d2a701ff7f597cd024886e86ed0f776c282",
+    "phase7a_posthoc_estimate_sha256": "1658b65c47b62f0a871a6d371dbd7a2211058f242e3c9955ffec8db8601acda8"
+  },
+  "frozen_phase7a_sources": {
+    "bounded_cell_drain.py": "c402a3118dd51396685fc30ed5b49901b7ac1bb2fba14fea8ed1a4484b89f9af",
+    "bounded_cell_index.py": "a46cb7a52b1041f8f25f1de20609d1f4bab2072847175950c3d6ed7609934a9b",
+    "phase7a.py": "c8b80f910da7420e113d86c3089180019accef63adbec165d2a3a42e82a1083c",
+    "phase7a_report.py": "835a551efc9b35552f9651d8a24c378dc42d69d7f0a3b250abd4d2ec56bbbb65",
+    "test_bounded_cell.py": "2d0e58d47e0ada335b3d359c5e07a84192ad1d660440ed5a9d09d56684a1f9fa",
+    "cell_cost_audit.py": "12b1bc1203dbbf6991ecb2e92108e7ac861a9b6d52c077de0854dc4973f6b412"
+  },
+  "frozen_structure": {
+    "interface": "A, cell-level completion, output and release",
+    "slots": 4096,
+    "max_entries": 3072,
+    "hash": "((gene * 0x9E3779B1) mod 2^32) >> 20, linear probing",
+    "entry_logical_bits": {"F18": 62, "F23": 67},
+    "state_bits": {"F18": 30, "F23": 35},
+    "packed_table_bytes": {"F18": 31744, "F23": 34304},
+    "byte_aligned_table_bytes": {"F18": 32768, "F23": 36864},
+    "access_unit_bytes": {"F18": 8, "F23": 9},
+    "presence_bitmap_bytes": 2264,
+    "index_control_bytes": 32,
+    "input_cache": "unchanged whole-row LRU, 15,984 B (M0) and 15,960 B (M1)",
+    "spill": "unchanged external dense row; pre-check and flush as in Phase 7-A"
+  },
+  "conditions": {
+    "source": "sealed Phase 6-A evaluation matrix rows with interface A, in the sealed patch and matrix order",
+    "patches": ["patch_1_5", "patch_2_2", "patch_6_3", "patch_2_1", "patch_6_1", "patch_5_1"],
+    "per_patch": ["F18/B0/M0/4B", "F18/C3/M1/4B", "F23/B0/M0/8B", "F23/C3/M1/8B", "F23/B0/M0/5B", "F23/C3/M1/5B",
+                  "F18/B0/M1/4B", "F23/B0/M1/8B", "F23/B0/M1/5B"],
+    "expected_total": 54,
+    "expected_by_role": {"primary": 24, "storage_sensitivity": 12, "partition_control": 18},
+    "reused_not_rerun": "B and C (108 conditions) from the Phase 6-B checkpoints after hash verification"
+  },
+  "verification_per_condition": [
+    "independent integer CSR oracle: indptr, indices, values, overflow, plus Phase 2-B CSR hashes",
+    "reference Phase 6-B A record: demands except peak fields, events, cache trace hash, packet hash, output hash, CSR hashes",
+    "no duplicate, missing or residual state; I11 overflow 0; D2H length equals the payload",
+    "fixed-structure peak, live peak and ingress bound at most 65,536 B; region limits of the carrier partition",
+    "index entries equal output entries when no spill occurs",
+    "every drained row equals the reference row of the same cell"
+  ],
+  "ledger": {
+    "lookup": "contributions, inserts, hits, probes, mean/max probe length, probe-length histogram, entry writes, bitmap read-modify-writes",
+    "drain": "scan words, nonzero words, per-entry probes (histogram), clears, empty cells",
+    "spill": "pre-check lookups, flushes, flush entries and scan words",
+    "model_mapping": "same as Phase 7-A: lookup_reads = all probes, lookup_writes = entry writes + clears, bitmap bytes; 1 ns per operation and 8 B per ns as in Phase 5; divided by the scenario lookup rate",
+    "storage": "bit-packed logical table versus byte-aligned 8 B / 9 B entries, both checked against the original accumulator region"
+  },
+  "system_model": {
+    "scenarios": "the sealed eight scenarios of Phase 6-A",
+    "host_reuse": "Phase 6-B Host and CPU measurements are reused for a condition only if its packet SHA-256, output SHA-256 and CSR hashes equal the Phase 6-B A record; otherwise not reused",
+    "index_service_scale": [1.0, 0.25, 0.0625, 0.015625, 2.0, 4.0, 8.0, 16.0, 32.0],
+    "break_even": "scale on the index operations of A at which prepared nominal makespan equals the fastest C candidate and the fastest B candidate, by bisection",
+    "no_retuning": "no rate or scenario is adjusted after seeing the results"
+  },
+  "comparison_scope": {
+    "B_C": "Phase 6-B dirty-32 B and C records, unchanged",
+    "definitions": "two separate Pareto definitions: (1) fixed-structure peak for A against the Phase 6-B peak for B and C; (2) reserved bytes in use for A against 65,536 minus unused for B and C. They are never mixed",
+    "sensitivity": "the Phase 7-A compact-index lower bound for B and C is kept as a limitation and not implemented"
+  },
+  "forced_fixtures": {
+    "module": "phase8a_fixtures.py",
+    "cases": ["F18/4B B0 M0", "F23/5B B0 M0", "F23/8B B0 M0", "F18/4B C3 M1", "F23/8B B0 M1"],
+    "checks": "3,072-entry boundary, pre-check refinement without spill, spill with 1,536 resident entries, sticky overflow before spill, stale state, deterministic digest"
+  },
+  "replay_cases": ["patch_2_1-A-F18-B0-M0-4B", "patch_1_5-A-F23-C3-M1-5B", "patch_6_3-A-F23-B0-M0-8B", "patch_5_1-A-F18-C3-M1-4B"],
+  "replay_rule": "same command in a separate process and output folder; compare packet, cache, output, CSR, index ledger, probe histograms, partition, events and the fixed-Host timeline hash; wall times excluded",
+  "gates": {
+    "H1": "54/54 bit-exact, reference ledger unchanged, regression passes",
+    "H2": "fixed-structure peak at most 65,536 B for packed and for byte-aligned entries; aligned structures fit the original accumulator region",
+    "H3": "peak active entries at most 3,072 in every condition (no spill); otherwise reported as spill with its costs",
+    "H4": "under each Pareto definition separately: A not dominated, same-group B and C dominated",
+    "H5": "A first among the interface tiers in the sealed nominal prepared makespan and in all eight scenarios; Host envelope overlap reported",
+    "H6": "Phase 7-A estimates versus executed values reported without a threshold",
+    "outcome": "The A recommendation is kept only if H1-H3 hold and H4 and H5 are reported as they are; a failed gate is reported and no design change follows in this phase"
+  },
+  "interpretation_limits": [
+    "post-hoc check on already published holdout data from the same tissue; not independent",
+    "Python functional model; no clock, II, port, banking, resource or power claim",
+    "common input-cache tag and LRU maintenance remains unpriced for A, B and C",
+    "C4 remains BLOCKED"
+  ]
+}

@@ -1,0 +1,16 @@
+id,component,applies,code,status,counted,missing,treatment
+M01,Gene ordinal to accumulated entry (search / insert),A,experiments/exp012/whole_cell.py:343;experiments/exp012/whole_cell.py:354,6,Entry capacity only (gene 32 b + state bits per entry in Layout.accumulator),"Search method, probes, insert work and its SRAM reads. A uses an unbounded Python dict",Finite open-addressing table inside the accumulator region; probes and writes counted
+M02,Gene lookup,"B,C",experiments/exp019/interface_kernel.py:170,1,"Direct u16 lookup read per contribution, lookup write per allocation and completion, dirty-32 bitmap",Nothing beyond the shared items M09 and M10,Unchanged; not double counted
+M03,SRAM read/write of the accumulated state per contribution,A,experiments/exp019/summarize_heldout.py:89,4,None. A has no internal SRAM access ledger (known_sram_data_access_bytes is None for A),One state read and one state write per contribution,Entry read per probe and entry write per update
+M04,Slot state read/write per contribution,"B,C",experiments/exp019/interface_kernel.py:176,1,slot_state_reads and slot_state_writes (8 B each),-,Unchanged
+M05,Index capacity and structure space,A,experiments/exp012/formats.py:79,3,Bit-packed entries and a 16 B row descriptor,"Hash slack, presence bitmap and index control are not reserved","Table 4,096 slots, bitmap 2,264 B and 32 B control reserved explicitly"
+M06,Index space of B/C,"B,C",experiments/exp019/interface_kernel.py:214,1,"36,170 B lookup plus 80 B bitmap plus 64 B control reserved; per-cell reset bytes counted",-,Unchanged
+M07,Cell reset / stale-state clearing,A,experiments/exp012/whole_cell.py:393,4,None (a dict entry is discarded),Clearing of entries and presence state,Entries and bitmap cleared while draining; clear writes counted; stale-state assertion
+M08,Cell reset of B/C,"B,C",experiments/exp019/interface_kernel.py:215,1,lookup_reset_bytes,-,Unchanged
+M09,Drain ordering (canonical gene order),A,experiments/exp012/whole_cell.py:399,5,DRAM output writes only,Any sorting or scanning work and SRAM reads,"Presence-bitmap scan in gene order; scan words, probes and clears counted"
+M10,Drain ordering of C,C,experiments/exp019/interface_kernel.py:208,1,sort_work comparisons for on-chip rows; fallback rows use the dense scan,-,Unchanged
+M11,Drain ordering of B,B,experiments/exp019/architecture_variants.py:71,1,Host sort is part of the measured Host post time,-,Unchanged
+M12,External dense-row fallback,"A,C",experiments/exp019/integrated_kernel.py:180,1,"Init write, RMW per update and drain scan in the DRAM ledger",-,Unchanged; index flush cost added
+M13,Input cache tag lookup and LRU order maintenance,"A,B,C",experiments/exp012/whole_cell.py:228,2,Row descriptor bytes in the cache capacity,Tag search and LRU list operations,"Common to all interfaces; not changed, listed as a limitation"
+M14,Packet map probes,"A,B,C",experiments/exp019/integrated_kernel.py:141,1,map_probes and map_lookup_bytes (DRAM sensitivity ledger),-,Unchanged
+M15,PE accumulate service time,"A,B,C",experiments/exp019/cost_model.py:93,1,EXP-015 accumulate and unity rates in kernel service time,-,Unchanged; no double counting

@@ -1,0 +1,11 @@
+stage,existing_source,integration_module,phase3_contract
+data,experiments.exp015.host,phase3,Assignment C G0-D0 feature ordinal
+scheduling,experiments.exp012.workload,integrated_host,B3 cell ordinal and cell last
+packet,experiments.exp014.compressed and exp015.optimized_host,integrated_host,B0/C3 native F18/F23 header
+decoder,experiments.exp014.packed_access,integrated_kernel,Route B misses fetch raw pointer and entry ranges
+cache,experiments.exp014.phase4_models.TracedB3,integrated_kernel,whole-row LRU plus staging
+arithmetic,experiments.exp019.pe,integrated_kernel,common independent fixed-point PE
+retirement,experiments.exp012.whole_cell,integrated_kernel,cell-level lifecycle and dense external fallback
+serialization,experiments.exp019.serialization,integrated_output,legacy F18 and F23 5/8B candidates
+event_model,experiments.exp015.async_model and model,integrated_system,shared single slot and downstream priority
+oracle,experiments.exp012.validation and Phase 2-B,phase3,bit-exact arrays and prior digests

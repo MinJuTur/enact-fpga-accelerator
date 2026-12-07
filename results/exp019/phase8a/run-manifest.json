@@ -1,0 +1,68 @@
+{
+  "head": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+  "inputs": {
+    "patch_1_5": {
+      "bins": "68a7ae44c14ed9c8886add3116d140be16b8251d5a243e7b39e0c8e37a1fb1b8",
+      "cells": "36537d5291c6cf8ff046deb048ed338d2ed672d0abe48cc88ec257d8011f437c",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "6714761e4c8b906c309d45d5251e1991412da1b76348d9660b26423c61f19cad",
+      "reference": "fc81a711e0253c8a8a17829aacb167b611ede5573a466f45e817aa00cc327e88"
+    },
+    "patch_2_1": {
+      "bins": "5dfc8bc16f92a7c31e4e0c7040c6408f6dade8da1366e1094ee7865bad561740",
+      "cells": "4fd5610f3f0178d78f4ac3e4e4e821875fc5832d5c17916e371b92f65e93caad",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "a99f890e6877b83006118faf91164f9344711b0d2e2163c712a1fc8cbeffc8a4",
+      "reference": "fcefe88b97fd09373bab0744c7e011e9e09255f43c19c74502691975e27cff7d"
+    },
+    "patch_2_2": {
+      "bins": "09070104e056965114a4256822e17e50593cf392b3e721d1099b9a413ee6eebc",
+      "cells": "e539ca6f932aaac296b89b38ca2056307bec83f6bb66b87d900a5736bbce0342",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "c2d8b89e6135daf8e099e176c5ab90008e30bf28fa243924ceeb5149cb8f2dbe",
+      "reference": "122b4f514d574535d8f6fc792dd12087c0d57fa9948bdff1a604fcc6de324623"
+    },
+    "patch_5_1": {
+      "bins": "b183b3b8d551400d7efe7f4c00d2b2c4a47b31c00c8e4563f7c06f92f9fe98e3",
+      "cells": "0c853d94e4bc92d8bd6d38cde01e684acf311c81f87b573335a17c537bbf1fa5",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "f5f13230f84d6c1a8f221a65e3fdb80ced28953aa887cbda1c3cd2fe489c0005",
+      "reference": "d0820ce63f6417c021fe5f0dd5deacfb77820cf96940e9707e5f123199e6f2d3"
+    },
+    "patch_6_1": {
+      "bins": "b7cc7c902305c20a65715a7c7ecfedb5bbc5053d55800eac9e00f060266f547e",
+      "cells": "c413c841266bf36dd844cec82ee837cbf8a02d6e9de7466530901d4506ea5128",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "c0ff481af2f8507a70da0ff84ac44ec381963e5b7a477b57af6fbbccaefd6282",
+      "reference": "d2de4e2ea1e911a70f9df543c8e39cb224e7703ace61326a3dced733b787e9bc"
+    },
+    "patch_6_3": {
+      "bins": "a2466991d6654ea4656035b744e26be148cbe5e7ed9f7d75674f261ff07fd314",
+      "cells": "05a6711d35ef43a39d8fb544d453cec30b954f58122355fc47d1640c1bf85f30",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "191708d1bb6f1d66784e97d921e20b6564968acd35abfd0b31be7ff37f931374",
+      "reference": "1096dd66952afc7fa01411fcf0f218aaf593d82447abf33629ba9fae5909728f"
+    }
+  },
+  "phase7a_protocol_sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+  "protocol_sha256": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea",
+  "python": "3.11.9",
+  "sources": {
+    "bounded_cell_drain.py": "c402a3118dd51396685fc30ed5b49901b7ac1bb2fba14fea8ed1a4484b89f9af",
+    "bounded_cell_index.py": "a46cb7a52b1041f8f25f1de20609d1f4bab2072847175950c3d6ed7609934a9b",
+    "cost_model.py": "d3001392bdec7a1ed135743e0041ff71afaa3905b2cc695b56c10b1649fd451a",
+    "integrated_host.py": "e2e25773eca6ffd315d9089a098c620bea7ee0fcf653afce523801f99bf60061",
+    "integrated_kernel.py": "96288b7cdecf85ffbbf6d208114039833ff90995789b60513051650fb6f2d1fc",
+    "integrated_output.py": "8e40ebf685f54bd702c4131e99370bd7977518273b9104492b62cf092cbd2416",
+    "phase5.py": "772bc370d3d74dcd3596a82a489fbe3a13af9084293912853e69a46ecd622e8b",
+    "phase6b.py": "a0445fcbba727db984d595aced864f8507d2b65156571150b6c5d205d99aebd5",
+    "phase8a.py": "5d5c5983436a95bb5cdc78af6101cc09ab5421660b5414f362a84eb9d693b0f2",
+    "phase8a_fixtures.py": "259a5a0bc5f0d08912716423772855c4762c1cd3d185f7a98d110eade8ab7d66",
+    "phase8a_protocol.json": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea"
+  },
+  "threads": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "main": {
+    "head": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+    "status": "## main...origin/main\n?? experiments/exp019/\n?? results/exp019/",
+    "python": "3.11.9",
+    "sources": {
+      "interface_contract.md": "60a2461335c5b21e1aa7f7fbcca5e71b2a18b95805b4b7c790d71613372d2850",
+      "interface_kernel.py": "0576881b32e1eafdd5a305e712adf82a006f31a04b04852b83a90cfc40b4fe63",
+      "interface_output.py": "3f852e6da81f61ee592a72a0174b42a49418b65ec7112af0568febef9b50e87d",
+      "interface_system.py": "0b55df6f56cd4e95ebc81ff25b6fec94b66a5b2aa1ccc69efc51a901989c9cfb",
+      "key_last.py": "d0f97d668a51734241d85bcf7642e5e4d07d61077ba0fab1924aef1b58d06aab",
+      "phase4.py": "db1d1292cd9fa6af834a98f89b974415d5273613c76be16bb2a9b342ef3ab5db",
+      "phase4_protocol.json": "d7139e7767e947386b4529d3d9249ef0c4248bc4a3c8fb3408e7828003145e35",
+      "test_interfaces.py": "b6350dd26ec0acc2084375be2e42cd34afbfd9c67c351ba65988c164590d6996"
+    },
+    "input": {
+      "bins": "6417dcb3d9cd4effde1215a618f06d2f6225c307ef3077dc0904b4e1b681e273",
+      "cells": "b63eb18d9485e97ea4f52c3d8ad25b5f16c6e861001cba8075ea1487ffc5bfe9",
+      "reference": "19d30d38df23b34e6be7cca87680aa7b12a2f282a6fa747cd9decd6df23abf18",
+      "lookup": "2829f51548fe452e9a48483f7119f3655e3356cbcdaa00c3e3a08e4eeaed230c",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+    },
+    "workers": 4,
+    "representative": false,
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "wall_ns": 611331542400,
+    "coordinator_peak_wset": 106115072
+  },
+  "replay": {
+    "head": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+    "status": "## main...origin/main\n?? experiments/exp019/\n?? results/exp019/",
+    "python": "3.11.9",
+    "sources": {
+      "interface_contract.md": "60a2461335c5b21e1aa7f7fbcca5e71b2a18b95805b4b7c790d71613372d2850",
+      "interface_kernel.py": "0576881b32e1eafdd5a305e712adf82a006f31a04b04852b83a90cfc40b4fe63",
+      "interface_output.py": "3f852e6da81f61ee592a72a0174b42a49418b65ec7112af0568febef9b50e87d",
+      "interface_system.py": "0b55df6f56cd4e95ebc81ff25b6fec94b66a5b2aa1ccc69efc51a901989c9cfb",
+      "key_last.py": "d0f97d668a51734241d85bcf7642e5e4d07d61077ba0fab1924aef1b58d06aab",
+      "phase4.py": "db1d1292cd9fa6af834a98f89b974415d5273613c76be16bb2a9b342ef3ab5db",
+      "phase4_protocol.json": "d7139e7767e947386b4529d3d9249ef0c4248bc4a3c8fb3408e7828003145e35",
+      "test_interfaces.py": "b6350dd26ec0acc2084375be2e42cd34afbfd9c67c351ba65988c164590d6996"
+    },
+    "input": {
+      "bins": "6417dcb3d9cd4effde1215a618f06d2f6225c307ef3077dc0904b4e1b681e273",
+      "cells": "b63eb18d9485e97ea4f52c3d8ad25b5f16c6e861001cba8075ea1487ffc5bfe9",
+      "reference": "19d30d38df23b34e6be7cca87680aa7b12a2f282a6fa747cd9decd6df23abf18",
+      "lookup": "2829f51548fe452e9a48483f7119f3655e3356cbcdaa00c3e3a08e4eeaed230c",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c"
+    },
+    "workers": 4,
+    "representative": true,
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "wall_ns": 501671798500,
+    "coordinator_peak_wset": 1552203776
+  },
+  "publisher_sha256": "9f7cbb2806e3970f2d1a400db9f43f143496e7460d1196049eb88f2d872d25a1",
+  "diagnostics_sha256": "e72c4d89f52378c43fceeb75eebe2e94421bb7398dcd95c78eb399b23ca04aef"
+}

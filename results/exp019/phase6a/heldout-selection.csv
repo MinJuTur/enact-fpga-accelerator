@@ -1,0 +1,7 @@
+patch,cells,contributions,shared_bin_fraction_linked,output_nnz,output_nnz_per_cell,common_history,eligible,exclusion,stratum,fallback
+patch_1_5,4645,334748,0.0382380872576951,313089,67.40344456404736,EXP-011 workload and Phase 2-B precision,True,,low/small,False
+patch_2_2,9915,4348860,0.09291546306667453,3779404,381.18043368633386,EXP-011 workload and Phase 2-B precision,True,,low/large,False
+patch_6_3,2363,1536932,0.11220006759040216,1292605,547.0186203977994,EXP-011 workload and Phase 2-B precision,True,,middle/small,False
+patch_2_1,7974,6376834,0.13050701858722022,5408881,678.3146476047153,EXP-011 workload and Phase 2-B precision,True,,middle/large,False
+patch_6_1,827,372082,0.14512291831879462,314437,380.21402660217655,EXP-011 workload and Phase 2-B precision,True,,high/small,False
+patch_5_1,13282,8251878,0.13588135921422514,6950626,523.3117000451739,EXP-011 workload and Phase 2-B precision,True,,high/large,False

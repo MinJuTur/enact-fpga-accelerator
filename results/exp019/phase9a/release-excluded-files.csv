@@ -1,0 +1,15 @@
+path,present_locally,bytes,sha256,description,reason,handling,review_needed
+results/exp019/phase2b/error-cases.csv,True,95677647,8f49b07719aaf58a8eb13bc18fcfc8e17cb4bc8ffc51f6f4c308533b0c7e1746,"derived per-cell data, 95.7 MB, 744,950 rows",size and per-cell detail; no code or test reads it,not staged; stays in the working tree,yes
+results/exp019/phase5/environment.json,True,824,dae6a201bf3a5ed99a1ae237cf55ee9fb6a9929c92e2ce64d9d5e41601ef1183,"machine description (CPU, RAM, package versions)",kept out until the owner confirms; versions are published in the reproducibility guide,not staged; stays in the working tree,yes
+results/exp019/phase6b/environment.json,True,826,307332075a532169a6fde36ba341d3b0e4593e56bfe90c3863e8109d2fef4881,"machine description (CPU, RAM, package versions)",kept out until the owner confirms; versions are published in the reproducibility guide,not staged; stays in the working tree,yes
+results/exp019/phase7/contributions.md,True,3626,4487981cd52de03d2431523b71acd892da48e9aeb21a6a8ccb9d299a6298121a,team contribution statement from Phase 7 (same kind of content as the Phase 8-B file),needs review by both researchers; its own text says the final wording requires their review,not staged; stays in the working tree,yes
+results/exp019/phase8b/contributions.md,True,5920,03ad742325107e2e8cae0bb325353be07f54eff05b09fb00375a1b54547cfdfc,team contribution statement based on a private report,needs review by both researchers (Phase 8-B criterion 13 is PARTIAL),not staged; stays in the working tree,yes
+results/exp019/phase8b/experiment-record-draft.md,True,2558,f42f43a3c6b2c714c51c374b1166f66c972875a2bff5acec4496381c69eb0b1a,draft of the shared experiment record,belongs to the shared record; needs review before any publication,not staged; stays in the working tree,yes
+results/exp019/phase8b/joint-research-document-draft.md,True,2514,a2b6d35a918a26f531f7c492e93326b9ba400b0cdb2cf2e37dff79c52bfd3ff7,joint research document draft,needs review by both researchers,not staged; stays in the working tree,yes
+results/tmp/,,,,"raw per-condition checkpoints, Host JSON, scratch, snapshots",large local data; git-ignored,local only; not touched,no
+references/exp019_yeji_pe_reference.md,,,,private report-based PE reference (SHA-256 in the manifest of Phase 6-A),private reference of a team member; never copied or published,git-ignored by .git/info/exclude; not touched,no
+<local ENACT supporting files>,,,,"H5, geometry, lookup, reference CSV",raw input data; redistribution rights are not established by public availability,outside the repository; passed by --data-root,no
+".venv/, C:/dev/venvs/",,,,virtual environments,local environment,git-ignored or outside the repository,no
+**/__pycache__/,,,,Python byte-code,build artifact,git-ignored,no
+.idea/,,,,IDE settings,machine-specific,git-ignored,no
+<external paper PDFs>,,,,licensed reference PDFs,redistribution not allowed,none present; *.pdf is git-ignored,no
