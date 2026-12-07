@@ -1,0 +1,4 @@
+case,scope,fraction,format,memory,width,checks,status,legacy_service,kernel_bytes,control_increment,same_scope_peak,actual_peak
+full-F18-B0-M0-4B,full,18,B0,M0,4,34,PASS,MATCH,62311756,16,30251,30267
+full-F18-B0-M1-4B,full,18,B0,M1,4,34,PASS,MATCH,62311988,16,30347,30363
+full-F18-C3-M1-4B,full,18,C3,M1,4,34,PASS,MATCH,52156764,16,30347,30363

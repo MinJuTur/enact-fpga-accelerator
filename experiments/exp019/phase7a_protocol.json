@@ -1,0 +1,105 @@
+{
+  "phase": "7-A",
+  "status": "post-hoc cost completion written after Phase 6-B results were known; not part of the sealed Phase 6-A/6-B evaluation",
+  "scope": "Complete the unpriced gene index and drain ordering of interface A, then re-check the Phase 7 interface decision on the development cohort only",
+  "sealed_references": {
+    "evaluation_protocol_sha256": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+    "source_manifest_sha256": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+    "phase5_protocol_sha256": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+    "pe_reference_sha256": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84"
+  },
+  "designs_considered": {
+    "H": {
+      "name": "hash accumulator with presence-bitmap drain",
+      "decision": "executed (primary)",
+      "reason": "Entries already carry a 32-bit gene in Layout.accumulator, so the table needs no extra index memory; it fits the existing accumulator region; drain order comes from a bitmap scan, not a sort"
+    },
+    "D": {
+      "name": "direct gene-to-slot index (u16 x 18,085 = 36,170 B) plus dense gene-free entries plus presence bitmap",
+      "decision": "capacity diagnostic and exact operation counts derived from the executed H stream; not executed",
+      "reason": "Fixed 36,170 B index leaves 9,470 B for entries inside the accumulator region, about 2,521 F18 or 2,161 F23 entries; the largest observed rows are 2,371 genes (development patch_5_5) and 2,638 genes (holdout patch_2_1), so F23 would spill in development and both would spill in the holdout unless the input cache is reduced"
+    },
+    "S": {
+      "name": "sorted entry array with binary search and shifting insert",
+      "decision": "projected counters on one condition only (patch_3_2, F18, B0, M0); not executed as an accumulator",
+      "reason": "Drain needs no sort but inserts move on average half the live entries"
+    },
+    "HS": {
+      "name": "hash table drained by a comparison sort",
+      "decision": "rejected",
+      "reason": "Needs sort scratch and about n log2 n comparisons per cell; the bitmap scan gives canonical order with a fixed 283-word read per non-empty cell"
+    },
+    "dense": {
+      "name": "gene-indexed dense accumulator in SRAM",
+      "decision": "rejected",
+      "reason": "18,085 x 30 bit = 67,819 B (F18) and 18,085 x 35 bit = 79,122 B (F23) exceed 65,536 B"
+    },
+    "CAM": {
+      "name": "content-addressable accumulator",
+      "decision": "rejected",
+      "reason": "No resource or timing model exists in this project; would be an unpriced assumption"
+    }
+  },
+  "selected_structure": {
+    "slots": 4096,
+    "max_entries": 3072,
+    "load_factor_limit": 0.75,
+    "hash": "((gene * 0x9E3779B1) mod 2^32) >> 20",
+    "probing": "linear, wrap-around",
+    "empty_marker": "gene field 0xFFFFFFFF",
+    "entry": "gene 32 b + state 30 b (F18) or 35 b (F23), bit-packed; accounted as ceil(entry_bits/8) B per access (8 B F18, 9 B F23)",
+    "table_bytes": {"F18": 31744, "F23": 34304},
+    "presence_bitmap": "18,085 bits in 283 words of 8 B = 2,264 B",
+    "index_control_bytes": 32,
+    "drain": "read all 283 bitmap words of a non-empty cell, probe each present gene in ascending order, emit, then clear entries and nonzero bitmap words",
+    "spill": "pre-check when entries + row length exceeds 3,072: count missing genes by probing (counted); if entries + missing exceeds 3,072 flush the index (scan, probes, clears counted) and let the unchanged reference kernel move the cell to the external dense row",
+    "partition": "table, bitmap and control are carried inside the original accumulator bytes; other regions unchanged; unused accumulator bytes stay unused"
+  },
+  "accounting": {
+    "probe": "1 entry read per examined slot",
+    "update_or_insert": "1 entry write",
+    "insert_bitmap": "8 B read-modify-write of one bitmap word",
+    "drain_scan": "283 x 8 B bitmap reads per non-empty cell; empty cells skip the scan using the entry counter",
+    "drain_clear": "1 entry write per drained entry plus 1 bitmap word write per nonzero word",
+    "model_mapping": "lookup_reads = all probes (apply, spill pre-check, drain, flush); lookup_writes = entry writes + drain/flush clears; bitmap_reads and bitmap_writes in bytes; mapped to the existing Phase 5 increment formula (1 ns per operation, 8 B per ns), divided by the lookup_rate scale of each scenario",
+    "no_double_counting": "input cache, packet, DRAM spill, output and PE service ledgers of the reference kernel are unchanged and are verified identical to the preserved Phase 5 records",
+    "peak_definitions": {
+      "live": "reference bounded_peak (live accumulator rows)",
+      "fixed_structure": "component peaks of cache, staging, FIFO, I/O, PE and control plus the full table, bitmap and index control, plus the 84 B ingress bound",
+      "reserved": "65,536 B"
+    }
+  },
+  "development_runs": {
+    "patches": ["patch_3_2", "patch_3_5", "patch_5_5", "patch_1_2"],
+    "primary_conditions": ["F18/B0/M0/4B", "F18/C3/M1/4B", "F23/B0/M0/8B", "F23/C3/M1/8B", "F23/B0/M0/5B", "F23/C3/M1/5B"],
+    "controls": ["F18/B0/M1/4B", "F23/B0/M1/8B", "F23/B0/M1/5B"],
+    "expected_runs": 36,
+    "oracle": "independent integer CSR, all arrays, plus Phase 2-B CSR hashes",
+    "reference_comparison": "preserved Phase 5 A records: demands (except peak fields), events, cache trace hash, packet hash, output hash must match",
+    "replay": "3 representative conditions rerun in a separate process"
+  },
+  "comparators": {
+    "old_A": "Phase 5 baseline A and control A records",
+    "B_C": "Phase 5 baseline B and C (direct lookup) for all conditions; Phase 5 optimized B, C and C-wide (dirty lookup) for F18/B0/M0/4B; holdout dirty-32 B and C are not rerun",
+    "note": "B and C are not given any new index structure in this phase"
+  },
+  "sensitivity": {
+    "scenarios": "sealed eight scenarios of Phase 5/6-A",
+    "index_service_scale": [1.0, 0.25, 0.0625, 0.015625],
+    "break_even": "scale factor on the index operations of A at which A prepared makespan equals the best C candidate, by bisection; reported as a ratio, not as a pass threshold"
+  },
+  "holdout": "No holdout kernel is executed. Derivable quantities are separated into exact, assumption-based and not derivable",
+  "decision_rule": {
+    "G1": "all 36 development conditions bit-exact against the integer oracle, no capacity violation, reference ledgers unchanged",
+    "G2": "fixed-structure peak of every A condition at most 65,536 B",
+    "G3": "within each (precision, input format, width, memory) group A is not dominated by any B or C candidate and dominates the same-group B and C candidates on peak SRAM, expanded DRAM, H2D and D2H",
+    "G4": "A remains first of the interface tiers in the sealed nominal prepared makespan of the development cohort",
+    "outcome": "A selection is retained only if G1-G4 hold; otherwise it is held and the failed gate is reported",
+    "forbidden": "No gate, threshold or comparator may change after the development runs start"
+  },
+  "limits": [
+    "Python functional model of a finite structure, not RTL; no clock, II, port, banking or resource claim",
+    "Hash quality is measured on the development cohort only",
+    "The input cache tag/LRU maintenance is a common unpriced item for A, B and C and is not changed"
+  ]
+}

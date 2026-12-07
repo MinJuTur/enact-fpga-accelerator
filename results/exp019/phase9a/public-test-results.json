@@ -1,0 +1,534 @@
+{
+ "python": "3.11.9",
+ "system": "Windows",
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "PYTHONIOENCODING": "utf-8"
+ },
+ "snapshot_files": 1022,
+ "condition_A": "release files only (no results/tmp folder)",
+ "condition_B": "release files plus an empty results/tmp folder",
+ "modules": 37,
+ "modules_ok_A": 36,
+ "tests_ok_A": 164,
+ "modules_ok_B": 37,
+ "tests_ok_B": 173,
+ "seal_check": {
+  "returncode": 0,
+  "output": "seal ok 6",
+  "error": ""
+ },
+ "imports_ok": 55,
+ "imports_total": 55,
+ "import_failures": {},
+ "cli": {
+  "input_audit": {
+   "returncode": 0,
+   "usage": "usage: input_audit.py [-h] --data-root DATA_ROOT --patch {patch_3_2,patch_1_4,patch_1_1} --output OUTPUT"
+  },
+  "phase1b": {
+   "returncode": 0,
+   "usage": "usage: phase1b.py [-h] --data-root DATA_ROOT --output OUTPUT [--replay-of REPLAY_OF] [--publish PUBLISH]"
+  },
+  "phase2a": {
+   "returncode": 0,
+   "usage": "usage: phase2a.py [-h] --data-root DATA_ROOT --output OUTPUT --group {f18,extensions,replay} [--compiler COMPILER] [--replay-from REPLAY_FROM]"
+  },
+  "phase2b": {
+   "returncode": 0,
+   "usage": "usage: phase2b.py [-h] --data-root DATA_ROOT --output OUTPUT [--workers WORKERS] [--patch PATCH] [--fraction FRACTION]"
+  },
+  "phase3": {
+   "returncode": 0,
+   "usage": "usage: phase3.py [-h] --data-root DATA_ROOT --output OUTPUT [--representative]"
+  },
+  "phase4": {
+   "returncode": 0,
+   "usage": "usage: phase4.py [-h] --data-root DATA_ROOT --output OUTPUT [--workers WORKERS] [--representative]"
+  },
+  "phase5": {
+   "returncode": 0,
+   "usage": "usage: phase5.py [-h] --data-root DATA_ROOT --output OUTPUT [--workers WORKERS] [--representative]"
+  },
+  "phase6a": {
+   "returncode": 0,
+   "usage": "usage: phase6a.py [-h] --data-root DATA_ROOT [--evidence EVIDENCE] --output OUTPUT [--verify]"
+  },
+  "heldout_evaluation": {
+   "returncode": 0,
+   "usage": "usage: heldout_evaluation.py [-h] --data-root DATA_ROOT --output OUTPUT"
+  },
+  "summarize_heldout": {
+   "returncode": 0,
+   "usage": "usage: summarize_heldout.py [-h] --run RUN --output OUTPUT"
+  },
+  "plot_heldout": {
+   "returncode": 0,
+   "usage": "usage: plot_heldout.py [-h] results"
+  },
+  "phase7": {
+   "returncode": 0,
+   "usage": "usage: phase7.py [-h] --output OUTPUT [--data-root DATA_ROOT] [--skip-regression]"
+  },
+  "phase7a": {
+   "returncode": 0,
+   "usage": "usage: phase7a.py [-h] --data-root DATA_ROOT --output OUTPUT [--workers WORKERS] [--replay] [--only-patch ONLY_PATCH]"
+  },
+  "phase7a_cache_audit": {
+   "returncode": 0,
+   "usage": "usage: phase7a_cache_audit.py [-h] --data-root DATA_ROOT --output OUTPUT [--patches PATCHES [PATCHES ...]]"
+  },
+  "phase7a_report": {
+   "returncode": 0,
+   "usage": "usage: phase7a_report.py [-h] --run RUN --replay REPLAY --output OUTPUT [--skip-regression]"
+  },
+  "phase8a": {
+   "returncode": 0,
+   "usage": "usage: phase8a.py [-h] --data-root DATA_ROOT --output OUTPUT [--workers WORKERS] [--replay]"
+  },
+  "phase8a_report": {
+   "returncode": 0,
+   "usage": "usage: phase8a_report.py [-h] --run RUN --replay REPLAY --output OUTPUT [--skip-regression]"
+  },
+  "phase8b_audit": {
+   "returncode": 0,
+   "usage": "usage: phase8b_audit.py [-h] [--data-root DATA_ROOT] [--scratch SCRATCH] [--skip-regression] [--skip-clean-copy]"
+  },
+  "phase8b_report": {
+   "returncode": 0,
+   "usage": "usage: phase8b_report.py [-h] [--output OUTPUT]"
+  },
+  "phase9a_release": {
+   "returncode": 0,
+   "usage": "usage: phase9a_release.py [-h] {preserve,scan,snapshot,inventory,index-check,links} ..."
+  }
+ },
+ "extra_commands": {
+  "phase8b_report (final tables and figures)": {
+   "returncode": 1,
+   "last_line": "ValueError: max() arg is an empty sequence"
+  }
+ },
+ "classes": {
+  "experiments.exp010.test_assignment": "public: runs from the release files alone",
+  "experiments.exp011.test_workload": "public: runs from the release files alone",
+  "experiments.exp012.test_model_b": "public: runs from the release files alone",
+  "experiments.exp012.test_model_c": "public: runs from the release files alone",
+  "experiments.exp012.test_phase3b": "public after creating the git-ignored scratch folder results/tmp",
+  "experiments.exp012.test_phase4": "public: runs from the release files alone",
+  "experiments.exp012.test_phase5": "public: runs from the release files alone",
+  "experiments.exp012.test_phase7": "public: runs from the release files alone",
+  "experiments.exp012.test_portable_evidence": "public: runs from the release files alone",
+  "experiments.exp013.test_grouping": "public: runs from the release files alone",
+  "experiments.exp013.test_phase4": "public: runs from the release files alone",
+  "experiments.exp014.test_compressed": "public: runs from the release files alone",
+  "experiments.exp014.test_wire": "public: runs from the release files alone",
+  "experiments.exp015.test_async_model": "public: runs from the release files alone",
+  "experiments.exp015.test_benchmark": "public: runs from the release files alone",
+  "experiments.exp015.test_host": "public: runs from the release files alone",
+  "experiments.exp015.test_model": "public: runs from the release files alone",
+  "experiments.exp015.test_optimized_host": "public: runs from the release files alone",
+  "experiments.exp015.test_phase5": "public: runs from the release files alone",
+  "experiments.exp019.test_bounded_cell": "public: runs from the release files alone",
+  "experiments.exp019.test_bounded_limit": "public: runs from the release files alone",
+  "experiments.exp019.test_evaluation_protocol": "public: runs from the release files alone",
+  "experiments.exp019.test_heldout_evaluation": "public: runs from the release files alone",
+  "experiments.exp019.test_input_audit": "public: runs from the release files alone",
+  "experiments.exp019.test_integrated_wire": "public: runs from the release files alone",
+  "experiments.exp019.test_integration": "public: runs from the release files alone",
+  "experiments.exp019.test_interface_diagnostics": "public: runs from the release files alone",
+  "experiments.exp019.test_interfaces": "public: runs from the release files alone",
+  "experiments.exp019.test_pe": "public: runs from the release files alone",
+  "experiments.exp019.test_pe_control": "public: runs from the release files alone",
+  "experiments.exp019.test_phase5": "public: runs from the release files alone",
+  "experiments.exp019.test_phase8a": "public: runs from the release files alone",
+  "experiments.exp019.test_precision_eval": "public: runs from the release files alone",
+  "experiments.exp019.test_reference": "public: runs from the release files alone",
+  "experiments.exp019.test_replay": "public: runs from the release files alone",
+  "experiments.exp019.test_serialization": "public: runs from the release files alone",
+  "experiments.exp019.test_stream": "public: runs from the release files alone"
+ },
+ "results_A": {
+  "experiments.exp010.test_assignment": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp011.test_workload": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_model_b": {
+   "tests": 11,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_model_c": {
+   "tests": 6,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_phase3b": {
+   "tests": 9,
+   "ok": false,
+   "error": "FileNotFoundError: [WinError 3] 지정된 경로를 찾을 수 없습니다: '<path>'"
+  },
+  "experiments.exp012.test_phase4": {
+   "tests": 1,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_phase5": {
+   "tests": 2,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_phase7": {
+   "tests": 1,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_portable_evidence": {
+   "tests": 2,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp013.test_grouping": {
+   "tests": 10,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp013.test_phase4": {
+   "tests": 1,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp014.test_compressed": {
+   "tests": 6,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp014.test_wire": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp015.test_async_model": {
+   "tests": 14,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp015.test_benchmark": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp015.test_host": {
+   "tests": 6,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp015.test_model": {
+   "tests": 10,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp015.test_optimized_host": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp015.test_phase5": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_bounded_cell": {
+   "tests": 8,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_bounded_limit": {
+   "tests": 2,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_evaluation_protocol": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_heldout_evaluation": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_input_audit": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_integrated_wire": {
+   "tests": 3,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_integration": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_interface_diagnostics": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_interfaces": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_pe": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_pe_control": {
+   "tests": 7,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_phase5": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_phase8a": {
+   "tests": 1,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_precision_eval": {
+   "tests": 2,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_reference": {
+   "tests": 2,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_replay": {
+   "tests": 0,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_serialization": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_stream": {
+   "tests": 2,
+   "ok": true,
+   "error": ""
+  }
+ },
+ "results_B": {
+  "experiments.exp010.test_assignment": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp011.test_workload": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_model_b": {
+   "tests": 11,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_model_c": {
+   "tests": 6,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_phase3b": {
+   "tests": 9,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_phase4": {
+   "tests": 1,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_phase5": {
+   "tests": 2,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_phase7": {
+   "tests": 1,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp012.test_portable_evidence": {
+   "tests": 2,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp013.test_grouping": {
+   "tests": 10,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp013.test_phase4": {
+   "tests": 1,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp014.test_compressed": {
+   "tests": 6,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp014.test_wire": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp015.test_async_model": {
+   "tests": 14,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp015.test_benchmark": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp015.test_host": {
+   "tests": 6,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp015.test_model": {
+   "tests": 10,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp015.test_optimized_host": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp015.test_phase5": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_bounded_cell": {
+   "tests": 8,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_bounded_limit": {
+   "tests": 2,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_evaluation_protocol": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_heldout_evaluation": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_input_audit": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_integrated_wire": {
+   "tests": 3,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_integration": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_interface_diagnostics": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_interfaces": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_pe": {
+   "tests": 5,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_pe_control": {
+   "tests": 7,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_phase5": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_phase8a": {
+   "tests": 1,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_precision_eval": {
+   "tests": 2,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_reference": {
+   "tests": 2,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_replay": {
+   "tests": 0,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_serialization": {
+   "tests": 4,
+   "ok": true,
+   "error": ""
+  },
+  "experiments.exp019.test_stream": {
+   "tests": 2,
+   "ok": true,
+   "error": ""
+  }
+ },
+ "not_run": [
+  "full regression with the original data",
+  "any command that needs --data-root",
+  "Phase 8-A/8-B report regeneration that reads results/tmp raw checkpoints",
+  "private PE reference checks"
+ ],
+ "note": "Same local interpreter as the research runs, so this is not a clean-environment check."
+}

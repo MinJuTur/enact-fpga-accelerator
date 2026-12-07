@@ -1,0 +1,3 @@
+patch,cache_bytes_normal,cache_hits_normal,cache_misses_normal,kernel_dram_normal,kernel_dram_no_cache,extra_dram_without_cache,extra_share,x_payload_normal,x_payload_no_cache,x_pointer_normal,x_pointer_no_cache,peak_accumulator_normal,peak_accumulator_no_cache
+patch_1_2,15984,40,124233,47937498,47945428,7930,0.00016542373571520148,20479062,20486352,1987728,1988368,15439,15439
+patch_3_5,15984,28,62614,17436976,17440838,3862,0.00022148335812356454,7054008,7057422,1001824,1002272,7115,7115

@@ -1,0 +1,15 @@
+check,item,status,evidence
+C01,162 conditions status,PASS,162/162 PASS
+C02,"independent oracle, all CSR arrays",PASS,162/162 match
+C03,I11 overflow = 0,PASS,sum overflow 0
+C04,total logical SRAM <= 65536 B,PASS,max peak_sram 65148; max region total 65064
+C05,representative deterministic rerun,PASS,7 cases
+C06,Host/CPU prepared series have 5 measured repeats,PASS,222 series
+C07,Host/CPU raw series have 2 measured repeats,PASS,12 series
+C08,Host benchmark patches,PASS,6 patches
+C09,eight sealed scenarios present,PASS,"dram,f23_slow,joint,joint_slow,lookup_slow,nominal,pcie,row_slow"
+C10,12 primary candidates functional and capacity,PASS,12 candidates
+C11,independent C4,BLOCKED,historical scoring protocol unavailable; not passed
+C12,"physical memory access, ports, banking, RAW, II, clock",UNVERIFIED,Phase 6-A criterion 4 stays PARTIAL; model values are nominal
+C13,optional parallel CPU,NOT_SCHEDULED,sealed protocol: not scheduled
+C14,actual FPGA execution or synthesis,NOT_PERFORMED,"no HLS, synthesis or device measurement"

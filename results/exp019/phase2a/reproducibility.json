@@ -1,0 +1,22 @@
+{
+  "representative": [
+    {
+      "condition": "patch_3_2-18-bin-6-4096",
+      "matched": true,
+      "deterministic_sha256": "63a54eac7b720b684e24adb0b8227032cb4dbbe2893106109625e829305ca17e"
+    },
+    {
+      "condition": "patch_1_4-18-bin-6-4096",
+      "matched": true,
+      "deterministic_sha256": "3f40a3afdbd0e972fa440c8f337497f01564307734d94ac90b18409570aa0e5a"
+    },
+    {
+      "condition": "patch_1_1-18-bin-6-4096",
+      "matched": true,
+      "deterministic_sha256": "be7278d37daa4a14cd81107dd3f26dbade04036ea836a0fa7d3bc2283c813193"
+    }
+  ],
+  "all_60_replayed": false,
+  "f16_f18_identical_controller_cases": 20,
+  "shared_protocol_sha256": "5a0871f24d4aac1050ef36207aaf880807c01c865f9ad1a2c5a8094205ef2f85"
+}

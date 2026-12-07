@@ -1,0 +1,37 @@
+patch,fraction,order,integer,capacity,metric,reported,observed,delta,status
+patch_3_2,18,cell,11,0,contributions,4402740,4402740,0,일치
+patch_3_2,18,cell,11,0,keys,3837945,3837945,0,일치
+patch_3_2,18,cell,11,0,peak_resident,204,204,0,일치
+patch_3_2,18,bin,11,0,peak_resident,198505,198505,0,일치
+patch_3_2,18,cell,11,0,functional_conditions_passed,20,20,0,일치
+patch_1_4,18,cell,11,0,contributions,3182467,3182467,0,일치
+patch_1_4,18,cell,11,0,keys,2772511,2772511,0,일치
+patch_1_4,18,cell,11,0,peak_resident,256,256,0,일치
+patch_1_4,18,bin,11,0,peak_resident,148743,148743,0,일치
+patch_1_4,18,cell,11,0,functional_conditions_passed,20,20,0,일치
+patch_1_1,18,cell,11,0,contributions,10138418,10138418,0,일치
+patch_1_1,18,cell,11,0,keys,8560904,8560904,0,일치
+patch_1_1,18,cell,11,0,peak_resident,474,474,0,일치
+patch_1_1,18,bin,11,0,peak_resident,587143,587143,0,일치
+patch_1_1,18,cell,11,0,functional_conditions_passed,20,20,0,일치
+patch_3_2,16,cell,11,0,peak_resident,204,204,0,일치
+patch_3_2,16,cell,11,4096,spills,0,0,0,일치
+patch_3_2,16,cell,11,4096,reloads,0,0,0,일치
+patch_3_2,16,reverse,11,0,peak_resident,204,204,0,일치
+patch_3_2,16,reverse,11,4096,spills,0,0,0,일치
+patch_3_2,16,reverse,11,4096,reloads,0,0,0,일치
+patch_3_2,16,bin,11,0,peak_resident,198505,198505,0,일치
+patch_3_2,16,bin,11,4096,spills,538325,538325,0,일치
+patch_3_2,16,bin,11,4096,reloads,538325,538325,0,일치
+patch_3_2,16,bin,11,4096,historical_payload_total,4306600,4306600,0,일치
+patch_3_2,16,gene,11,0,peak_resident,1,1,0,일치
+patch_3_2,16,gene,11,4096,spills,0,0,0,일치
+patch_3_2,16,gene,11,4096,reloads,0,0,0,일치
+patch_3_2,16,random,11,0,peak_resident,199066,199085,19,설정 차이로 직접 비교 불가
+patch_3_2,16,random,11,4096,spills,537771,538018,247,설정 차이로 직접 비교 불가
+patch_3_2,16,random,11,4096,reloads,537771,538018,247,설정 차이로 직접 비교 불가
+patch_3_2,16,random,11,4096,historical_payload_total,4302168,4304144,1976,설정 차이로 직접 비교 불가
+patch_3_2,16,cell,11,0,overflow_keys,0,0,0,일치
+patch_3_2,16,cell,6,0,overflow_keys,1302,1302,0,일치
+patch_3_2,16,cell,6,0,saturated_keys,1302,1302,0,일치
+patch_3_2,16,cell,11,0,functional_conditions_passed,20,20,0,일치

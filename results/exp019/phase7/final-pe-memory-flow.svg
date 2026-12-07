@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="800" viewBox="0 0 1260 800" font-family="Malgun Gothic, Segoe UI, sans-serif"><defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#333"/></marker></defs><rect x="0" y="0" width="1260" height="800" fill="#ffffff"/>
+<text x="20" y="30" font-size="20" font-weight="bold">PE 및 누적 메모리의 데이터·제어 흐름 (인터페이스 A, cell-level retirement)</text>
+<text x="20" y="56" font-size="14" text-anchor="start" font-weight="bold">입력 경계 (캐시 → PE)</text>
+<rect x="20" y="70" width="250" height="94" rx="6" fill="#e8f3e8" stroke="#2f7d32" stroke-width="1.8"/>
+<text x="145.0" y="93.0" font-size="11" text-anchor="middle" font-weight="bold">기여 1건 (edge × X entry)</text>
+<text x="145.0" y="107.0" font-size="11" text-anchor="middle">x: count u16 (캐시 entry)</text>
+<text x="145.0" y="121.0" font-size="11" text-anchor="middle">q: F비트 계수 (edge word 하위 24 b)</text>
+<text x="145.0" y="135.0" font-size="11" text-anchor="middle">flags: exact(b24), rounded(b25), cell-last(b26)</text>
+<text x="145.0" y="149.0" font-size="11" text-anchor="middle">gene ordinal (u32 보관, C3 wire는 u16)</text>
+<rect x="20" y="200" width="250" height="50" rx="6" fill="#e8f3e8" stroke="#2f7d32" stroke-width="1.8"/>
+<text x="145.0" y="222.0" font-size="12" text-anchor="middle" font-weight="bold">분기 1: unity 여부</text>
+<text x="145.0" y="237.0" font-size="12" text-anchor="middle">exact 또는 rounded → bypass</text>
+<rect x="20" y="280" width="250" height="50" rx="6" fill="#e8f3e8" stroke="#2f7d32" stroke-width="1.8"/>
+<text x="145.0" y="302.0" font-size="12" text-anchor="middle" font-weight="bold">분기 2: 비unity q=0 ?</text>
+<text x="145.0" y="317.0" font-size="12" text-anchor="middle">예 → 기여 0, 발행 생략</text>
+<line x1="145" y1="164" x2="145" y2="200" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="145" y1="250" x2="145" y2="280" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="149.0" y="261.0" font-size="11" fill="#333">비우회</text>
+<rect x="310" y="190" width="240" height="70" rx="6" fill="#e8f3e8" stroke="#2f7d32" stroke-width="1.8"/>
+<text x="430.0" y="215.0" font-size="11" text-anchor="middle" font-weight="bold">bypass 경로</text>
+<text x="430.0" y="229.0" font-size="11" text-anchor="middle">P = x &lt;&lt; F (곱셈기 없음)</text>
+<text x="430.0" y="243.0" font-size="11" text-anchor="middle">폭: F18 34 b / F23 39 b 이내</text>
+<rect x="310" y="290" width="240" height="70" rx="6" fill="#e8f3e8" stroke="#2f7d32" stroke-width="1.8"/>
+<text x="430.0" y="315.0" font-size="11" text-anchor="middle" font-weight="bold">정수 곱셈 경로</text>
+<text x="430.0" y="329.0" font-size="11" text-anchor="middle">P = x × q  (F18 34 b, F23 39 b)</text>
+<text x="430.0" y="343.0" font-size="11" text-anchor="middle">q=0이면 건너뜀</text>
+<line x1="270" y1="225" x2="310" y2="225" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="270" y1="305" x2="310" y2="325" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="590" y="230" width="280" height="96" rx="6" fill="#e8f3e8" stroke="#2f7d32" stroke-width="1.8"/>
+<text x="730.0" y="254.0" font-size="11" text-anchor="middle" font-weight="bold">포화 누적 (ties-to-even 양자화는 Host)</text>
+<text x="730.0" y="268.0" font-size="11" text-anchor="middle">S = A + P  (충분한 폭에서 계산)</text>
+<text x="730.0" y="282.0" font-size="11" text-anchor="middle">A&#x27; = min(S, 2^(11+F) − 1)</text>
+<text x="730.0" y="296.0" font-size="11" text-anchor="middle">ovf&#x27; = ovf OR (S &gt; 상한)  [sticky]</text>
+<text x="730.0" y="310.0" font-size="11" text-anchor="middle">상한 도달만으로 새 overflow 아님</text>
+<line x1="550" y1="225" x2="590" y2="260" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="550" y1="325" x2="590" y2="296" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="590" y="70" width="280" height="100" rx="6" fill="#f4f4f4" stroke="#555555" stroke-width="1.8"/>
+<text x="730.0" y="96.0" font-size="11" text-anchor="middle" font-weight="bold">정밀도별 폭 (pe_contract, Phase 1-B)</text>
+<text x="730.0" y="110.0" font-size="11" text-anchor="middle">F18: 곱 34 b, A 29 b, 상태 30 b (외부 4 B)</text>
+<text x="730.0" y="124.0" font-size="11" text-anchor="middle">F23: 곱 39 b, A 34 b, 상태 35 b (외부 5 B/8 B)</text>
+<text x="730.0" y="138.0" font-size="11" text-anchor="middle">I11 한계 2,048 미만. 42패치 관측 단위 가중치</text>
+<text x="730.0" y="152.0" font-size="11" text-anchor="middle">누적 상한 2,024 (patch_1_4, Phase 2-B)</text>
+<text x="20" y="400" font-size="14" text-anchor="start" font-weight="bold">누적 메모리 (cell 단위)</text>
+<rect x="20" y="415" width="330" height="90" rx="6" fill="#e8f3e8" stroke="#2f7d32" stroke-width="1.8"/>
+<text x="185.0" y="443.0" font-size="11" text-anchor="middle" font-weight="bold">Cell 누적 행 (accumulator 47,936 B)</text>
+<text x="185.0" y="457.0" font-size="11" text-anchor="middle">gene → 상태 (30/35 b) 조회 (모델은 dict, 검색 비용 없음)</text>
+<text x="185.0" y="471.0" font-size="11" text-anchor="middle">없으면 신규 항목 할당 (16 B + n×(32+30/35) bit)</text>
+<text x="185.0" y="485.0" font-size="11" text-anchor="middle">한 cell 처리 중에는 해당 cell 행만 resident</text>
+<line x1="730" y1="326" x2="350" y2="450" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="544.0" y="384.0" font-size="11" fill="#333">A&#x27; / ovf&#x27;</text>
+<rect x="20" y="540" width="330" height="70" rx="6" fill="#fff4e0" stroke="#c77700" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="185.0" y="565.0" font-size="11" text-anchor="middle" font-weight="bold">용량 검사</text>
+<text x="185.0" y="579.0" font-size="11" text-anchor="middle">행 크기가 accumulator를 넘으면 spill 모드</text>
+<text x="185.0" y="593.0" font-size="11" text-anchor="middle">(보류 54조건 0건, forced fixture 검증)</text>
+<rect x="400" y="540" width="300" height="70" rx="6" fill="#fff4e0" stroke="#c77700" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="550.0" y="565.0" font-size="11" text-anchor="middle" font-weight="bold">외부 dense row (DRAM, gene×W B)</text>
+<text x="550.0" y="579.0" font-size="11" text-anchor="middle">초기화, 항목 RMW, drain 전체 스캔</text>
+<text x="550.0" y="593.0" font-size="11" text-anchor="middle">단일 fragment scratch(I/O)만 재사용</text>
+<rect x="750" y="540" width="300" height="70" rx="6" fill="#fdeaea" stroke="#b3261e" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="900.0" y="565.0" font-size="11" text-anchor="middle" font-weight="bold">A에서 비용 미계상 (RTL 필요)</text>
+<text x="900.0" y="579.0" font-size="11" text-anchor="middle">resident 행 gene→entry 검색 구조</text>
+<text x="900.0" y="593.0" font-size="11" text-anchor="middle">drain 시 gene 정렬 (C는 후보당 약 88 M 비교 계상)</text>
+<line x1="350" y1="575" x2="400" y2="575" stroke="#333" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<line x1="185" y1="505" x2="185" y2="540" stroke="#333" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="189.0" y="518.5" font-size="11" fill="#333">초과 시</text>
+<rect x="400" y="415" width="300" height="90" rx="6" fill="#e8f3e8" stroke="#2f7d32" stroke-width="1.8"/>
+<text x="550.0" y="443.0" font-size="11" text-anchor="middle" font-weight="bold">Cell-last 소비 → 인계(drain)</text>
+<text x="550.0" y="457.0" font-size="11" text-anchor="middle">canonical CSR(gene 오름차순), 0 상태 제외</text>
+<text x="550.0" y="471.0" font-size="11" text-anchor="middle">state word = value | ovf&lt;&lt;(F+11)</text>
+<text x="550.0" y="485.0" font-size="11" text-anchor="middle">빈 행은 indptr 동일값</text>
+<line x1="350" y1="460" x2="400" y2="460" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="750" y="415" width="300" height="90" rx="6" fill="#e8f3e8" stroke="#2f7d32" stroke-width="1.8"/>
+<text x="900.0" y="443.0" font-size="11" text-anchor="middle" font-weight="bold">출력 버퍼 → D2H</text>
+<text x="900.0" y="457.0" font-size="11" text-anchor="middle">FIFO 256 B, I/O 128 B (+ingress 84 B 한계)</text>
+<text x="900.0" y="471.0" font-size="11" text-anchor="middle">F23/8B: 값 배열 8 B 정렬, 홀수 nnz 4 B pad</text>
+<text x="900.0" y="485.0" font-size="11" text-anchor="middle">인계 후 행 해제 (잔류 상태 0)</text>
+<line x1="700" y1="460" x2="750" y2="460" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="20" y="650" font-size="14" text-anchor="start" font-weight="bold">논리 SRAM 분할 (총 65,536 B)</text>
+<text x="20" y="676" font-size="12" text-anchor="start" font-weight="bold">영역</text>
+<text x="280" y="676" font-size="12" text-anchor="start" font-weight="bold">M0 (B0)</text>
+<text x="520" y="676" font-size="12" text-anchor="start" font-weight="bold">M1 (C3)</text>
+<text x="740" y="676" font-size="12" text-anchor="start" font-weight="bold">측정 최대 peak (A, 6패치)</text>
+<text x="20" y="696" font-size="12" text-anchor="start">cache</text>
+<text x="280" y="696" font-size="12" text-anchor="start">15,984</text>
+<text x="520" y="696" font-size="12" text-anchor="start">15,960</text>
+<text x="740" y="696" font-size="12" text-anchor="start">예약값 그대로 계상 (15,984 / 15,960)</text>
+<text x="20" y="716" font-size="12" text-anchor="start">accumulator</text>
+<text x="280" y="716" font-size="12" text-anchor="start">47,936</text>
+<text x="520" y="716" font-size="12" text-anchor="start">47,864</text>
+<text x="740" y="716" font-size="12" text-anchor="start">F18 20,461 / F23-8B 22,110</text>
+<text x="20" y="736" font-size="12" text-anchor="start">staging / FIFO / I/O / PE</text>
+<text x="280" y="736" font-size="12" text-anchor="start">1,024 / 256 / 128 / 64</text>
+<text x="520" y="736" font-size="12" text-anchor="start">동일</text>
+<text x="740" y="736" font-size="12" text-anchor="start">staging 1,020, FIFO 16, I/O 16, PE ≤16</text>
+<text x="20" y="756" font-size="12" text-anchor="start">control</text>
+<text x="280" y="756" font-size="12" text-anchor="start">144</text>
+<text x="520" y="756" font-size="12" text-anchor="start">240 (+96 decoder)</text>
+<text x="740" y="756" font-size="12" text-anchor="start">예약 고정</text>
+<text x="20" y="776" font-size="12" text-anchor="start">총 live peak (+84 B ingress)</text>
+<text x="280" y="776" font-size="12" text-anchor="start">36,761 (F18), 38,410 (F23)</text>
+<text x="520" y="776" font-size="12" text-anchor="start">36,857 / 38,506</text>
+<text x="740" y="776" font-size="12" text-anchor="start">예약 65,536 대비 여유 ≥ 27 KB</text>
+<rect x="900" y="90" width="26" height="14" fill="#e8f3e8" stroke="#2f7d32" stroke-width="1.6"/>
+<text x="934" y="102" font-size="12" text-anchor="start">Python 기능 모델에서 bit-exact 검증 (162조건)</text>
+<rect x="900" y="112" width="26" height="14" fill="#e8eefc" stroke="#2b4c9b" stroke-width="1.6"/>
+<text x="934" y="124" font-size="12" text-anchor="start">Host 소프트웨어 (실측)</text>
+<rect x="900" y="134" width="26" height="14" fill="#fff4e0" stroke="#c77700" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="934" y="146" font-size="12" text-anchor="start">조건부 선택 (Phase 7 권고, 미확정)</text>
+<rect x="900" y="156" width="26" height="14" fill="#fdeaea" stroke="#b3261e" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="934" y="168" font-size="12" text-anchor="start">RTL/HLS/FPGA 검증 필요 (미구현)</text></svg>

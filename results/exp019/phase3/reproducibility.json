@@ -1,0 +1,17 @@
+[
+  {
+    "case": "full-F18-B0-M0-4B",
+    "sha256": "2330ceaaaed5285b765bb3086b3da0ee61b50af5903ccc551aa609da3e9470c6",
+    "status": "PASS"
+  },
+  {
+    "case": "full-F18-C3-M1-4B",
+    "sha256": "4e04130f8289824e85c1df61038215468abcd8beea39133e2b6b9f909ec694ed",
+    "status": "PASS"
+  },
+  {
+    "case": "full-F23-C3-M1-5B",
+    "sha256": "1d33707ab51df873c3dc0b1d79831ec5ae5bcc4369a3773ad994f53e4a3660bd",
+    "status": "PASS"
+  }
+]

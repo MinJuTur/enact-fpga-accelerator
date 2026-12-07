@@ -1,0 +1,25 @@
+criterion,status,evidence
+1,PASS,Existing 150 plus 4 new tests passed
+2,PASS,Phase 4 source and 36 checkpoint fingerprints verified
+3,PASS,Four development patches and protocol pinned
+4,PASS,72 baseline or storage cases recorded as 54 fresh and 18 retained
+5,PASS,36 B0/M1 controls executed
+6,PASS,All 102 new cases validated all four arrays against an independent oracle
+7,PASS,Shared B3 route B cache arithmetic and canonical output remained in use
+8,PASS,Direct lookup and dirty lookup with bitmap accesses accounted
+9,PASS,Row-size distribution simultaneous footprint and fallback comparison produced
+10,PASS,Original B key wire and two Host restoration paths measured
+11,PASS,12 variant executions and compact-wire projection with limits recorded
+12,PASS,All cases satisfy 65536 B reservation and conservative live peak
+13,PARTIAL,Logical ledger reconciled with actual payloads and scoped 64 B estimate; full SRAM-port and dense-state physical address trace unavailable
+14,PASS,Serial host timing captured with fixed warm-up and repeat counts
+15,PASS,Shared one-slot event model completed for all scenarios
+16,PASS,480 boundary and scenario sequence rows published
+17,PASS,Lookup F23 and row-service sensitivity labeled conditional
+18,PASS,F23 widths compare bit-exact and have distinct external ledger bytes
+19,PASS,New serial FP64 CPU and historical parallel CPU are separate
+20,PASS,Baseline and variant ledgers and Pareto cohorts separated
+21,PASS,Four separate process repetitions including wide C spill agree
+22,PASS,Only the four prior development patches used
+23,PASS,Phase 6 workload stratification and preselection rules documented
+24,PASS,Original data read only and prior source and checkpoint hashes verified

@@ -1,0 +1,17 @@
+{
+  "historical_input": "G1-D1 with q=0 words and zero-valued output keys",
+  "integration_input_for_later_phases": "G0-D0",
+  "rounding": "ties-to-even on FP64; historical half-tie unresolved",
+  "bypass_payload": 0,
+  "order": "cell/bin/gene ordinals; full reversed cell order; stable input-position ties",
+  "seed": 1901,
+  "rng": "Python 3.11 Random.shuffle",
+  "allocation": "FIFO allocation age; reload appends; LIFO free slots; ascending new addresses",
+  "delivery": "immediate sequential result acceptance after final contribution",
+  "f23_external_candidates": "5/8 little-endian bytes with zero padding above bit 34",
+  "limitations": [
+    "Historical exact stream and RNG unavailable",
+    "No cycle timing or RTL",
+    "No historical real-data 60-case run or 42-patch precision sweep"
+  ]
+}

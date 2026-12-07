@@ -1,0 +1,21 @@
+criterion,status,evidence
+1,PASS,154 existing and 4 new tests pass
+2,PASS,120 Phase 5 results and 4 representative repetitions checked against archived evidence
+3,PASS,Packet bytes logical demand and unmeasured physical transactions separated
+4,PARTIAL,Exact offsets and ordering added for scoped fixtures and development; whole-device address and SRAM-port trace unresolved
+5,PASS,Address alignment burst banking and physical-rate limits documented
+6,PASS,A baseline B dirty plus packed Host C dirty plus 819-entry buffer frozen
+7,PASS,16 new development extensions and 12 preserved variant records
+8,PASS,M0 and M1 fixed allocations sum to 65536 B
+9,PASS,F18 4 B and F23 8 B primary with 5 B sensitivity
+10,PASS,Full integral oracle capacity and separate C4 blockage fixed
+11,PASS,42 patch histories classified
+12,PASS,Six deterministic strata filled without fallback
+13,PASS,H5 and four CSV roles per patch match archived fingerprints
+14,PASS,Serial prepared raw and optional separate CPU contrasts fixed
+15,PASS,Eight service scenarios and fixed rate probes specified
+16,PASS,Eligibility first with nominal envelope and conditional reversals
+17,PASS,162 planned conditions with primary sensitivity and control labels
+18,PASS,Protocol and source SHA-256 independently verified
+19,PASS,Only hash reads for selected holdouts and zero new holdout kernels
+20,PASS,Raw inputs and earlier results untouched

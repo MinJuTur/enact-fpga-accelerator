@@ -1,0 +1,5 @@
+gate,rule,result,evidence
+G1,"36/36 bit-exact, reference ledger unchanged, regression passes",PASS,"36/36 PASS; regression {'modules': 35, 'tests': 170, 'returncode': 0, 'ok': True}"
+G2,"fixed-structure peak <= 65,536 B",PASS,max 53952 B
+G3,A not dominated; dominates same-group B and C (incl. optimized variants),PASS,corrected-pareto-comparison.csv
+G4,"A_new first in the nominal and all sealed scenarios (development, prepared)",PASS,"48 (scenario, group) cells, all rank 1: True"

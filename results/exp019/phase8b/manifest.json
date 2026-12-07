@@ -1,0 +1,127 @@
+{
+ "phase": "EXP-019 Phase 8-B",
+ "generated_utc": "2026-12-07T01:57:04.971410+00:00",
+ "kind": "final audit and documentation; no new experiments, no kernel runs",
+ "sealed": {
+  "evaluation_protocol": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+  "source_manifest": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+  "phase5_protocol": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+  "pe_reference": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+  "phase7a_protocol_full_sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+  "phase8a_protocol_sha256": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea",
+  "sealed_sources": 118,
+  "artifacts": 6,
+  "phase6b_checkpoints_checked": 170,
+  "phase6b_changed": [],
+  "phase7_outputs_checked": 32,
+  "phase7_changed": [],
+  "phase7a_outputs_checked": 37,
+  "phase7a_changed": []
+ },
+ "holdout_inputs_rehashed": true,
+ "development_inputs_equal_phase2b": {
+  "patch_3_2": true,
+  "patch_3_5": true,
+  "patch_5_5": true,
+  "patch_1_2": true
+ },
+ "phase8a": {
+  "outputs_checked": 28,
+  "outputs_changed": [],
+  "manifest_sha256": "ece1476eef0d2d180ad9a00d447a81030eeddb48dfd75950a37a73fe5ff2f51b",
+  "protocol_sha256": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea",
+  "protocol_equals_manifest": true,
+  "raw_checkpoints": 54,
+  "raw_status": {
+   "PASS": 54
+  },
+  "replay_checkpoints": 4
+ },
+ "regression": {
+  "modules": 37,
+  "tests": 173,
+  "returncode": 0,
+  "ok": true
+ },
+ "clean_copy": {
+  "modules": 37,
+  "modules_ok": 34,
+  "tests_ok": 151,
+  "failing": [
+   "experiments.exp012.test_phase3b",
+   "experiments.exp015.test_phase5",
+   "experiments.exp019.test_heldout_evaluation"
+  ]
+ },
+ "acceptance": {
+  "PARTIAL": 1,
+  "PASS": 19
+ },
+ "new_sources": {
+  "phase8b_audit.py": "d7caa597e302f34ff7b6612296f8b647c4fecb63d6278b9ebc315c61831adefa",
+  "phase8b_report.py": "d45334037d1bc0fbfc00625457b80bfe31c88d2574c0cd52c294baf3c5e466fc"
+ },
+ "commands": [
+  "python -B -m experiments.exp019.phase8b_report",
+  "python -B -m experiments.exp019.phase8b_audit --data-root <local> --scratch results/tmp/exp019-phase8b/clean-copy-final",
+  "python -B results/tmp/exp019-phase8b/make_manifest.py"
+ ],
+ "git": {
+  "head": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+  "branch": "main",
+  "status": [
+   "?? experiments/exp019/",
+   "?? results/exp019/"
+  ],
+  "staged": "",
+  "tracked_diff": ""
+ },
+ "environment": {
+  "python": "3.11.9",
+  "system": "Windows",
+  "release": "10"
+ },
+ "outputs": {
+  "abstract-en.md": "c1f81770cedac62d9dffbd6a70697ae5a0a56682010f2095803a55b2fd238b83",
+  "acceptance-traceability.csv": "7a796461fe9db0675f03cb30c4cde05eb0ddd65058e032febd9327278f97afc3",
+  "acceptance.csv": "74a204410a399610c398856b5e169b2eaa3eedd790189da7c34eaf10ea1e330a",
+  "contributions.md": "03ad742325107e2e8cae0bb325353be07f54eff05b09fb00375a1b54547cfdfc",
+  "correction-history.md": "a3fd3862b43b2633868d90972348c83f7c8725d1db3cb1df2a031f21c9f7a701",
+  "excluded-file-inventory.csv": "cc1a44aefdf4d3bb15c9c60a313f479d83bcc690c084c785d3e40c5db1402cea",
+  "executive-summary-ko.md": "7b680a98fcc0e93f0e5f0adc1702b081f5ce7d2b9dfc739d4269844d3428f3ad",
+  "experiment-history.csv": "3e6e1daf46c2b74d8a3a61a717f45feffbdb2689b1e608db667a7f4c57333355",
+  "experiment-record-draft.md": "f42f43a3c6b2c714c51c374b1166f66c972875a2bff5acec4496381c69eb0b1a",
+  "figures/fig01-system-architecture.svg": "ee27bce75cd441b43c789f272ad7184804942dc541551544deb089d19fb2dda7",
+  "figures/fig02-pe-hash-accumulator.svg": "bb5a74f852a3a91c1c38e0bc97b56f211072aa16c59241196a7bafb5e7c326d6",
+  "figures/fig03-bitmap-drain.svg": "30e7be5517e1df4014d2c5cfc6b7a3a89a733ab0963174531355ca69cdf1d8ca",
+  "figures/fig04-precision-pass.svg": "1dbe042e250fd5e193965267b72aea3ccd55a33ba4005e510938b0c9d20e0048",
+  "figures/fig05-f18-f23-tradeoff.svg": "2b55c1e88bca84bc86bb854c6b81968a4903409602e74882db3a7f5cfad111c5",
+  "figures/fig06-sram-comparison.svg": "021df3112fff4fd0f0c3daf063e43a6486889137d26c7a1a85ff65b3e8ea19d6",
+  "figures/fig07-expanded-dram.svg": "59d32ee129e12e1ed0d822faa67a60d9c8b22b9e58ab7aed8f2fe7a558f09ff5",
+  "figures/fig08-h2d-d2h.svg": "f0f9b0c73315b2863951341c00aedceb078de8b64cee83450779a40b7f1d5f48",
+  "figures/fig09-old-vs-bounded-a.svg": "00e368f18473ccb346f35913f94fd0acb49003936716baa3ed287436c7eb7f45",
+  "figures/fig10-probe-distribution.svg": "191235725f47b4bd886e9ca1bf5bba21e79aae2472765594a0b56f794482b125",
+  "figures/fig11-system-makespan.svg": "50bfb480159e5919b2aa1290492d91238be8c784315c032ee5a7c4316f28a51d",
+  "figures/fig12-format-width-sensitivity.svg": "3458aba2a29b19d114159e4e572350cc62f564eb3e9dd9d3aa7e112eb3c1feec",
+  "figures/fig13-cpu-host-bottleneck.svg": "0263d8a17ff9e1800bf6cf07aca7ed61bc3b0e4bcd3a3f6a865e02ee9fb3da4f",
+  "figures/fig14-experiment-scope.svg": "f0a74e45b7f9e6d2bce0c2f52869d96606c68aa41f5a4c9fe0ae11a68e025a29",
+  "final-architecture-spec.md": "3c5f765a7bd70a4520b38305c0a7cfdac21aceb1920a8759fbe4992d24c40626",
+  "final-candidate-comparison.csv": "887461ef9810fe7dc41e034eb06b4ffabb6696fdda22f2eca69a5b444026ccc5",
+  "final-claims-and-evidence.csv": "75db9382fd52c9be3bd7bb2c53a48a582c5619b6b0fa9ce1d1716a8bdc12976a",
+  "final-design-decision.md": "4c5c346f9f0ee50fccb2da1705f449e78fb4fc05219e0a6151998bf13efd33bc",
+  "final-precision-comparison.csv": "0b9e50d942354c7a88c2f71c96ad1ee06d77108a04c001941973909c04a8b471",
+  "final-research-report.md": "9d925cf6481656d9a7837862ced4c3d9885c486cb3fc174cf28967cc5217b99b",
+  "github-readme-draft.md": "29e849be74e99de94dd73f2c77ff57b69fa4c6b0c3941257cfe43f1751150ea9",
+  "handoff.md": "c1426d100ac406dc8e4fba8337636fc28ce9240be1912809d422fef74f78f8d9",
+  "hardware-validation-roadmap.md": "5afd2551544c481b976d1fea8487e917bad1a191a1b70d17a3ed7b19c905a5a1",
+  "integrity-audit.json": "f71eac57c2601a7824430d4b5d5624da729e68ca069ac80b0fff1c43ead87131",
+  "joint-research-document-draft.md": "a2b6d35a918a26f531f7c492e93326b9ba400b0cdb2cf2e37dff79c52bfd3ff7",
+  "probe-histogram-unique-streams.json": "9bdf5c33c49301af08ddd50b02d3f539ab9931c1c6a61008df2fc5b3b6086dfa",
+  "public-file-inventory.csv": "ba94840fe1a31be8f5ea6d3e4c7f6c9245075f3de01068b8f0e27be15331c3db",
+  "regression-results.json": "867735fba801fce10f9e76a1190ce1b1fd63235241fdedf39f4dde800b415fc8",
+  "reproducibility-audit.md": "c77eedbe8adfa333ab9a4a65a8bdaa2dc9f00857ce443575cc7901a83b35803b",
+  "reproducibility-guide.md": "0af47ef0bf9f4537d79118eeaa666ba41a27a152f7b4ed0d1183b799eff1a1fc",
+  "research-limitations.md": "a1d96615014575f8954b05403b7a24a3f83d7912bc766448e8ee51f20c21cc6a",
+  "summary.md": "06882c0a755d7b70b1312023699d944afde868c64c05a04c673c7d63a4f79786"
+ }
+}

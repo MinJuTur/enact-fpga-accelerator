@@ -1,0 +1,7 @@
+packed,aligned,host_evidence,status,five_minus_eight_ns,tie_extra_ns_per_output
+baseline-A-F23-B0-M0-5B,baseline-A-F23-B0-M0-8B,serial_medians,packed_not_faster_at_zero_penalty,56357095.625,
+baseline-A-F23-C3-M1-5B,baseline-A-F23-C3-M1-8B,serial_medians,packed_not_faster_at_zero_penalty,56357095.625,
+baseline-B-F23-B0-M0-5B,baseline-B-F23-B0-M0-8B,serial_medians,packed_not_faster_at_zero_penalty,295652196.125,
+baseline-B-F23-C3-M1-5B,baseline-B-F23-C3-M1-8B,serial_medians,packed_not_faster_at_zero_penalty,295652196.125,
+baseline-C-F23-B0-M0-5B,baseline-C-F23-B0-M0-8B,serial_medians,packed_not_faster_at_zero_penalty,27259848.4375,
+baseline-C-F23-C3-M1-5B,baseline-C-F23-C3-M1-8B,serial_medians,packed_not_faster_at_zero_penalty,30674874.401785612,

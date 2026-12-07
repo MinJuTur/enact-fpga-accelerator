@@ -1,0 +1,15 @@
+dominated,dominator,relation,delta_peak_sram,delta_dram,delta_h2d,delta_d2h,strictly_better_metrics,equal_metrics
+B-F18-B0-M0-4B,A-F18-B0-M0-4B,second_dominates_first,23915,73936261,2652037,71899088,peak_sram;dram;h2d;d2h,
+B-F18-B0-M0-4B,A-F18-C3-M1-4B,second_dominates_first,23819,120466075,42293617,71899088,peak_sram;dram;h2d;d2h,
+B-F18-C3-M1-4B,A-F18-C3-M1-4B,second_dominates_first,23923,73936261,2652037,71899088,peak_sram;dram;h2d;d2h,
+C-F18-B0-M0-4B,A-F18-B0-M0-4B,second_dominates_first,28387,1157263213,2652037,0,peak_sram;dram;h2d,d2h
+C-F18-B0-M0-4B,A-F18-C3-M1-4B,second_dominates_first,28291,1203793027,42293617,0,peak_sram;dram;h2d,d2h
+C-F18-B0-M0-4B,C-F18-C3-M1-4B,second_dominates_first,78,45499802,39641580,0,peak_sram;dram;h2d,d2h
+C-F18-C3-M1-4B,A-F18-C3-M1-4B,second_dominates_first,28213,1158293225,2652037,0,peak_sram;dram;h2d,d2h
+B-F23-B0-M0-8B,A-F23-B0-M0-8B,second_dominates_first,22270,73958017,2652889,71919992,peak_sram;dram;h2d;d2h,
+B-F23-B0-M0-8B,A-F23-C3-M1-8B,second_dominates_first,22174,120502643,42294469,71919992,peak_sram;dram;h2d;d2h,
+B-F23-C3-M1-8B,A-F23-C3-M1-8B,second_dominates_first,22278,73958017,2652889,71919992,peak_sram;dram;h2d;d2h,
+C-F23-B0-M0-8B,A-F23-B0-M0-8B,second_dominates_first,26738,2314454889,2652889,0,peak_sram;dram;h2d,d2h
+C-F23-B0-M0-8B,A-F23-C3-M1-8B,second_dominates_first,26642,2360999515,42294469,0,peak_sram;dram;h2d,d2h
+C-F23-B0-M0-8B,C-F23-C3-M1-8B,second_dominates_first,78,44484826,39641580,0,peak_sram;dram;h2d,d2h
+C-F23-C3-M1-8B,A-F23-C3-M1-8B,second_dominates_first,26564,2316514689,2652889,0,peak_sram;dram;h2d,d2h

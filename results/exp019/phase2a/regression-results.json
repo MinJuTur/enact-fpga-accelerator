@@ -1,0 +1,16 @@
+{
+  "existing_pass": 131,
+  "new_stream_pass": 2,
+  "pilot": {
+    "signature": "125d72f4d82cd1fa74d196588d56875569d62634f6d91ba39967c3551f20f97c",
+    "synthetic_cases": 100,
+    "real_cases": 60,
+    "cells": [
+      0,
+      1,
+      575,
+      5324
+    ],
+    "contributions": 5053
+  }
+}

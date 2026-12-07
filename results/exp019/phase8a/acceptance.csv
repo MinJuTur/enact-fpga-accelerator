@@ -1,0 +1,21 @@
+criterion,item,status,evidence,note
+1,기존 봉인 소스 및 원시 결과 보존,PASS,seal-verification.json; run-manifest.json,프로토콜·manifest·Phase 5·PE 참고 지문 일치. 소스 118개와 artifact 6개 통과. Phase 6-B 체크포인트 170개와 Phase 7 산출물 32개와 Phase 7-A 산출물 37개 해시 불변. Phase 7-A 전체 프로토콜 SHA 일치
+2,기존 170개 및 신규 회귀 통과,PASS,regression-results.json,173/173 (기존 170 + 신규 3). 제거·완화한 테스트 없음
+3,신규 A 구현 및 프로토콜 지문 고정,PASS,protocol.json; protocol.sha256; run-manifest.json,Phase 8-A 프로토콜 abc2a49c... 를 실행 전에 고정. Phase 7-A 구조 소스 불변. 실행 소스 지문 기록
+4,보류군 입력 지문,PASS,seal-verification.json; run-manifest.json,6패치 입력 지문이 봉인된 지문과 같음
+5,54조건 완료 상태,PASS,functional-validation.csv,54/54 PASS. 실행이 도구 한도로 53/54에서 중단 후 체크포인트로 1조건 이어서 실행(이력은 summary.md 2절)
+6,독립 oracle과 bit-exact,PASS,functional-validation.csv,54/54 indptr·indices·값·overflow 일치
+7,기존 A와 출력 동일,PASS,baseline-vs-bounded-a.csv,54/54 packet·출력·cache trace·CSR·DRAM·H2D·D2H 동일
+8,누락·중복·잔여·I11 overflow 없음,PASS,functional-validation.csv,inserts = 출력 entry (54/54). spill 0. 54조건 overflow 0건. sticky overflow는 fixture에서만 확인
+9,64 KiB 총량과 영역별 검증,PASS,memory-occupancy.csv,고정 구조 포함 peak 최대 53952 B 이하 65536 B. 54조건 영역 적격
+10,packed와 aligned 저장 검사,PASS,packed-aligned-capacity.csv,aligned 가정 peak 52344–56512 B 이하 65536 B. aligned는 저장 민감도이며 실행 표현이 아님
+11,probe 비용 통계,PASS,lookup-probe-statistics.csv,평균 1.0993 p99 3 p99.9 5 최대 31. 분포와 조건별 값 기록. 사이클당 탐사 수는 미정
+12,bitmap과 drain 비용,PASS,drain-costs.csv,scan word = 283 x 비어 있지 않은 cell. 0이 아닌 word 평균 169.6. drain 탐사 평균 1.1057
+13,용량 경계와 fallback,PARTIAL,forced-fixtures.csv; test_bounded_limit.py,강제 fixture 5구성에서 3072 한도 정확 경계와 spill/flush 비용 검증. 실데이터 54조건에서는 spill 0이라 실데이터 비용 없음
+14,B/C 비교,PASS,corrected-interface-comparison.csv; corrected-pareto-comparison.csv,보존한 Phase 6-B B/C 값과 12개 구성 비교. B/C compact index 대안은 미구현이라는 한계는 17에 기록
+15,8개 시나리오 재계산,PASS,system-model-results.csv; scenario-ranks.csv,실측 service demand로 8개 시나리오. A가 8/8 1위. Host 측정은 해시 동일 확인 후 재사용
+16,추정 대 실행 비교,PASS,posthoc-estimate-vs-execution.csv,정확 필드 일치. 추정 -1.75 ms(0.15%) 차이. 가정한 평균 탐사가 실제보다 낮았음
+17,Pareto와 강건성,PARTIAL,corrected-pareto-comparison.csv; uncertainty-analysis.csv; selection-limitations.md,두 정의 모두 A가 지배되지 않고 같은 그룹 B/C를 지배. 그러나 B/C compact index 미구현이라 SRAM 지배는 평가한 B/C 구현 한정. Phase 7 #6 PARTIAL 유지
+18,대표 결정적 재실행,PASS,reproducibility.json,대표 4조건(F18/B0 F23/C3 F23 5B와 8B 대형 row patch 포함) 별도 프로세스 재실행 일치. fixed-Host timeline 해시 동일. 강제 fixture 재실행 일치
+19,C4 및 물리 FPGA 한계 보존,PASS,summary.md; selection-limitations.md,C4 BLOCKED 유지. clock/II/자원/포트/전력 주장 없음
+20,Phase 8-B 인수인계,PASS,handoff.md,재현 명령과 팀 결정 항목과 입력 파일

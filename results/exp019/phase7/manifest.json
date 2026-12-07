@@ -1,0 +1,112 @@
+{
+ "phase": "EXP-019 Phase 7",
+ "generated_utc": "2026-12-06T10:20:28.875462+00:00",
+ "command": "python -B -m experiments.exp019.phase7 --output results/exp019/phase7 --data-root <local human_colorectal>",
+ "script_sha256": "a1237f17e1d385da38b6828da270c5c1b9826d08d83972f3beba8362af06f385",
+ "seal": {
+  "protocol_sha256": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+  "expected_protocol": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+  "manifest_sha256": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+  "expected_manifest": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+  "phase5_sha256": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+  "expected_phase5": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+  "reference_sha256": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+  "sources_checked": 118,
+  "artifacts_checked": 6,
+  "inputs_verified_against_h5_and_csv": true,
+  "holdouts": [
+   "patch_1_5",
+   "patch_2_2",
+   "patch_6_3",
+   "patch_2_1",
+   "patch_6_1",
+   "patch_5_1"
+  ]
+ },
+ "regression": {
+  "modules": 34,
+  "tests": 162,
+  "returncode": 0,
+  "ok": true
+ },
+ "replay": {
+  "count": 7,
+  "all_pass": true,
+  "matches_sealed_selection_rule": true,
+  "cases": [
+   "patch_1_5-A-F18-B0-M0-4B",
+   "patch_1_5-B-F23-C3-M1-8B",
+   "patch_1_5-C-F18-B0-M0-4B",
+   "patch_1_5-C-F23-C3-M1-5B",
+   "patch_2_2-A-F18-B0-M0-4B",
+   "patch_2_2-B-F23-C3-M1-8B",
+   "patch_2_2-C-F23-C3-M1-5B"
+  ],
+  "event_hash_equal": true
+ },
+ "model_recheck": {
+  "model_rows": 432,
+  "model_match": true,
+  "aggregate_rows": 27,
+  "aggregate_match": true
+ },
+ "phase6b_criteria": {
+  "PARTIAL": 2,
+  "PASS": 26
+ },
+ "phase7_criteria": {
+  "PARTIAL": 1,
+  "PASS": 19
+ },
+ "preserved_phase6b_main_and_replay_checkpoints": {
+  "checked": 170,
+  "changed": []
+ },
+ "git": {
+  "head": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+  "branch": "main",
+  "status": [
+   "?? experiments/exp019/",
+   "?? results/exp019/"
+  ],
+  "staged": ""
+ },
+ "environment": {
+  "python": "3.11.9",
+  "note": "environment at Phase 7 audit time"
+ },
+ "outputs": {
+  "checkpoint-audit.csv": "edf20b2fe96738b6c9d6010976a71fa9ba61b96e9f3c3676d9fae57853bbd75a",
+  "claims-and-evidence.csv": "ad5a3dc51177ddb2e808e33948a912b81ead5d4acf4dfb372419ae052b735dcb",
+  "contributions.md": "4487981cd52de03d2431523b71acd892da48e9aeb21a6a8ccb9d299a6298121a",
+  "cpu-vs-model.csv": "c020770d72fa909f41411229c22bc9d4a82192aa0a2cc0d288817fbec5f18411",
+  "development-heldout-normalized.csv": "86fa610f193d24f145a154ae350cec832fb3dc42cd6e0f8a205f6d557c7e8560",
+  "evidence-audit.md": "6b6ed9d3812576145d01b0852e45f2f2572bbd007d895272dd598af705812bed",
+  "final-architecture-spec.md": "1d4a2940048247dfd593d50caa1916508c046598e2cc33c1a44b3fe66e0918e1",
+  "final-candidate-comparison.csv": "b2a7bd186d87a1fde68bfea6616825b84fea083c8edfa611b3cd37e97caab9d4",
+  "final-design-decision.md": "8a5fcf364564d91cb821feda70c597a509ca17afecb7faabc47acbfc907ea71f",
+  "final-pe-memory-flow.svg": "dbb8313a00738502f0ea4d6c9146355ad6e3f3fc133809ba375e18ea36c74fa9",
+  "final-system-architecture.svg": "524e09514dfe7352e2df3c87e8d66f298a28fe2736deb25c840a6cbc0e8348e7",
+  "handoff.md": "b2150cbe0752d02a8cdcbe1a13d60f20600c90c3503da3a33a41a6afcc334083",
+  "hardware-validation-roadmap.md": "b60e3ff7f685b8b9c9bf6e6fa49cffaf39d80e15cb21a81c7ce86dc7785a0a10",
+  "host-interval-overlap.csv": "c7824c9d9a4cef726d768d0ecabf3ae4f1435ea10ce1258a27a6f204ede3942d",
+  "host-tier-gaps.csv": "07cc221ce666347cf300dd4ee6232a18b8fea5e14830bba00867c3e14f42b8e3",
+  "input-format-selection.md": "b08bd752c49e11494b769beeabae7269740c6dfbb8a585652d63a549bfd27e3e",
+  "integrity-audit.json": "bf3f86d87d27568d65fde53753e8517faa7ba8c9b487926263bde457e337b900",
+  "interface-per-patch-robustness.csv": "bd654557b7b53f060d79c26c21b40fe2e4b73976e10a0e52b210adac4787d902",
+  "interface-selection.md": "3740c0723b6f13f23f171807c404df33e6dffe3e09b9c016ebd424f3d08ace7f",
+  "pareto-all-candidates.csv": "7c6920dc8fdebabde2613122dfd0c17d8c7f778f19473e23f88f225df53da5ed",
+  "pareto-pairs.csv": "e2f5ebefdbe5e2ee378cf60f982e99dd55309ee2ceb97133464ed8c383abaaed",
+  "pareto-versus-A.csv": "a1a5944f7a93b49739e2c0eaa5f8cd5b9c4f9f9e6708121fa30fb9aa03223905",
+  "partition-comparison.csv": "325fd1e2543aab7858547630a363cc356c219a067ba15fd020e57dbfbe499370",
+  "phase6b-acceptance-audit.csv": "cade7e0db9a5f872739c2f07e88a62df307626ef364f90e946679fec7752dda0",
+  "phase7-acceptance.csv": "0f7c48dcbc5b7b0907b5b83a2009035de07185b1ea23cb3a148fe2764f2a0d15",
+  "precision-selection.md": "199c568ebd4c9cade084d8396f2400bdb1ba4fff80d3e6b5c11f6bc216b55bb7",
+  "recomputed-figures.csv": "3506be3b763f8f2d0b05220ddacf1488aa0a9338aaeabf658e9eab70a2e1bbea",
+  "scenario-ranks.csv": "ff7c7df93a899c7c051d3d87c91890207bcccf0d021839a3479043013c1a0966",
+  "selection-uncertainty.md": "dd01fcbd841cb18d97c819cc94883c627890d524a06d4d1a16c21f34eb20033e",
+  "storage-sensitivity-comparison.csv": "8ae3711238636403a8972980fe84c1e7e3a9cf66ecbc1eb8e3fa2064eb4b876f",
+  "storage-width-selection.md": "58f017b7f75024621350bd7de5d27af8603825a679e500251cde3e90fb6f69df",
+  "summary.md": "951c8bfa0819d7381c13a428d1954f59e796c5f31d09ba60b8645a3fe8f5ac95"
+ }
+}

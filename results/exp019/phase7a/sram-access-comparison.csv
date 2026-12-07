@@ -1,0 +1,7 @@
+candidate,index_or_lookup_sram_bytes,slot_or_entry_value_sram_bytes,internal_row_sram_bytes,total_bytes,note
+"A (Phase 5, no index cost)",0,0,0,0,unpriced
+A bounded hash (Phase 7-A),759660736,0,0,759660736,entry reads/writes include the state; bitmap included
+B baseline (direct lookup),1299569544,326540248,0,1626109792,Phase 5 development record
+C baseline (direct lookup),1299581752,326540248,227764320,1853886320,Phase 5 development record
+B optimized (dirty lookup),613837251,326540248,0,940377499,Phase 5 development record
+C optimized (dirty lookup),613865475,326540248,227764320,1168170043,Phase 5 development record

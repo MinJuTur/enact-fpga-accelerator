@@ -1,0 +1,20 @@
+{
+  "seed": 1901,
+  "rng": "Python 3.11 Random.shuffle on a uint32 ndarray",
+  "reverse": "reverse the complete cell/bin/gene order",
+  "ties": "stable prior input position; round nearest ties-to-even",
+  "fifo": "allocation age; resident access unchanged; reload appends; free LIFO",
+  "handoff": "immediate after last commit",
+  "geometry": "G1-D1",
+  "unity_bypass_payload": 0,
+  "keep_zero_contributions_and_keys": true,
+  "historical_state_bytes_f16_f18": 4,
+  "kernel_state_bytes": 8,
+  "historical_unknowns": [
+    "seed",
+    "RNG",
+    "tie order",
+    "reverse extent",
+    "reload age policy"
+  ]
+}

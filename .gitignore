@@ -262,3 +262,6 @@ Thumbs.db
 *.bit
 *.dcp
 *.jou
+
+# EXP-019 per-cell derived output (95.7 MB, 744,950 rows). Local only; no code or test reads it.
+/results/exp019/phase2b/error-cases.csv

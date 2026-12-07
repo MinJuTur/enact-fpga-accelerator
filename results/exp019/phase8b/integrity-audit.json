@@ -1,0 +1,879 @@
+{
+ "sealed": {
+  "evaluation_protocol": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+  "source_manifest": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+  "phase5_protocol": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+  "pe_reference": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+  "phase7a_protocol_full_sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+  "phase7a_protocol_matches_phase7a_manifest": true,
+  "phase8a_protocol_sha256": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea",
+  "phase8a_protocol_equals_run_manifest": true,
+  "sealed_sources": 118,
+  "artifacts": 6,
+  "phase6b_checkpoints_checked": 170,
+  "phase6b_changed": [],
+  "phase7_outputs_checked": 32,
+  "phase7_changed": [],
+  "phase7a_outputs_checked": 37,
+  "phase7a_changed": [],
+  "phase7a_sources_unchanged": {
+   "bounded_cell_drain.py": true,
+   "bounded_cell_index.py": true,
+   "cell_cost_audit.py": true,
+   "phase7a.py": true,
+   "phase7a_cache_audit.py": true,
+   "phase7a_report.py": true,
+   "test_bounded_cell.py": true,
+   "phase7a_protocol.json": true
+  },
+  "run_inputs_equal_sealed": {
+   "patch_1_5": true,
+   "patch_2_2": true,
+   "patch_6_3": true,
+   "patch_2_1": true,
+   "patch_6_1": true,
+   "patch_5_1": true
+  },
+  "phase7a_gates": {
+   "G1": "PASS",
+   "G2": "PASS",
+   "G3": "PASS",
+   "G4": "PASS"
+  },
+  "phase7a_dev_conditions_pass": 36,
+  "phase7a_replays_pass": 3
+ },
+ "holdout_inputs_rehashed": true,
+ "holdout_input_patches": [
+  "patch_1_5",
+  "patch_2_1",
+  "patch_2_2",
+  "patch_5_1",
+  "patch_6_1",
+  "patch_6_3"
+ ],
+ "development_inputs_equal_phase2b": {
+  "patch_3_2": true,
+  "patch_3_5": true,
+  "patch_5_5": true,
+  "patch_1_2": true
+ },
+ "pe_reference_sha256_matches": true,
+ "phase7a_manifest_sha256": "bdf0f99bd8ded17cd5b877ee1f034d2a701ff7f597cd024886e86ed0f776c282",
+ "phase7a_protocol_sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+ "phase8a": {
+  "outputs_checked": 28,
+  "outputs_changed": [],
+  "manifest_sha256": "ece1476eef0d2d180ad9a00d447a81030eeddb48dfd75950a37a73fe5ff2f51b",
+  "run_manifest_copy_equals_raw": true,
+  "protocol_sha256": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea",
+  "protocol_equals_manifest": true,
+  "protocol_copy_equal": true,
+  "phase7a_protocol_in_run": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+  "new_sources_unchanged": {
+   "phase8a.py": true,
+   "phase8a_protocol.json": true,
+   "phase8a_report.py": true,
+   "phase8a_fixtures.py": true,
+   "test_bounded_limit.py": true,
+   "test_phase8a.py": true
+  },
+  "run_sources_unchanged": {
+   "bounded_cell_drain.py": true,
+   "bounded_cell_index.py": true,
+   "cost_model.py": true,
+   "integrated_host.py": true,
+   "integrated_kernel.py": true,
+   "integrated_output.py": true,
+   "phase5.py": true,
+   "phase6b.py": true,
+   "phase8a.py": true,
+   "phase8a_fixtures.py": true,
+   "phase8a_protocol.json": true
+  },
+  "raw_checkpoints": 54,
+  "raw_status": {
+   "PASS": 54
+  },
+  "failure_files": [],
+  "raw_checkpoint_sha256": {
+   "patch_1_5/patch_1_5-A-F18-B0-M0-4B.json": "995d428de4fddaf79fac0c116a75a18801ecac673ff1c32a038f6ffed8dc6e81",
+   "patch_1_5/patch_1_5-A-F18-B0-M1-4B.json": "57210ed43c15a727e20bc45bf3a9b0862adadb079c8317ce16ab145fc85fa08b",
+   "patch_1_5/patch_1_5-A-F18-C3-M1-4B.json": "d89b1c743cd8fd9f88e7ce1b15e9ecd2a871ed766581e39286d745b417f6ca03",
+   "patch_1_5/patch_1_5-A-F23-B0-M0-5B.json": "f335c56d7a53cfa816d7c84636269945a4b2ef9f9547a139dfe0041e7b99a975",
+   "patch_1_5/patch_1_5-A-F23-B0-M0-8B.json": "822e8ddff30bd43359fd40f4c904130bb84809b8dc98789ff19acb9aa1fcf8ce",
+   "patch_1_5/patch_1_5-A-F23-B0-M1-5B.json": "3ef2ae5a69836c9d73b1b920a0c2ad5558f1ecbc7b757639e03e3e690d60e7aa",
+   "patch_1_5/patch_1_5-A-F23-B0-M1-8B.json": "c3171f04959a1e1b24af20c46219dffd1a6b1e99e9570ab14f9eea812baa69f3",
+   "patch_1_5/patch_1_5-A-F23-C3-M1-5B.json": "0ea90db8c157a09416105b367b119834c1b7027386e2d42df6b61c220373da56",
+   "patch_1_5/patch_1_5-A-F23-C3-M1-8B.json": "9e5d5919adc184458a5645a4a163679e6325722690fd2455644650623f928cd3",
+   "patch_2_1/patch_2_1-A-F18-B0-M0-4B.json": "bd849c1f492d841128bb3408cfb51a810dfb37161ccb6077d7b04312bf086c05",
+   "patch_2_1/patch_2_1-A-F18-B0-M1-4B.json": "770df14b5ee6a6e043cef98e2d155d191ae7d48e3fa8a232b86d7901015ce104",
+   "patch_2_1/patch_2_1-A-F18-C3-M1-4B.json": "20ec7c130c6d76b1352ec565f3ac08cea88c94bb667ad42434c7ed6449dee449",
+   "patch_2_1/patch_2_1-A-F23-B0-M0-5B.json": "4ba41409c44a7734041d7e200b20da9633fcc55fbc596b99684758e87f53b5f6",
+   "patch_2_1/patch_2_1-A-F23-B0-M0-8B.json": "cff0f2f963b4a9510273aac13fd221d64b9d179e7fa3b7083b051baee8a0d756",
+   "patch_2_1/patch_2_1-A-F23-B0-M1-5B.json": "6431a09f345934c18f748d8bb87153b1a5c94a480adcc0bee74604303a582a12",
+   "patch_2_1/patch_2_1-A-F23-B0-M1-8B.json": "bed4e8feafea7c6e7100ddd593e658ea73cb4c86d65a3e4a6b9e50db958eca42",
+   "patch_2_1/patch_2_1-A-F23-C3-M1-5B.json": "48220e02625aa585fab1fab7616a64f22ec0156bb2fac37be6d9100967d06a7c",
+   "patch_2_1/patch_2_1-A-F23-C3-M1-8B.json": "eb32caded7af68230abf64e8c3799a89e5176622e93c373ce448a3b89fda35d3",
+   "patch_2_2/patch_2_2-A-F18-B0-M0-4B.json": "359562358f5bb7f48b0e273bfc495be09b3450e906f804f1a8c10baa60495b87",
+   "patch_2_2/patch_2_2-A-F18-B0-M1-4B.json": "f717631e08b8bfdc251da87b6c54e6c2f0cf677a3c1b8c2e4ba12e70c8b05a77",
+   "patch_2_2/patch_2_2-A-F18-C3-M1-4B.json": "7551496fd35013687dad07e6563d7c094ff139075d0a25e384c196d6addec52a",
+   "patch_2_2/patch_2_2-A-F23-B0-M0-5B.json": "22c5ed081bd45850b7d2b79770cda7771222563b3642ce4523c908856df50964",
+   "patch_2_2/patch_2_2-A-F23-B0-M0-8B.json": "2c6dd902455116f5ec7f9bdcb0bdf1e90908f28088693c4b7fbb1bdf31f1ecd3",
+   "patch_2_2/patch_2_2-A-F23-B0-M1-5B.json": "3d78e7a7bc7819e7291a8bdec4782d63d20a936cee67bb61398749ad16cc7083",
+   "patch_2_2/patch_2_2-A-F23-B0-M1-8B.json": "249059d2b88d079fa4045d1e9fb9e05f38b51360676ee26035d3ca101af72485",
+   "patch_2_2/patch_2_2-A-F23-C3-M1-5B.json": "4d380a71afa839ee9756f7ce243b8605ef1a181587108b0baf9a9e9492f48331",
+   "patch_2_2/patch_2_2-A-F23-C3-M1-8B.json": "c123bb8806d8758df41ceb9e5fa673c70f965d61de833cbdce0c6f05c28b33a4",
+   "patch_5_1/patch_5_1-A-F18-B0-M0-4B.json": "1d8430f11fce3173f11128af978f8572d075a7c29fb1cba98c901f94be190e62",
+   "patch_5_1/patch_5_1-A-F18-B0-M1-4B.json": "9eab86978e78b7ba6cfb8e4c46f10f1ed12ff1cc7f3784a4aa7c9a6966a533d7",
+   "patch_5_1/patch_5_1-A-F18-C3-M1-4B.json": "42e09d21a490f6a991b80dbe6dec98ffdd1a7a275ae9d5e5bbd4123cf9a4a083",
+   "patch_5_1/patch_5_1-A-F23-B0-M0-5B.json": "ed661f431d049c3c60ad3a5cd705675344a17c41268319cb225d19590c86e0f3",
+   "patch_5_1/patch_5_1-A-F23-B0-M0-8B.json": "183186812a53dfae576018a9cb503fb638c01644c5a8bb82efbb94cbcca33d20",
+   "patch_5_1/patch_5_1-A-F23-B0-M1-5B.json": "2bf4157fe8f0938d164ff42ef902f60bd6af704ef4abde7be5d4ac141986538c",
+   "patch_5_1/patch_5_1-A-F23-B0-M1-8B.json": "dea26c897803aad0bf508711d326c539bdde17201f4e29199a6ec0ea54db02b8",
+   "patch_5_1/patch_5_1-A-F23-C3-M1-5B.json": "dc78dc55b278955fc282adf3540cb79a6ba0121929a0b88fdfea1f609929aef0",
+   "patch_5_1/patch_5_1-A-F23-C3-M1-8B.json": "30f06cfa5ce75805b3ca6984f19c069d451a4dd278dd9f379cc802db421ef102",
+   "patch_6_1/patch_6_1-A-F18-B0-M0-4B.json": "f91dde204fc83c96d85b4c39402b13265a6b49652e275bfdb01c8b949339b9a5",
+   "patch_6_1/patch_6_1-A-F18-B0-M1-4B.json": "1a8f442d243734e1e6265b66cc45423bc1f535e86d1ca4ff2e55330ba77bc38b",
+   "patch_6_1/patch_6_1-A-F18-C3-M1-4B.json": "d9881d294bcb4dbdeaf77458f29c63f8d817402ceb424714d24ec354115e4f11",
+   "patch_6_1/patch_6_1-A-F23-B0-M0-5B.json": "875d8a5a4f408cba7c1ce683081d81bd5c6f912d891d8a5410055058fe0dde9b",
+   "patch_6_1/patch_6_1-A-F23-B0-M0-8B.json": "57d32ab3ec76bb775ce003dfc83e76f98734d3e1ff7fa6b751fdb6d5535ca081",
+   "patch_6_1/patch_6_1-A-F23-B0-M1-5B.json": "551082677da561e3faa7abe7c716bb6ae94df46ffb2424cf5c871a21fedaecfa",
+   "patch_6_1/patch_6_1-A-F23-B0-M1-8B.json": "bb5c11124f93ba17013f45c68115d8f50d29f48fdcc56f6ea4bf25cb791467e8",
+   "patch_6_1/patch_6_1-A-F23-C3-M1-5B.json": "14a49a0fb20250b8e6aea2a0cf4d36e0529605699a3c2292eaf9c155682051f6",
+   "patch_6_1/patch_6_1-A-F23-C3-M1-8B.json": "ba3118c7414008ce23626781ebd0acd9dd926ec9adfaeb329569d572899801f1",
+   "patch_6_3/patch_6_3-A-F18-B0-M0-4B.json": "b9fbc095fbee3ce97f360c99ed4d05047f648961130bece020c36818cf4e18c5",
+   "patch_6_3/patch_6_3-A-F18-B0-M1-4B.json": "f630e0dcf3d116e944c91245117227d8bd15440e153170e4c4e328e87508e366",
+   "patch_6_3/patch_6_3-A-F18-C3-M1-4B.json": "0d39e7eb1bb866e412becf252f39257de8281b97d873b113b80a61db7765aca3",
+   "patch_6_3/patch_6_3-A-F23-B0-M0-5B.json": "cd03a31ce081cb2b872cdc8b8cdcf377258130e28ad1020e08d4152c0fd87139",
+   "patch_6_3/patch_6_3-A-F23-B0-M0-8B.json": "5789a196d8feace583f296f7e065cc06b139cdbf44ae7b0aedd1394f9face3a9",
+   "patch_6_3/patch_6_3-A-F23-B0-M1-5B.json": "e2382a54213e88072688bfd12673aa48d19df8940e3452f35135f81814fc5878",
+   "patch_6_3/patch_6_3-A-F23-B0-M1-8B.json": "2742b4a544a1b06ea4c583226406c1b68c0d217fe9e097f2acf519225cb5e402",
+   "patch_6_3/patch_6_3-A-F23-C3-M1-5B.json": "8250964e4dde1740cf7d8b0623d8173e70a9a2cc9c28d6703c9b722861b3c8b3",
+   "patch_6_3/patch_6_3-A-F23-C3-M1-8B.json": "68f4f28f4b013653405182c384ba160e9ecb12a3da1afed2187cd9eae63d0260"
+  },
+  "replay_checkpoints": 4,
+  "replay_checkpoint_sha256": {
+   "patch_1_5/patch_1_5-A-F23-C3-M1-5B.json": "8a849db1d2cf84e9db0c4bb1de19fecc0746723ed3628559acb69fb1596e228b",
+   "patch_2_1/patch_2_1-A-F18-B0-M0-4B.json": "eeb0b77651e30af2cb3527e3f106f76a4991357b098f5ad529e48b15b3458fb3",
+   "patch_5_1/patch_5_1-A-F18-C3-M1-4B.json": "0ea663332fac72d9b29ee136780c0a7aec3d7658e296107b0d21f32babfc4b8e",
+   "patch_6_3/patch_6_3-A-F23-B0-M0-8B.json": "dffb351b5b1158adfb716ad1b716fbc05e21dacd18f43d54927239a54c8b33ac"
+  },
+  "acceptance": {
+   "PASS": 18,
+   "PARTIAL": 2
+  },
+  "gates": {
+   "H1": "PASS",
+   "H2": "PASS",
+   "H3": "PASS",
+   "H4 (fixed-structure/live peak)": "PASS",
+   "H4 (reserved bytes in use)": "PASS",
+   "H5": "PASS"
+  }
+ },
+ "probe_stream_identity": [
+  {
+   "patch": "patch_1_5",
+   "fraction": 18,
+   "conditions": 3,
+   "histograms_identical": true,
+   "index_counters_identical": true,
+   "contributions": 334736
+  },
+  {
+   "patch": "patch_1_5",
+   "fraction": 23,
+   "conditions": 6,
+   "histograms_identical": true,
+   "index_counters_identical": true,
+   "contributions": 334748
+  },
+  {
+   "patch": "patch_2_1",
+   "fraction": 18,
+   "conditions": 3,
+   "histograms_identical": true,
+   "index_counters_identical": true,
+   "contributions": 6373954
+  },
+  {
+   "patch": "patch_2_1",
+   "fraction": 23,
+   "conditions": 6,
+   "histograms_identical": true,
+   "index_counters_identical": true,
+   "contributions": 6376426
+  },
+  {
+   "patch": "patch_2_2",
+   "fraction": 18,
+   "conditions": 3,
+   "histograms_identical": true,
+   "index_counters_identical": true,
+   "contributions": 4347482
+  },
+  {
+   "patch": "patch_2_2",
+   "fraction": 23,
+   "conditions": 6,
+   "histograms_identical": true,
+   "index_counters_identical": true,
+   "contributions": 4348550
+  },
+  {
+   "patch": "patch_5_1",
+   "fraction": 18,
+   "conditions": 3,
+   "histograms_identical": true,
+   "index_counters_identical": true,
+   "contributions": 8248423
+  },
+  {
+   "patch": "patch_5_1",
+   "fraction": 23,
+   "conditions": 6,
+   "histograms_identical": true,
+   "index_counters_identical": true,
+   "contributions": 8251356
+  },
+  {
+   "patch": "patch_6_1",
+   "fraction": 18,
+   "conditions": 3,
+   "histograms_identical": true,
+   "index_counters_identical": true,
+   "contributions": 371913
+  },
+  {
+   "patch": "patch_6_1",
+   "fraction": 23,
+   "conditions": 6,
+   "histograms_identical": true,
+   "index_counters_identical": true,
+   "contributions": 372082
+  },
+  {
+   "patch": "patch_6_3",
+   "fraction": 18,
+   "conditions": 3,
+   "histograms_identical": true,
+   "index_counters_identical": true,
+   "contributions": 1536691
+  },
+  {
+   "patch": "patch_6_3",
+   "fraction": 23,
+   "conditions": 6,
+   "histograms_identical": true,
+   "index_counters_identical": true,
+   "contributions": 1536855
+  }
+ ],
+ "scope_counts": [
+  {
+   "scope": "phase1a conditions",
+   "file": "phase1a/conditions.csv",
+   "rows": 12,
+   "unique_patches": 3,
+   "patches": "patch_1_1;patch_1_4;patch_3_2",
+   "status_counts": ""
+  },
+  {
+   "scope": "phase1b synthetic matrix",
+   "file": "phase1b/synthetic-matrix.csv",
+   "rows": 60,
+   "unique_patches": null,
+   "patches": "",
+   "status_counts": "{\"PASS\": 60}"
+  },
+  {
+   "scope": "phase1b real smoke",
+   "file": "phase1b/smoke-test.csv",
+   "rows": 6,
+   "unique_patches": null,
+   "patches": "",
+   "status_counts": "{\"PASS\": 6}"
+  },
+  {
+   "scope": "phase2a F18 control",
+   "file": "phase2a/f18-control-results.csv",
+   "rows": 60,
+   "unique_patches": 3,
+   "patches": "patch_1_1;patch_1_4;patch_3_2",
+   "status_counts": "{\"PASS\": 60}"
+  },
+  {
+   "scope": "phase2a F16 reproduction",
+   "file": "phase2a/f16-reproduction.csv",
+   "rows": 20,
+   "unique_patches": 1,
+   "patches": "patch_3_2",
+   "status_counts": "{\"PASS\": 20}"
+  },
+  {
+   "scope": "phase2a F23 diagnostic",
+   "file": "phase2a/f23-diagnostic.csv",
+   "rows": 2,
+   "unique_patches": 1,
+   "patches": "patch_3_2",
+   "status_counts": "{\"PASS\": 2}"
+  },
+  {
+   "scope": "phase2b precision sweep",
+   "file": "phase2b/precision-sweep.csv",
+   "rows": 714,
+   "unique_patches": 42,
+   "patches": "",
+   "status_counts": ""
+  },
+  {
+   "scope": "phase2b FP32",
+   "file": "phase2b/fp32-comparison.csv",
+   "rows": 42,
+   "unique_patches": 42,
+   "patches": "",
+   "status_counts": ""
+  },
+  {
+   "scope": "phase2b ENACT FP64 reference",
+   "file": "phase2b/enact-reference-validation.csv",
+   "rows": 42,
+   "unique_patches": 42,
+   "patches": "",
+   "status_counts": "{\"True\": 42}"
+  },
+  {
+   "scope": "phase3 functional",
+   "file": "phase3/functional-validation.csv",
+   "rows": 14,
+   "unique_patches": null,
+   "patches": "",
+   "status_counts": "{\"PASS\": 14}"
+  },
+  {
+   "scope": "phase4 functional",
+   "file": "phase4/functional-validation.csv",
+   "rows": 36,
+   "unique_patches": null,
+   "patches": "",
+   "status_counts": "{\"PASS\": 36}"
+  },
+  {
+   "scope": "phase5 functional",
+   "file": "phase5/functional-validation.csv",
+   "rows": 120,
+   "unique_patches": 4,
+   "patches": "patch_1_2;patch_3_2;patch_3_5;patch_5_5",
+   "status_counts": "{\"PASS\": 120}"
+  },
+  {
+   "scope": "phase6a variant validation",
+   "file": "phase6a/variant-validation.csv",
+   "rows": 28,
+   "unique_patches": 4,
+   "patches": "patch_1_2;patch_3_2;patch_3_5;patch_5_5",
+   "status_counts": "{\"PASS\": 28}"
+  },
+  {
+   "scope": "phase6b evaluation matrix",
+   "file": "phase6b/evaluation-matrix-results.csv",
+   "rows": 162,
+   "unique_patches": 6,
+   "patches": "patch_1_5;patch_2_1;patch_2_2;patch_5_1;patch_6_1;patch_6_3",
+   "status_counts": "{\"PASS\": 162}"
+  },
+  {
+   "scope": "phase7a functional (bounded A, development)",
+   "file": "phase7a/functional-validation.csv",
+   "rows": 36,
+   "unique_patches": 4,
+   "patches": "patch_1_2;patch_3_2;patch_3_5;patch_5_5",
+   "status_counts": "{\"PASS\": 36}"
+  },
+  {
+   "scope": "phase8a functional (bounded A, holdout)",
+   "file": "phase8a/functional-validation.csv",
+   "rows": 54,
+   "unique_patches": 6,
+   "patches": "patch_1_5;patch_2_1;patch_2_2;patch_5_1;patch_6_1;patch_6_3",
+   "status_counts": "{\"PASS\": 54}"
+  },
+  {
+   "scope": "phase8a forced fixtures",
+   "file": "phase8a/forced-fixtures.csv",
+   "rows": 5,
+   "unique_patches": null,
+   "patches": "",
+   "status_counts": ""
+  },
+  {
+   "scope": "phase6b replays",
+   "file": "phase6b/reproducibility.json",
+   "rows": 7,
+   "status_counts": "{\"PASS\": 7}"
+  },
+  {
+   "scope": "phase7a replays",
+   "file": "phase7a/reproducibility.json",
+   "rows": 3
+  },
+  {
+   "scope": "phase8a replays",
+   "file": "phase8a/reproducibility.json",
+   "rows": 4
+  }
+ ],
+ "acceptance": {
+  "phase1b": {
+   "file": "results/exp019/phase1b/contract-checks.csv",
+   "counts": {
+    "PASS": 16
+   },
+   "not_pass": []
+  },
+  "phase5": {
+   "file": "results/exp019/phase5/acceptance.csv",
+   "counts": {
+    "PASS": 23,
+    "PARTIAL": 1
+   },
+   "not_pass": [
+    {
+     "criterion": "13",
+     "status": "PARTIAL",
+     "evidence": "Logical ledger reconciled with actual payloads and scoped 64 B estimate; full SRAM-port and dense-state physical address trace unavailable"
+    }
+   ]
+  },
+  "phase6a": {
+   "file": "results/exp019/phase6a/acceptance.csv",
+   "counts": {
+    "PASS": 19,
+    "PARTIAL": 1
+   },
+   "not_pass": [
+    {
+     "criterion": "4",
+     "status": "PARTIAL",
+     "evidence": "Exact offsets and ordering added for scoped fixtures and development; whole-device address and SRAM-port trace unresolved"
+    }
+   ]
+  },
+  "phase6b": {
+   "file": "results/exp019/phase6b/acceptance-contract-checks.csv",
+   "counts": {
+    "PASS": 10,
+    "BLOCKED": 1,
+    "UNVERIFIED": 1,
+    "NOT_SCHEDULED": 1,
+    "NOT_PERFORMED": 1
+   },
+   "not_pass": [
+    {
+     "check": "C11",
+     "item": "independent C4",
+     "status": "BLOCKED"
+    },
+    {
+     "check": "C12",
+     "item": "physical memory access, ports, banking, RAW, II, clock",
+     "status": "UNVERIFIED"
+    },
+    {
+     "check": "C13",
+     "item": "optional parallel CPU",
+     "status": "NOT_SCHEDULED"
+    },
+    {
+     "check": "C14",
+     "item": "actual FPGA execution or synthesis",
+     "status": "NOT_PERFORMED"
+    }
+   ]
+  },
+  "phase7 (Phase 6-B audit)": {
+   "file": "results/exp019/phase7/phase6b-acceptance-audit.csv",
+   "counts": {
+    "PASS": 26,
+    "PARTIAL": 2
+   },
+   "not_pass": [
+    {
+     "criterion": "23",
+     "original": "개발군과 보류군의 비교 및 가설 검증",
+     "status": "PARTIAL"
+    },
+    {
+     "criterion": "26",
+     "original": "Phase 7 선정 근거 및 미해결 사항 정리",
+     "status": "PARTIAL"
+    }
+   ]
+  },
+  "phase7": {
+   "file": "results/exp019/phase7/phase7-acceptance.csv",
+   "counts": {
+    "PASS": 19,
+    "PARTIAL": 1
+   },
+   "not_pass": [
+    {
+     "criterion": "6",
+     "item": "인터페이스 선정 근거 확보",
+     "status": "PARTIAL"
+    }
+   ]
+  },
+  "phase7a": {
+   "file": "results/exp019/phase7a/acceptance.csv",
+   "counts": {
+    "PASS": 18,
+    "PARTIAL": 2
+   },
+   "not_pass": [
+    {
+     "criterion": "11",
+     "item": "Spill/fallback의 정확성과 비용 검증",
+     "status": "PARTIAL"
+    },
+    {
+     "criterion": "13",
+     "item": "B/C와의 공정한 비용 경계 확보",
+     "status": "PARTIAL"
+    }
+   ]
+  },
+  "phase8a": {
+   "file": "results/exp019/phase8a/acceptance.csv",
+   "counts": {
+    "PASS": 18,
+    "PARTIAL": 2
+   },
+   "not_pass": [
+    {
+     "criterion": "13",
+     "item": "용량 경계와 fallback",
+     "status": "PARTIAL"
+    },
+    {
+     "criterion": "17",
+     "item": "Pareto와 강건성",
+     "status": "PARTIAL"
+    }
+   ]
+  }
+ },
+ "cli": {
+  "input_audit": {
+   "returncode": 0,
+   "usage": "usage: input_audit.py [-h] --data-root DATA_ROOT --patch {patch_3_2,patch_1_4,patch_1_1} --output OUTPUT"
+  },
+  "phase1b": {
+   "returncode": 0,
+   "usage": "usage: phase1b.py [-h] --data-root DATA_ROOT --output OUTPUT [--replay-of REPLAY_OF] [--publish PUBLISH]"
+  },
+  "phase2a": {
+   "returncode": 0,
+   "usage": "usage: phase2a.py [-h] --data-root DATA_ROOT --output OUTPUT --group {f18,extensions,replay} [--compiler COMPILER] [--replay-from REPLAY_FROM]"
+  },
+  "phase2b": {
+   "returncode": 0,
+   "usage": "usage: phase2b.py [-h] --data-root DATA_ROOT --output OUTPUT [--workers WORKERS] [--patch PATCH] [--fraction FRACTION]"
+  },
+  "phase3": {
+   "returncode": 0,
+   "usage": "usage: phase3.py [-h] --data-root DATA_ROOT --output OUTPUT [--representative]"
+  },
+  "phase4": {
+   "returncode": 0,
+   "usage": "usage: phase4.py [-h] --data-root DATA_ROOT --output OUTPUT [--workers WORKERS] [--representative]"
+  },
+  "phase5": {
+   "returncode": 0,
+   "usage": "usage: phase5.py [-h] --data-root DATA_ROOT --output OUTPUT [--workers WORKERS] [--representative]"
+  },
+  "phase6a": {
+   "returncode": 0,
+   "usage": "usage: phase6a.py [-h] --data-root DATA_ROOT [--evidence EVIDENCE] --output OUTPUT [--verify]"
+  },
+  "heldout_evaluation": {
+   "returncode": 0,
+   "usage": "usage: heldout_evaluation.py [-h] --data-root DATA_ROOT --output OUTPUT"
+  },
+  "summarize_heldout": {
+   "returncode": 0,
+   "usage": "usage: summarize_heldout.py [-h] --run RUN --output OUTPUT"
+  },
+  "plot_heldout": {
+   "returncode": 0,
+   "usage": "usage: plot_heldout.py [-h] results"
+  },
+  "phase7": {
+   "returncode": 0,
+   "usage": "usage: phase7.py [-h] --output OUTPUT [--data-root DATA_ROOT] [--skip-regression]"
+  },
+  "phase7a": {
+   "returncode": 0,
+   "usage": "usage: phase7a.py [-h] --data-root DATA_ROOT --output OUTPUT [--workers WORKERS] [--replay] [--only-patch ONLY_PATCH]"
+  },
+  "phase7a_cache_audit": {
+   "returncode": 0,
+   "usage": "usage: phase7a_cache_audit.py [-h] --data-root DATA_ROOT --output OUTPUT [--patches PATCHES [PATCHES ...]]"
+  },
+  "phase7a_report": {
+   "returncode": 0,
+   "usage": "usage: phase7a_report.py [-h] --run RUN --replay REPLAY --output OUTPUT [--skip-regression]"
+  },
+  "phase8a": {
+   "returncode": 0,
+   "usage": "usage: phase8a.py [-h] --data-root DATA_ROOT --output OUTPUT [--workers WORKERS] [--replay]"
+  },
+  "phase8a_report": {
+   "returncode": 0,
+   "usage": "usage: phase8a_report.py [-h] --run RUN --replay REPLAY --output OUTPUT [--skip-regression]"
+  },
+  "phase8b_audit": {
+   "returncode": 0,
+   "usage": "usage: phase8b_audit.py [-h] [--data-root DATA_ROOT] [--scratch SCRATCH] [--skip-regression] [--skip-clean-copy]"
+  },
+  "phase8b_report": {
+   "returncode": 0,
+   "usage": "usage: phase8b_report.py [-h] [--output OUTPUT]"
+  }
+ },
+ "git": {
+  "head": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+  "branch": "main",
+  "status": [
+   "?? experiments/exp019/",
+   "?? results/exp019/"
+  ],
+  "staged": "",
+  "tracked_diff": ""
+ },
+ "clean_copy_tests": {
+  "experiments.exp010.test_assignment": {
+   "tests": 4,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp011.test_workload": {
+   "tests": 5,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp012.test_model_b": {
+   "tests": 11,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp012.test_model_c": {
+   "tests": 6,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp012.test_phase3b": {
+   "tests": 9,
+   "ok": false,
+   "tail": "FAILED (errors=1)",
+   "first_error": "FileNotFoundError"
+  },
+  "experiments.exp012.test_phase4": {
+   "tests": null,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp012.test_phase5": {
+   "tests": 2,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp012.test_phase7": {
+   "tests": null,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp012.test_portable_evidence": {
+   "tests": 2,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp013.test_grouping": {
+   "tests": 10,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp013.test_phase4": {
+   "tests": null,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp014.test_compressed": {
+   "tests": 6,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp014.test_wire": {
+   "tests": 5,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp015.test_async_model": {
+   "tests": 14,
+   "ok": true,
+   "tail": "OK (skipped=1)",
+   "first_error": ""
+  },
+  "experiments.exp015.test_benchmark": {
+   "tests": 5,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp015.test_host": {
+   "tests": 6,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp015.test_model": {
+   "tests": 10,
+   "ok": true,
+   "tail": "OK (skipped=1)",
+   "first_error": ""
+  },
+  "experiments.exp015.test_optimized_host": {
+   "tests": 5,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp015.test_phase5": {
+   "tests": 5,
+   "ok": false,
+   "tail": "FAILED (errors=1)",
+   "first_error": "FileNotFoundError"
+  },
+  "experiments.exp019.test_bounded_cell": {
+   "tests": 8,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_bounded_limit": {
+   "tests": 2,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_evaluation_protocol": {
+   "tests": 4,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_heldout_evaluation": {
+   "tests": 4,
+   "ok": false,
+   "tail": "FAILED (errors=2)",
+   "first_error": "FileNotFoundError"
+  },
+  "experiments.exp019.test_input_audit": {
+   "tests": 5,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_integrated_wire": {
+   "tests": 3,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_integration": {
+   "tests": 4,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_interface_diagnostics": {
+   "tests": 4,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_interfaces": {
+   "tests": 4,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_pe": {
+   "tests": 5,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_pe_control": {
+   "tests": 7,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_phase5": {
+   "tests": 4,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_phase8a": {
+   "tests": null,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_precision_eval": {
+   "tests": 2,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_reference": {
+   "tests": 2,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_replay": {
+   "tests": 0,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_serialization": {
+   "tests": 4,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  },
+  "experiments.exp019.test_stream": {
+   "tests": 2,
+   "ok": true,
+   "tail": "OK",
+   "first_error": ""
+  }
+ }
+}

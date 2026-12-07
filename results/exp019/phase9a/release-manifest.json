@@ -1,0 +1,4055 @@
+{
+ "phase": "EXP-019 Phase 9-A",
+ "kind": "release manifest of the files committed to the experiment branch; separate from the historical research manifests",
+ "self_reference_rule": "this file and release-file-inventory.csv are not listed in themselves; every other release file is hashed",
+ "generator": "experiments/exp019/phase9a_release.py inventory",
+ "python": "3.11.9",
+ "totals": {
+  "files": 442,
+  "bytes": 6489891,
+  "max_file_bytes": 916708,
+  "max_file": "results/exp019/phase6b/patch-service-results.csv",
+  "new_files": 438,
+  "updated_files": 4
+ },
+ "withheld": [
+  {
+   "path": "results/exp019/phase2b/error-cases.csv",
+   "bytes": 95677647,
+   "sha256": "8f49b07719aaf58a8eb13bc18fcfc8e17cb4bc8ffc51f6f4c308533b0c7e1746"
+  },
+  {
+   "path": "results/exp019/phase5/environment.json",
+   "bytes": 824,
+   "sha256": "dae6a201bf3a5ed99a1ae237cf55ee9fb6a9929c92e2ce64d9d5e41601ef1183"
+  },
+  {
+   "path": "results/exp019/phase6b/environment.json",
+   "bytes": 826,
+   "sha256": "307332075a532169a6fde36ba341d3b0e4593e56bfe90c3863e8109d2fef4881"
+  },
+  {
+   "path": "results/exp019/phase7/contributions.md",
+   "bytes": 3626,
+   "sha256": "4487981cd52de03d2431523b71acd892da48e9aeb21a6a8ccb9d299a6298121a"
+  },
+  {
+   "path": "results/exp019/phase8b/contributions.md",
+   "bytes": 5920,
+   "sha256": "03ad742325107e2e8cae0bb325353be07f54eff05b09fb00375a1b54547cfdfc"
+  },
+  {
+   "path": "results/exp019/phase8b/experiment-record-draft.md",
+   "bytes": 2558,
+   "sha256": "f42f43a3c6b2c714c51c374b1166f66c972875a2bff5acec4496381c69eb0b1a"
+  },
+  {
+   "path": "results/exp019/phase8b/joint-research-document-draft.md",
+   "bytes": 2514,
+   "sha256": "a2b6d35a918a26f531f7c492e93326b9ba400b0cdb2cf2e37dff79c52bfd3ff7"
+  }
+ ],
+ "historical_manifests": {
+  "note": "These Phase manifests describe the full local research evidence, including files that are not released. Their hashes still match the local files. They cannot be fully re-verified from the released files alone.",
+  "paths": {
+   "phase2a": "results/exp019/phase2a/manifest.json",
+   "phase2b": "results/exp019/phase2b/manifest.json",
+   "phase3": "results/exp019/phase3/manifest.json",
+   "phase4": "results/exp019/phase4/manifest.json",
+   "phase5": "results/exp019/phase5/manifest.json",
+   "phase6b": "results/exp019/phase6b/manifest.json",
+   "phase7": "results/exp019/phase7/manifest.json",
+   "phase7a": "results/exp019/phase7a/manifest.json",
+   "phase8a": "results/exp019/phase8a/manifest.json",
+   "phase8b": "results/exp019/phase8b/manifest.json"
+  }
+ },
+ "pins": {
+  "evaluation_protocol": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+  "source_manifest": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+  "phase5_protocol": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+  "pe_reference": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+  "phase7a_protocol": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+  "phase8a_protocol": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea"
+ },
+ "files": [
+  {
+   "path": ".gitattributes",
+   "sha256": "e7bea99b91423df86008e9d546ac3251cd53990bca6e5d8241d8fc9aa960ff33",
+   "bytes": 2895,
+   "kind": "repository document (updated)",
+   "scope": "public",
+   "change": "update",
+   "dependency": "none"
+  },
+  {
+   "path": ".gitignore",
+   "sha256": "e15d752f23f7215cf8d2648786f55dfdfc8afd678c05c31a35ad99533baf8810",
+   "bytes": 5680,
+   "kind": "repository document (updated)",
+   "scope": "public",
+   "change": "update",
+   "dependency": "none"
+  },
+  {
+   "path": "README.md",
+   "sha256": "55bf409e667ceee35c057bb486da6c644d9c124f32fc840d87f757f44d3870a7",
+   "bytes": 11665,
+   "kind": "repository document (updated)",
+   "scope": "public",
+   "change": "update",
+   "dependency": "none"
+  },
+  {
+   "path": "docs/experiment-plan.md",
+   "sha256": "8dbe89fcd4065ae78057cf07b357ae4e81c818bd966f8253aa658eb2debf1fa6",
+   "bytes": 6380,
+   "kind": "repository document (updated)",
+   "scope": "public",
+   "change": "update",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/README.md",
+   "sha256": "f4b1d010f1baaaeb1c1e0dd022bdcc473e3384ecc86a6b6305efe31e366808a5",
+   "bytes": 2810,
+   "kind": "contract or note",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/architecture_variants.py",
+   "sha256": "dd090d1ba525b5e2add6d5642cd894b198ed6c30203aecb0ec36bd368f8d5ff6",
+   "bytes": 4364,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/benchmark_interfaces.py",
+   "sha256": "bdab7b9d4ac6a8689b03291b95ffd738a1134ff578191736dc53e9ea97cf85cb",
+   "bytes": 10685,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/bounded_cell_drain.py",
+   "sha256": "c402a3118dd51396685fc30ed5b49901b7ac1bb2fba14fea8ed1a4484b89f9af",
+   "bytes": 1418,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/bounded_cell_index.py",
+   "sha256": "a46cb7a52b1041f8f25f1de20609d1f4bab2072847175950c3d6ed7609934a9b",
+   "bytes": 14132,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/cell_cost_audit.py",
+   "sha256": "12b1bc1203dbbf6991ecb2e92108e7ac861a9b6d52c077de0854dc4973f6b412",
+   "bytes": 6411,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/cost_audit.py",
+   "sha256": "986fac3bd8e2021b5ebfc77c774def339fc7728c82d0f6706863577236c5ae5d",
+   "bytes": 6482,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/cost_model.py",
+   "sha256": "d3001392bdec7a1ed135743e0041ff71afaa3905b2cc695b56c10b1649fd451a",
+   "bytes": 9547,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/evaluation_protocol.py",
+   "sha256": "b021da597be52849200d2cd58b42b32857540d00fdc32d4e17d9e9221077ee3f",
+   "bytes": 4528,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/heldout_evaluation.py",
+   "sha256": "d23bddc0cf2340e862166aebc34caaea301e7edef58f83bb6d1f26d93199db78",
+   "bytes": 8501,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/heldout_selection.py",
+   "sha256": "bae88e4f49b546edf707db462e045aa108edcd47f9f2251619466d98db1bd220",
+   "bytes": 4349,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/input_audit.py",
+   "sha256": "32072a511e682b72114357b592ba511a06e310276167ddb73e63e024beaecce9",
+   "bytes": 21458,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/integrated_host.py",
+   "sha256": "e2e25773eca6ffd315d9089a098c620bea7ee0fcf653afce523801f99bf60061",
+   "bytes": 1181,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/integrated_kernel.py",
+   "sha256": "96288b7cdecf85ffbbf6d208114039833ff90995789b60513051650fb6f2d1fc",
+   "bytes": 12087,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/integrated_output.py",
+   "sha256": "8e40ebf685f54bd702c4131e99370bd7977518273b9104492b62cf092cbd2416",
+   "bytes": 3253,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/integrated_system.py",
+   "sha256": "106e0807e54830bc64acd198a911125ae0bf7e425894664f4ee5aa32ad600d5d",
+   "bytes": 1699,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/integration_contract.md",
+   "sha256": "8ab3ec82137e6d087ad41f71edac5c7fcb8c0bdea69fe0dd759fefbf5c189459",
+   "bytes": 3834,
+   "kind": "contract or note",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/interface_contract.md",
+   "sha256": "60a2461335c5b21e1aa7f7fbcca5e71b2a18b95805b4b7c790d71613372d2850",
+   "bytes": 3636,
+   "kind": "contract or note",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/interface_kernel.py",
+   "sha256": "0576881b32e1eafdd5a305e712adf82a006f31a04b04852b83a90cfc40b4fe63",
+   "bytes": 11592,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/interface_output.py",
+   "sha256": "3f852e6da81f61ee592a72a0174b42a49418b65ec7112af0568febef9b50e87d",
+   "bytes": 1637,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/interface_system.py",
+   "sha256": "0b55df6f56cd4e95ebc81ff25b6fec94b66a5b2aa1ccc69efc51a901989c9cfb",
+   "bytes": 2398,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/key_last.py",
+   "sha256": "d0f97d668a51734241d85bcf7642e5e4d07d61077ba0fab1924aef1b58d06aab",
+   "bytes": 3759,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/pe.py",
+   "sha256": "ae77f3baba36ee6ea2a573cdc533e072bd63de0d23cfef598cb8d4ad679100af",
+   "bytes": 2165,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/pe_contract.md",
+   "sha256": "1e130eeef687ee0f2277c26bf2f4d70f61405f8f36a82eb33496473ac703ae18",
+   "bytes": 4267,
+   "kind": "contract or note",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/pe_control.py",
+   "sha256": "f53b48fa24c6a5d0f3f99017aafd86a8fd62903822e162e4f08ec2dd641a3514",
+   "bytes": 3863,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase1b.py",
+   "sha256": "e45627a6cc926ea004b9c7627ec4fb6ff372ac421b46b55422b4b21c6e7e7093",
+   "bytes": 16673,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase2a-protocol.md",
+   "sha256": "25b9760096364cde3e7bbaf653dc655a571efbac31d938d77712d3601cf77d28",
+   "bytes": 788,
+   "kind": "contract or note",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase2a.py",
+   "sha256": "ba7ee6235bf8352899e67eb6582845bd886e1ab2db225b535ba3207a190291d3",
+   "bytes": 16917,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase2a_protocol.json",
+   "sha256": "5a0871f24d4aac1050ef36207aaf880807c01c865f9ad1a2c5a8094205ef2f85",
+   "bytes": 893,
+   "kind": "protocol",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase2b.py",
+   "sha256": "4a872b52f902fe2675eb7146053d50989605c76e79445f297dd5232e14ace33a",
+   "bytes": 16137,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase2b_protocol.json",
+   "sha256": "cfeee755c5683dbbb49e008b9ded78cf498d2265071f47011b4f3c7d10057fa9",
+   "bytes": 984,
+   "kind": "protocol",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase3.py",
+   "sha256": "3b2f3dfe38015ba0e03c943493e38e4ccc5ed547272de7bb0e4ca3c899738158",
+   "bytes": 9131,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase3_protocol.json",
+   "sha256": "94720bc0210f8130acab36da5108bb032fab4e0fcfbde8a3ae534bc32a2ea705",
+   "bytes": 553,
+   "kind": "protocol",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase4.py",
+   "sha256": "db1d1292cd9fa6af834a98f89b974415d5273613c76be16bb2a9b342ef3ab5db",
+   "bytes": 9779,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase4_protocol.json",
+   "sha256": "d7139e7767e947386b4529d3d9249ef0c4248bc4a3c8fb3408e7828003145e35",
+   "bytes": 631,
+   "kind": "protocol",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase5.py",
+   "sha256": "772bc370d3d74dcd3596a82a489fbe3a13af9084293912853e69a46ecd622e8b",
+   "bytes": 11124,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase5_protocol.json",
+   "sha256": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+   "bytes": 1115,
+   "kind": "protocol",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase5_shard.py",
+   "sha256": "d1e0c44c2eadbdb7fb9e8579fae2329598aad2d90a71e4f5e9b7d9a659e27a20",
+   "bytes": 2925,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase6a.py",
+   "sha256": "1454e814670e1c141bf9cbe6acb55c2c34c66fd5ce5617814b25befb09b42fc3",
+   "bytes": 17936,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase6a_trace.py",
+   "sha256": "393a85c6bfb5c1e423e5a6d5f3f482d7cd4c8f8b6999f9e2d3e18a6b104c412a",
+   "bytes": 3890,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase6a_validation.py",
+   "sha256": "3440cd0f1352a717a73907843a0bf99bf7b783dc6453bd27ab1e7062c822eb0f",
+   "bytes": 2407,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase6b.py",
+   "sha256": "a0445fcbba727db984d595aced864f8507d2b65156571150b6c5d205d99aebd5",
+   "bytes": 9792,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase7.py",
+   "sha256": "a1237f17e1d385da38b6828da270c5c1b9826d08d83972f3beba8362af06f385",
+   "bytes": 52643,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase7a.py",
+   "sha256": "c8b80f910da7420e113d86c3089180019accef63adbec165d2a3a42e82a1083c",
+   "bytes": 9835,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase7a_cache_audit.py",
+   "sha256": "0e51d6b21e3b5b5fcbb7603b712ce541792dbd3c5b566ae8d4aa7dc329f22730",
+   "bytes": 3155,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase7a_protocol.json",
+   "sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+   "bytes": 7415,
+   "kind": "protocol",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase7a_report.py",
+   "sha256": "835a551efc9b35552f9651d8a24c378dc42d69d7f0a3b250abd4d2ec56bbbb65",
+   "bytes": 39478,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase8a.py",
+   "sha256": "5d5c5983436a95bb5cdc78af6101cc09ab5421660b5414f362a84eb9d693b0f2",
+   "bytes": 13477,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase8a_fixtures.py",
+   "sha256": "259a5a0bc5f0d08912716423772855c4762c1cd3d185f7a98d110eade8ab7d66",
+   "bytes": 3454,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase8a_protocol.json",
+   "sha256": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea",
+   "bytes": 7836,
+   "kind": "protocol",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase8a_report.py",
+   "sha256": "ca49ee297e07711461bda1d0bea75855da5aa29c4dba065daf8d320ae9503961",
+   "bytes": 34328,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase8b_audit.py",
+   "sha256": "d7caa597e302f34ff7b6612296f8b647c4fecb63d6278b9ebc315c61831adefa",
+   "bytes": 19855,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase8b_report.py",
+   "sha256": "d45334037d1bc0fbfc00625457b80bfe31c88d2574c0cd52c294baf3c5e466fc",
+   "bytes": 37677,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/phase9a_release.py",
+   "sha256": "11df97cc8d5c090acf0d457bc42f03e204f92c8a44424531eefb89c609f2ce03",
+   "bytes": 29507,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/plot_development.py",
+   "sha256": "8736b2786827b303dafcc9eeed6ebe7f0bea7cc7522dfe18c321c50a06754562",
+   "bytes": 5919,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/plot_heldout.py",
+   "sha256": "043df8e28791601c3b8c72375444e3514e9b2c83b804bffd18a0636787ef33e1",
+   "bytes": 4541,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/precision_eval.py",
+   "sha256": "eb814532a67f37d52c25edad5d57dc11d40c6d19544c8c2a57e7f7b8e556482d",
+   "bytes": 3616,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/reference.py",
+   "sha256": "d44f01070f922c9c9031f9ab0ab1ebe2845dbcf01e0775257f5c7e3b0ac878c3",
+   "bytes": 1575,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/replay.py",
+   "sha256": "254796ae88f67073a4bca6eaf90016c809c5ee195c36754038c6f52fd8948a1a",
+   "bytes": 2326,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/replay_kernel.cpp",
+   "sha256": "17539992eab907f07e4810433242f4cadab280c58d87c2842bd9d6ab0320e0a8",
+   "bytes": 4757,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/serialization.py",
+   "sha256": "8a792ef15992e59185d308c276ca69484386fabb3ca7f63f36e8b6b574c4f16e",
+   "bytes": 2183,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/stream.py",
+   "sha256": "d446adc43f8f8f938a9b2f465a94102a9984cf071409fbca3a08a3ead80b7ae9",
+   "bytes": 4562,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/summarize_audit.py",
+   "sha256": "0e9934e9e759497931c06b3a756cfe06d512d25200262023613c4075b459ec05",
+   "bytes": 4896,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/summarize_development.py",
+   "sha256": "fb8c2bb3fccc2dd28ddb35c617ee8cf63e0bcc694a8ebcb3dd73c244597eba59",
+   "bytes": 19816,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/summarize_heldout.py",
+   "sha256": "9b8d9aed4828673fb4c0906971134f6809baa61a32c459bcce5f29188cfb25fb",
+   "bytes": 23335,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/summarize_integration.py",
+   "sha256": "3a32b093a10d03fa73bd76c40eee86d7a9110a841ab9955cc2ae4d7400f249b4",
+   "bytes": 6961,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/summarize_interfaces.py",
+   "sha256": "9f7cbb2806e3970f2d1a400db9f43f143496e7460d1196049eb88f2d872d25a1",
+   "bytes": 7117,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/summarize_precision.py",
+   "sha256": "6acaf030414211c8fdd93f96a6c13cd2d3cbce610dba9a5445b1436349a6f271",
+   "bytes": 10579,
+   "kind": "source",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_bounded_cell.py",
+   "sha256": "2d0e58d47e0ada335b3d359c5e07a84192ad1d660440ed5a9d09d56684a1f9fa",
+   "bytes": 9058,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_bounded_limit.py",
+   "sha256": "92d2b4e7c71aa8318785c00d090bd08bd0e8460d936f94ba9e49aa39dc1c7457",
+   "bytes": 1682,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_evaluation_protocol.py",
+   "sha256": "6c2dfcd722bb0099fbceb8b3cf6773cf8a2ef6101f1138483e5caab48f71d219",
+   "bytes": 2457,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_heldout_evaluation.py",
+   "sha256": "146d5c49d369ba37e2a6955904d5c4a663e4ed98d0cd4821774002bdf208e6ef",
+   "bytes": 2044,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_input_audit.py",
+   "sha256": "cf542450affe27d827be21a1cfb801a6dcbd36b8818f6b96ef4eec6287d47595",
+   "bytes": 2736,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_integrated_wire.py",
+   "sha256": "fd83afe9888a28620afac25ad109aeefefba3da241014b4a2360428c57962618",
+   "bytes": 2795,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_integration.py",
+   "sha256": "1285b0dc540c0cd62c962f35abb32f2cbf463bb2488e8abfa6c6f8663aacf6bd",
+   "bytes": 4075,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_interface_diagnostics.py",
+   "sha256": "e72c4d89f52378c43fceeb75eebe2e94421bb7398dcd95c78eb399b23ca04aef",
+   "bytes": 3515,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_interfaces.py",
+   "sha256": "b6350dd26ec0acc2084375be2e42cd34afbfd9c67c351ba65988c164590d6996",
+   "bytes": 3518,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_pe.py",
+   "sha256": "5115150608248fa8d2726332f80dadd00ecbaa2ed6f1886b2438f3903804f605",
+   "bytes": 3606,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_pe_control.py",
+   "sha256": "e7654831a3256901e677fecc989a814e7c6006ea2e8c3b86811c452725957873",
+   "bytes": 4242,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_phase5.py",
+   "sha256": "d132ba88945aea54ac599232ebb400d7aef279d08e223eacaa7e77f69a119279",
+   "bytes": 3109,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_phase8a.py",
+   "sha256": "f02c10a8b9d6283f527f578106eb918879b4651d0600d71388f2c2e6951b7035",
+   "bytes": 2095,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_precision_eval.py",
+   "sha256": "16aff0f93587d35b769d4280a85c02e28d6169f3a06297fd0b9c1aad982d753b",
+   "bytes": 978,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_reference.py",
+   "sha256": "7b50fdea7f9815bbda1e429c7faf91ad5284dd33103156dcb1df57e12424ae78",
+   "bytes": 971,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_replay.py",
+   "sha256": "7a8a27ff1c80fc104a2feb21fa214f6533968c303d1869c4f424c10607507ec0",
+   "bytes": 2920,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_serialization.py",
+   "sha256": "97769fe97dd3d126e2152eadecc2f2499c8bb16d44ad5e670498516510796b27",
+   "bytes": 3046,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "experiments/exp019/test_stream.py",
+   "sha256": "77fab63993d14ed206e8677eaea28ab1b125552134cf1d8f59a3f1217cb6266c",
+   "bytes": 1162,
+   "kind": "test",
+   "scope": "public",
+   "change": "new",
+   "dependency": "none"
+  },
+  {
+   "path": "results/exp019/phase1a/conditions.csv",
+   "sha256": "bf86a81d2f951a3cc50cd934f8f6b0e9e00f0856c41a2eebad93674828c0e5ea",
+   "bytes": 27686,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1a/fingerprints.json",
+   "sha256": "66ff8c16e00ef69e458370863774403a42ddcf64b75cf3ab1e2d9a5aa14a46d8",
+   "bytes": 51531,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1a/handoff.md",
+   "sha256": "1f8abfbb88d25a8a0d18a5fba66f0ff531e6c050932b32179de7058fc0f6b299",
+   "bytes": 1449,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1a/historical-comparison.csv",
+   "sha256": "d8af8a295e6eb72ce5802f8f05f1dd421f3eeee742e1db8aa8e1e1bc67353fd2",
+   "bytes": 1416,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1a/manifest.json",
+   "sha256": "61f0f0671e4ce349ecffec31a60f7bdd0da3fb8dd0e6a4fa9aac5e54d5599a1e",
+   "bytes": 3196,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1a/pairwise.csv",
+   "sha256": "975d07b2164b218f24f1e721f467ad10ba8733424e937de892c9794c98714bce",
+   "bytes": 5981,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1a/phase1a-summary.md",
+   "sha256": "9e63584970c4b2adfcbec540421ffdb37beed08e3b51a28acdf5ee0a82ae9022",
+   "bytes": 4839,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1b/assumptions.json",
+   "sha256": "8b79b21590bd0378439b86585a2240ac04fedb1f63692348ce5426ab6d9257fe",
+   "bytes": 822,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1b/contract-checks.csv",
+   "sha256": "b05f253d63e3988534c31641cff57cb3f76f805860dd5f755b70dca725e46830",
+   "bytes": 1333,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1b/handoff.md",
+   "sha256": "017e386f1c11434c4cd4f76fc726fdfb0f8c1ad398b865d5117b32dccc18c04d",
+   "bytes": 1428,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1b/manifest.json",
+   "sha256": "1fa559f962f80cfad52151746411328e990832efca8a6be346744ba9bbbf7753",
+   "bytes": 10748,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1b/smoke-details.json",
+   "sha256": "96c368ee5157b46c19c62705be1e92fa0080ac7f2ada66595165c4671dec6fc6",
+   "bytes": 2697,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1b/smoke-test.csv",
+   "sha256": "3e4ea5f757f7b491db286c51a64103288ed872553cd0fc3998bacca8fb8171cf",
+   "bytes": 1180,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1b/summary.md",
+   "sha256": "1d0b21f37447ae31ea45e10a8998e14efcbb13b1525aa3d426d2c64417e9172d",
+   "bytes": 3546,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1b/synthetic-matrix.csv",
+   "sha256": "aea221e9ff36e9c361b56b8199b628ea6b46ab38d59ca63d14915bcb7a508d66",
+   "bytes": 1541,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase1b/test-results.json",
+   "sha256": "282255ae4466e6e65b84385bf132c7f04979f5b1abc1c4c9fc95fe87fd20f7bc",
+   "bytes": 381,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/assumptions.json",
+   "sha256": "3940837cfbf1bcc14da74503dd005e9fe4eefe5cb7e23c1cae18dbca9177123c",
+   "bytes": 630,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/f16-reproduction.csv",
+   "sha256": "0a66d0c8bf202d3cd1228124be434532781364df4e325ca3553a1a719b6b47c6",
+   "bytes": 16763,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/f18-control-results.csv",
+   "sha256": "e1fec69e622aa36b6c8db5b902558c085e78ba12e2feffd0c4445855800b8a24",
+   "bytes": 49017,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/f23-diagnostic.csv",
+   "sha256": "f6f9eb2b3a012f1a14964d007e95118051f71fa181447502682fad0a3fb05d56",
+   "bytes": 2295,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/handoff.md",
+   "sha256": "8334396cd3d7f0ff7ecf88fbcc0be32715f79bbb182038f9aa9cc4b1b0b079b0",
+   "bytes": 949,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/historical-comparison.csv",
+   "sha256": "29de5b8c97463322f3393bebb827e3b0410f2b785171b183d0aeb97cf5ad7846",
+   "bytes": 2308,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/input-fingerprints.json",
+   "sha256": "f10087b06d27cf3efebaa791942a02a89d91b1cd5ffb7dcfe14489d2f7b2e30a",
+   "bytes": 7520,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/last-negative-tests.csv",
+   "sha256": "6f4e6712150fb10fb2df345a1174a67115e2eb70aecdeccb43bd13f6b78deed4",
+   "bytes": 223,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/manifest.json",
+   "sha256": "6976dcb7e5412442add8e033e2692d1e4521f0c2b30116d4322a457a2a2f3958",
+   "bytes": 8819,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/protocol.json",
+   "sha256": "5a0871f24d4aac1050ef36207aaf880807c01c865f9ad1a2c5a8094205ef2f85",
+   "bytes": 893,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/regression-results.json",
+   "sha256": "076d0791a0b6aa3eca9c4a42d3b2f64bb960e24c543c5fed34d5d45e92a780fe",
+   "bytes": 308,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/reproducibility.json",
+   "sha256": "a19dbdea5a86e87d8165fd1ee6ee5a8989be58cb27382c6254c7753a99758afd",
+   "bytes": 756,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/reproduction.md",
+   "sha256": "ab8e04e79e4f306082c0e85695420172c93afb519441dd3530abb543f97ba16d",
+   "bytes": 1662,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2a/summary.md",
+   "sha256": "70e15d63b6af28eade23f08160af399ef698ed81d245696104a270d87b5c5abb",
+   "bytes": 4111,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/assumptions.json",
+   "sha256": "132d4c90b5b78f048ef6b9f7308282a221201e8ec7edaa01ebfd103f3084f81f",
+   "bytes": 1109,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/c4-reproduction-status.md",
+   "sha256": "3d3ce1ef73f7f747e435be4cbd3be7a58651e9ea70e2fa3799245399444052cd",
+   "bytes": 821,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/enact-reference-validation.csv",
+   "sha256": "43e3e6e4cf50c612958164e9c3140e9c9f0a641bc5251cf7cbed36273c6bfac7",
+   "bytes": 7848,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/f18-f23-comparison.csv",
+   "sha256": "cf6429db913c1980761926ed32f04e881fbf21971e089539f8625e86884a40d9",
+   "bytes": 19682,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/fp32-comparison.csv",
+   "sha256": "d66fd23a4786e71e00503fcd6216ac5472a7ed639fddc424f90a578c4b70d1eb",
+   "bytes": 11288,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/geometry-rule-comparison.csv",
+   "sha256": "fe1d5825cece873c1756daaf1b79b97d7c8889e3afe9af75a369def8ea88ec94",
+   "bytes": 7810,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/handoff.md",
+   "sha256": "0a5de5af2c95a05bd0cdbee2b95a45734771d8c99f9ca362f41f58f67af3e70e",
+   "bytes": 819,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/historical-comparison.csv",
+   "sha256": "f9f6ea7eeebc69fce2749e3fbff3a3ab747f0842fead3db00113f740f80c8647",
+   "bytes": 4426,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/input-audit.csv",
+   "sha256": "9937095483d3a451cbc1220de107f244138acd7446e7d3af4221977f2875834b",
+   "bytes": 6453,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/input-fingerprints.json",
+   "sha256": "79846d7aae49608016df2aaf28534051e11002cf579b8d04724d6e9d02d2ddfb",
+   "bytes": 87071,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/manifest.json",
+   "sha256": "ea55fe36b84656b4b77dcc04e9b20f6cfcb61722e0708db9362cbcc6acc9cd3d",
+   "bytes": 18206,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/minimum-f.json",
+   "sha256": "362c00a60ccc8b4b84a9517816ce81c67fd174d406eefc433815f22604b53d4a",
+   "bytes": 237,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/precision-summary.csv",
+   "sha256": "e04103b7af95325741ce2e0a651a310b486977a5f46bfb81bb72457eb4a19d3c",
+   "bytes": 2952,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/precision-sweep.csv",
+   "sha256": "1efc7958e6951097ae3dd4cb14b72bb9f751dd81c9fbf8b974a355ef0d3afc42",
+   "bytes": 570192,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/protocol.json",
+   "sha256": "cfeee755c5683dbbb49e008b9ded78cf498d2265071f47011b4f3c7d10057fa9",
+   "bytes": 984,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/regression-results.json",
+   "sha256": "15557783253660ee4a17b9929bc4af0dc5c6a7981eeb2ca08af82b9370b43852",
+   "bytes": 481,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/reproducibility.json",
+   "sha256": "227924074ca5920da4f32295307d188179e87be48c4131ba57a2cdb1943d263e",
+   "bytes": 2189,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/reproduction.md",
+   "sha256": "8db2ad72bfc402c58be9da4e17b716b94c8ffb08aaf0503ef3f6cd5060eae3c0",
+   "bytes": 1653,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/storage-tradeoff.csv",
+   "sha256": "45407611264c11dd82d3d3db3ad0ac6c515303913e152fed1d21fb28c4ca1d85",
+   "bytes": 437,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase2b/summary.md",
+   "sha256": "4c1afc741681b7fd6b5b025eb888386bf9e9e8a59848eb84ffd8db2df407ee4f",
+   "bytes": 3407,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/architecture-contract.md",
+   "sha256": "8ab3ec82137e6d087ad41f71edac5c7fcb8c0bdea69fe0dd759fefbf5c189459",
+   "bytes": 3834,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/assumptions.json",
+   "sha256": "815439b80468b69812cb0bda135d77b2cd9beb2f8fd385f4c25d9183eda5fd13",
+   "bytes": 1259,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/baseline-comparison.csv",
+   "sha256": "dc8e363b5759095a915f03ea247b6d28ad0ab2e3fda47725df013dffd83dd892",
+   "bytes": 348,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/functional-validation.csv",
+   "sha256": "9dcde11b1de6819029c88155413b9ae08e86064ba022d4d69cba67e1bfcdd695",
+   "bytes": 4685,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/handoff.md",
+   "sha256": "3c6ac624604e3385ec3f2351dbc5bde38d9059897ff3480aafd88d10c0d21be4",
+   "bytes": 1179,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/input-wire-comparison.csv",
+   "sha256": "b4eda601372525b89a797fd9c20ce8f93be9d5e427375599c349105a7831fda9",
+   "bytes": 3135,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/manifest.json",
+   "sha256": "5ec5721e6035cb94bf6a710aaf9814c793a66a1b67c80db2c1b4baa347f7f322",
+   "bytes": 4790,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/memory-ledger.csv",
+   "sha256": "a02705076a0d8e9bf87434f4dbd2844013cf087f97d0eae59c0a895314981cb0",
+   "bytes": 5373,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/module-mapping.csv",
+   "sha256": "badd3426906bcfb0c8875752e4b13a6ce67814def56655e35e0f0931645624df",
+   "bytes": 1022,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/output-storage-comparison.csv",
+   "sha256": "fa1f10f5528633b41ef82003a4623c17f16bf6ab030122206babe0f18493a24b",
+   "bytes": 1715,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/protocol.json",
+   "sha256": "94720bc0210f8130acab36da5108bb032fab4e0fcfbde8a3ae534bc32a2ea705",
+   "bytes": 553,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/regression-results.json",
+   "sha256": "44d364cee42657db2ad301b43dd99a94ff96129cf48b14f708459fc9b98ea1da",
+   "bytes": 659,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/reproducibility.json",
+   "sha256": "549bf182000aa55b34fbdbcb8abe21d57bbaff02ead0597f03ea9b3d01013925",
+   "bytes": 455,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/reproduction.md",
+   "sha256": "794da89cf18952b373606b5e7c48691830cd9493b7bddadf1aef68b0a4458079",
+   "bytes": 1398,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/summary.md",
+   "sha256": "4952377c082b4bbc21d7551cbb866dc2e7469edb70a4aea765f50fa545c3e999",
+   "bytes": 3024,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase3/system-model-validation.csv",
+   "sha256": "334b50f0672db83f28374578699cc2130452c75178201209dda674fe36698f8b",
+   "bytes": 2476,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/abc-output-comparison.csv",
+   "sha256": "30e7a9522370c3a5e890327395a568cbf62a326111ad33b5e7ff4647356ff2c2",
+   "bytes": 13233,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/assumptions.json",
+   "sha256": "a685f57c2442a488711d0d1c686b325b79122b92e0dfd30172a299dc769e7744",
+   "bytes": 1227,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/baseline-regression.csv",
+   "sha256": "dc8e363b5759095a915f03ea247b6d28ad0ab2e3fda47725df013dffd83dd892",
+   "bytes": 348,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/functional-validation.csv",
+   "sha256": "b2208062efce3d5d10083182f776a3284240a6cba010561254d4a0f6a7793e95",
+   "bytes": 3333,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/handoff.md",
+   "sha256": "4e7bfdfb9ff2c359de071c0e6dcd251bbbea0f45021194606f2e4d0e19d0b87f",
+   "bytes": 1255,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/interface-contract.md",
+   "sha256": "60a2461335c5b21e1aa7f7fbcca5e71b2a18b95805b4b7c790d71613372d2850",
+   "bytes": 3636,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/key-last-overhead.csv",
+   "sha256": "8d8f755c7f0b45a438d001c7b51a4a334a78e28a9193971c6b0f5ec87bcd8a3c",
+   "bytes": 3335,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/key-last-validation.csv",
+   "sha256": "8dbe9b13c7641a0300ae3384ef5e964a4e524370f408f6b42d425964e5a18342",
+   "bytes": 4440,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/manifest.json",
+   "sha256": "9a643a5a42cf4b5aa7adfd0a2a95e366f9fc82eb81cda6864fba520d1f6d1fa5",
+   "bytes": 3519,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/memory-occupancy.csv",
+   "sha256": "27fd542f75ec5f40aa7e708a587620748a0b8755ca2a3f7a0b4c2e21da2140f1",
+   "bytes": 3836,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/memory-partition.csv",
+   "sha256": "7b4434ac910d303f478ae0a50f44bd93a3a58d9f8693538f14eba2e8c7991032",
+   "bytes": 3808,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/output-record-comparison.csv",
+   "sha256": "f7c6c4c5e91f12566be817de0cc2fd61c7b160eb38ccb8b19aab0e65ae926a62",
+   "bytes": 2343,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/protocol.json",
+   "sha256": "d7139e7767e947386b4529d3d9249ef0c4248bc4a3c8fb3408e7828003145e35",
+   "bytes": 631,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/regression-results.json",
+   "sha256": "95397531cdda61b14ac1594ba3df4fc93820f4ea8b33a84e68538190fae85c9c",
+   "bytes": 283,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/reproducibility.json",
+   "sha256": "0f2435c0710e5261a88f08f76f506a075d21facacf7fe7af6cb7e1ab5ef413db",
+   "bytes": 15424,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/reproduction.md",
+   "sha256": "81541456029a5425f7f3705d3cb5f7c94bf99a37b69a1f0b7c80348e4015cefd",
+   "bytes": 1425,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/slot-lifecycle.csv",
+   "sha256": "924951fd27d13353dbf44d1a4e26dc9b778f7fe9649e9edd6ee22b13f7533923",
+   "bytes": 5564,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/summary.md",
+   "sha256": "e4b430b4138d0281747dc657d3bc0fa983d288a42b19ddd1022a523991c8916f",
+   "bytes": 3189,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/system-model-validation.csv",
+   "sha256": "dc5de748ed8d7381b1abd9d5a292f80009de876af4a879833e5b6f3ffca791da",
+   "bytes": 6771,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase4/traffic-ledger.csv",
+   "sha256": "529947f8a6573855a8f2281a80409cd4033ff19e35d8a7b764a42c020c53a7fa",
+   "bytes": 11973,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/acceptance.csv",
+   "sha256": "2e640321a9e207aa57a2ec601056f4ed58490bd23648fb45bff8340a3e34f8be",
+   "bytes": 1727,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/assumptions.json",
+   "sha256": "8d1b3b1f9d127669146d429818359d5208c89bc36fe1d36bcd5b8c6e89208de6",
+   "bytes": 1827,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/b-compact-wire-projection.csv",
+   "sha256": "16888d2ecc34534d200d45a9ee50d24eab39cdeca7a1ca9ee835d9cafbd45203",
+   "bytes": 1718,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/bandwidth-crossings.csv",
+   "sha256": "e9ca30d3c050977d8ee173f0e563eb7f0c220d4cec1adab2c689bbaaa579bc5f",
+   "bytes": 5209,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/bandwidth-rank.svg",
+   "sha256": "f82c3e35bf1d749e5624e034e2300392f299cff0c73d838f9d80ed6222231e52",
+   "bytes": 18815,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/bandwidth-sensitivity.csv",
+   "sha256": "fffc8a4461fb339063b8e067170b5796684ef4cce1484364cd90d658013956fd",
+   "bytes": 176452,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/baseline-development-results.csv",
+   "sha256": "9236511dc625f5e220bacfb47bc04a877bb51c0f9ffa1e46544360ea1e3c15f4",
+   "bytes": 46270,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/candidate-matrix.csv",
+   "sha256": "23dad8acea164b5ce3fe564b8df6d225f4d277093222999da7a6c5e63ad2bc6a",
+   "bytes": 14752,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/cpu-baseline.csv",
+   "sha256": "1bc9692b89975ee21ae9e756a7247e45a23bc5ee17739810179f7ce5b65604cf",
+   "bytes": 896,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/f23-packing-break-even.csv",
+   "sha256": "5e6f33ea30b7548a49ac3cfedf978858ff0435538c1938e059c21178d8915f5d",
+   "bytes": 762,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/f23-storage.svg",
+   "sha256": "2802c63906097a83e88ea8b2fa13e76771919c8a7fd7e6c4b46593cd7600ee18",
+   "bytes": 2446,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/functional-validation.csv",
+   "sha256": "e9ef50e4289f7eb095fc71872b3b2d8de5efd1957d1e2425a13cbf02adad4462",
+   "bytes": 76984,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/handoff.md",
+   "sha256": "5de5396dddf9930a50e8aead6f0d723e188ef5a026831ae56d16dc9df1bd45aa",
+   "bytes": 1464,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/host-benchmark.csv",
+   "sha256": "df78a9cf44a4725cdd3467298cbe707ff2bd16a2cf19b5ab460c9c95d1ecdfd3",
+   "bytes": 10893,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/host-measurements.svg",
+   "sha256": "cd4ff8c702005fb2f43f0935f5e01d4fb60b8922196659729da269a2d5736fce",
+   "bytes": 4379,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/implementation-notes.md",
+   "sha256": "8fc80bf9ffbea86fccab8dcd1a49d8a267091e9729314ed1d601e8fc3528551b",
+   "bytes": 3314,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/logical-dram.svg",
+   "sha256": "c6e5b0abffed36a39edf9cc820d55133478a66a6cee68690d06e4384e5e1dc9d",
+   "bytes": 6380,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/logical-sram.svg",
+   "sha256": "1e679c4174e001059d71c23b78fe70e1883ba9acadddfa8f1583b2a286956159",
+   "bytes": 6130,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/lookup-comparison.csv",
+   "sha256": "2a0520e72f75ced6ae98c6ed6a385a482d3821f15fb2334e7ecb3ff6761e9e4b",
+   "bytes": 58582,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/lookup-optimization.svg",
+   "sha256": "3d3156d18a7a737a3f16333d61c4cc048e6e7b2dcce6e62208296d011b4b22e7",
+   "bytes": 2201,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/manifest.json",
+   "sha256": "7638440a355c77ddaadd2887b0d0aec0c02fb1129c97ce53bda4dd8536f7934f",
+   "bytes": 9909,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/memory-occupancy.csv",
+   "sha256": "343f7026b0d55641fb6138ca0a0e50e996db2c7ea28926699c1f1da90bc1de8c",
+   "bytes": 35048,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/nominal-makespan.svg",
+   "sha256": "a2ffa192bc7e9732428e45f9423637d13df9ec0e0d26d04f319fb092e4f07028",
+   "bytes": 3969,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/optimization-deltas.csv",
+   "sha256": "e6573604d3af75655de025dd8502c77d0426e19dba77581cabb54f995e3c5a9e",
+   "bytes": 2676,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/optimization-pareto.csv",
+   "sha256": "5cc4b86bd2a168268bf1ed61b918c8168645c14ef661ac316c5cbef8b5b8918b",
+   "bytes": 514,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/optimized-development-results.csv",
+   "sha256": "43e7de8a9de11d3ea0e1ebe712f3147eb7070e821f4033eec57b58520f8bfa66",
+   "bytes": 10194,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/output-format-comparison.csv",
+   "sha256": "f871355b3f146e0b239d434dd13bb20340bf06cbea5235ac27a1c78c811b7e87",
+   "bytes": 27909,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/paired-development-totals.csv",
+   "sha256": "c04d4b642f1aa70bac7522557aaea396d618b993379a774d80764483e70a323e",
+   "bytes": 11200,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/pareto-comparison.csv",
+   "sha256": "fab8bdd3082e4d1464d90ed8d6df25172ce0d184a361a12c53c0dfc92dc030b2",
+   "bytes": 4025,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/partition-controls.csv",
+   "sha256": "8794c95d34c8c6b7006a6306722d1988f348bd984707f58c8c92765f0d44a10b",
+   "bytes": 6588,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/pcie-payloads.svg",
+   "sha256": "b3c347864ff2b50ae6c5632a45b5089bf1264c82287b74b4a09c3d86dc1c5d38",
+   "bytes": 6320,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/phase6-protocol-proposal.md",
+   "sha256": "b80225f916cda4631939bc20c6b9055e84cfb2c8b0f4a07fecb9a4ee9d8da36c",
+   "bytes": 3576,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/physical-access-model.csv",
+   "sha256": "97201d36213455cbe5d5e872e9d51043f6d0d59af212215ebda3b13e5a2ad386",
+   "bytes": 41681,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/precision-accuracy-context.csv",
+   "sha256": "2a86f4ad9e22caa33aa49d65c0cd6be238257a72bc512aff9f4df859a4aef0a3",
+   "bytes": 1321,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/precision-storage-comparison.csv",
+   "sha256": "5032cd33b10b08b8010cf3b1335bae853fd333ecde0e855f05fb730aa2e8a0d0",
+   "bytes": 8740,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/protocol.json",
+   "sha256": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+   "bytes": 1115,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/regression-results.json",
+   "sha256": "b6c67972f900dd0b310e2c5cf9bf3b9794626e0674a49e8d03cd027aafc8ed53",
+   "bytes": 518,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/reproducibility.json",
+   "sha256": "68d44e846783da3a27f77353043dcdb25f1f49524fc7d9bc8dd1439d283bb6dc",
+   "bytes": 953,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/reproduction.md",
+   "sha256": "c4fc66b0e379a57cea78c926cb468d4c0e73096cc93b8403ee547425200ba4e0",
+   "bytes": 2750,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/row-buffer-sensitivity.csv",
+   "sha256": "7dfa08470231ec35314e4e2f937568ebc0cda59134cedfd1a08767f22bda12c3",
+   "bytes": 32589,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/row-distribution.csv",
+   "sha256": "58a3c52a6b034a1d75a1785186e32c55977f1b3f36d50abe2af3d95443f56905",
+   "bytes": 374,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/summary.md",
+   "sha256": "2a99383c23f3638ae986058d43acc7ce49d1707a1903abee00db336426b334d6",
+   "bytes": 5682,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/system-model-results.csv",
+   "sha256": "d405db4df324e7549f1efd6ba83f73d826dfc7379bd4d5012bcaa79e0e3d6c50",
+   "bytes": 22365,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase5/traffic-ledger.csv",
+   "sha256": "e9ef50e4289f7eb095fc71872b3b2d8de5efd1957d1e2425a13cbf02adad4462",
+   "bytes": 76984,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/acceptance.csv",
+   "sha256": "d1c8ea1760f5becef30dd88db2a8e7742c01ccdd7e743ceb54f7173846007a94",
+   "bytes": 1404,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/cost-audit-limitations.md",
+   "sha256": "7fc116ee889f8c8683e01fdc739550e70ee2a7c46e75f9a8c5238c23b361f1e4",
+   "bytes": 2775,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/cost-audit.csv",
+   "sha256": "100930e80d0d13b87e1433df831c8ba146f45479e6f679e127aa4fea1b39a2a9",
+   "bytes": 50826,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/device-rates.json",
+   "sha256": "240e45c5512d5e545c13c1a6cb580bda225bad73e238b4f50c835743c848b4fa",
+   "bytes": 4707,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/evaluation-matrix.csv",
+   "sha256": "9d3c9b6d22a6d95c1f4845715d3227108e874a6a97083ed1942768468988d6ae",
+   "bytes": 40247,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/evaluation-protocol.json",
+   "sha256": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+   "bytes": 14443,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/evaluation-protocol.sha256",
+   "sha256": "90074a987afaf19b8c08cddd06fc85e36aa3f824872957ab197ca54f3594f239",
+   "bytes": 92,
+   "kind": "digest",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/frozen-candidate-matrix.csv",
+   "sha256": "3e5e8083de25edc95048e57b0a98195199ddaa98b1186e079aa88125840273a6",
+   "bytes": 3005,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/frozen-memory-partitions.csv",
+   "sha256": "e062208eef060ac4f9ae6849b3b0be922c9313c44376b84d81271193f6298e32",
+   "bytes": 615,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/handoff.md",
+   "sha256": "cf6689e22370a2a26a78c6ac36034060c25eaf6d299ea09d120eb45190cdb317",
+   "bytes": 2460,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/heldout-eligibility.csv",
+   "sha256": "f7865a1b1ec88d6276196612f2b3a506d2e623230aa736f9a159d1192622c9cd",
+   "bytes": 5509,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/heldout-input-fingerprints.json",
+   "sha256": "50f42eb1966b7575e12ca728da8b90450d4c761c8f9259999243c01ef1e350a4",
+   "bytes": 6513,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/heldout-selection.csv",
+   "sha256": "7d183e5a518dd16c6585dbca2a495f2641edf9e2797bf0b8c6de49779d92a9c0",
+   "bytes": 939,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/host-uncertainty.csv",
+   "sha256": "84643e81d11e716a04121aa906a18cd294b9d2c9a0e67e44f4af78ea56dc0643",
+   "bytes": 668,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/manifest.json",
+   "sha256": "90c025ded67ff3017de0a162b13bfd02fa4b7a6817b0ed42424684a5389cd10c",
+   "bytes": 2791,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/model-scenarios.csv",
+   "sha256": "259119dc15256132c426ce42febbdca472c5286ab7db70c2c85ff3e98985ee60",
+   "bytes": 260,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/patch-usage-history.csv",
+   "sha256": "f7865a1b1ec88d6276196612f2b3a506d2e623230aa736f9a159d1192622c9cd",
+   "bytes": 5509,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/phase5-evidence.json",
+   "sha256": "3938dc9b84f84cb0f31438ea1ed3814f98c9c10287a8327a13e708957e5c16fe",
+   "bytes": 14151,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/physical-access-coverage.csv",
+   "sha256": "f2ee58a9dbab3082d0360cda19187c08a1bda68021a7cd413a472498955dfbca",
+   "bytes": 842,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/regression-results.json",
+   "sha256": "b06ed24f50fb32dc08b2c3fb32441dc74f4c9ba4767fe3e2242564039ddc37b1",
+   "bytes": 458,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/selection-policy.md",
+   "sha256": "fab4a9a235b476d63b9aaa4bfb8f0191565a962d9fd413260eac7e8ace7df38f",
+   "bytes": 2241,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/source-manifest.json",
+   "sha256": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+   "bytes": 12655,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/source-manifest.sha256",
+   "sha256": "ba104a6e13feb6ac4d84fff6151558d7a262c1fc7c2149de19617ffb8699b2fc",
+   "bytes": 88,
+   "kind": "digest",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/storage-width-decision.md",
+   "sha256": "d6521380fcd82b3f7661ed07fdf62061de93d50d3fd74dd87b98867037cff715",
+   "bytes": 1321,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/summary.md",
+   "sha256": "ba6db8c1f0e8a6bce77413e1d8c6fcdc1eb5bd2ff1a598a90deb06bb31215d34",
+   "bytes": 2661,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6a/variant-validation.csv",
+   "sha256": "f152079e9fec257772d486c67553c7d0ffc299fd853b46cfc15d085275c10de2",
+   "bytes": 5940,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/acceptance-contract-checks.csv",
+   "sha256": "cfec3904044e8dec0fe59e6a7bb0136873652bea03bcce81f9085cc603974dfb",
+   "bytes": 1051,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/bandwidth-rank.svg",
+   "sha256": "a5dfbe4ccf21384269ef7f353bece10f1946a14f25524e7668c29bfef835a704",
+   "bytes": 12641,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/bandwidth-sensitivity.csv",
+   "sha256": "83723bc79401ca236be915e25a6a95fb715a156074a0517aea709ec5049e0fa8",
+   "bytes": 157559,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/break-even-results.csv",
+   "sha256": "994bb3104adff1eb69b581f66b7ed37eff44b67a0c480ddbef90bf25173b8894",
+   "bytes": 6150,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/case-aggregates.csv",
+   "sha256": "80313168182897883bf01fee9e855c8e21333be8451253848fab272857178419",
+   "bytes": 12232,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/cpu-baseline.csv",
+   "sha256": "497c5bfb4ed3babfbfdcd4fdb14ed610b6dbfb488a47f9a011b4abcfd6b89fe1",
+   "bytes": 1304,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/development-vs-heldout.csv",
+   "sha256": "bd1e9c999e82d599759033d5f914962ccd6558800ef7e09af7779534a4f03df3",
+   "bytes": 5092,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/development-vs-heldout.svg",
+   "sha256": "98fe9d905b2a7a74d5906a0ddb1f86ecf7d44f33a3100577dc297567a5006411",
+   "bytes": 4389,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/early-release.svg",
+   "sha256": "e5132f1c20d549c9afe7319ac23f15a819492e10cf4c0838509bc4d336cac216",
+   "bytes": 1888,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/evaluation-matrix-results.csv",
+   "sha256": "047b6c89251fab29e84c80bd1f10c7725c645fdb2cc6e071581d0fffc441bb47",
+   "bytes": 50477,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/expanded-dram.svg",
+   "sha256": "2ffb885e562854d1b119ef56e5ef27f54987384bd07e6bf90b7071a3ee042485",
+   "bytes": 2679,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/f23-width.svg",
+   "sha256": "cee2f4f2c584bef5fb69443a557dfe9c4750731dba1bfd47ac0980ef2ad89bf3",
+   "bytes": 2390,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/functional-validation.csv",
+   "sha256": "057f6a419743bb243ea704642b292a8c0711a469fd61fe077cf49d049abfffcf",
+   "bytes": 280654,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/handoff.md",
+   "sha256": "9c6a30804cbc4064c7bb6cbb2300e84ca44c82e1cb559d26543ce45831e865f7",
+   "bytes": 2134,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/host-benchmark.csv",
+   "sha256": "e81bae21f6b010ce7db9f811b31c43973db724fe2d2274c8c49480adbccdac1b",
+   "bytes": 26528,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/host-envelope.svg",
+   "sha256": "4d8f77769707eb6d9550fb3865cbfb4f24f16e2a9f4bfa56324fadb246b633be",
+   "bytes": 6046,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/host-measured.svg",
+   "sha256": "adcb77879530a258bd440aa36b703ed9e470ae85e366884c320224ff9bc9c077",
+   "bytes": 4344,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/host-tie-comparison.csv",
+   "sha256": "cfa2957bf43764cc7952dd9b6587339b7a884ca4b520b1054d8d325fcebbdb24",
+   "bytes": 3616,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/kiro-takeover-checkpoint-sha256.csv",
+   "sha256": "21484c9cb06f7f5e865c944d8bbc776aba4dc51064a9a2ff962d52d3638b7b78",
+   "bytes": 22362,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/kiro-takeover.md",
+   "sha256": "876a912ef07c6b6d4417269a2ac22e68c7f5e244e475bd78bd16b70657edfbc8",
+   "bytes": 4261,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/logical-sram.svg",
+   "sha256": "82ace513de33fdd05c1c9d5cfee829b565f602864fda25b22341334dc2e55467",
+   "bytes": 4173,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/lookup-comparison.csv",
+   "sha256": "06a7e6c131c5668edf2836a9c67d4123d7c5787d29118c6835cf4993636e5094",
+   "bytes": 199141,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/lookup-cost.svg",
+   "sha256": "7d758ffe4f8a9b1dfda6db57a16a8f76ef32c17f18a576a8c46c73d2ebefaee5",
+   "bytes": 3034,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/manifest.json",
+   "sha256": "ebd4d874640f65b3640699954ad1447b9e48d32ec07eabc89641c14c408d389f",
+   "bytes": 4877,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/memory-occupancy.csv",
+   "sha256": "057f6a419743bb243ea704642b292a8c0711a469fd61fe077cf49d049abfffcf",
+   "bytes": 280654,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/paired-weighted-totals.csv",
+   "sha256": "5330393c82af356e610bea9944a16b4285168a82307a4b8c27399ee879304fa6",
+   "bytes": 7543,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/pareto-comparison.csv",
+   "sha256": "e80134ddcea6b60d838de4c8b419c79bcb51d2198791d4178af290957da1b7bf",
+   "bytes": 6678,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/partition-controls.csv",
+   "sha256": "9bc23a9e910fca638ca2a7749595f593ae9bc676ef9ebd7a2ab90862b88c1af8",
+   "bytes": 9898,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/patch-service-results.csv",
+   "sha256": "75616f4cadfd0f376ee8a6f858c230209000f8c719ca7c2045f29f440d67d1e6",
+   "bytes": 916708,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/pcie.svg",
+   "sha256": "6a4a71b67245eefad9a0dfbce3cb5032b1b9eb00e753f3ff2b33941f0d53bc74",
+   "bytes": 4271,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/physical-access-coverage.csv",
+   "sha256": "edf087232ebc7a13df1bd2be0b8463a2a0144d6324b87c1475285585bde02413",
+   "bytes": 55744,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/physical-sample.json",
+   "sha256": "b55ba80b46fb6642622d431bfe925b314df8a4d585f5e3ea031eb36f0a0ec1e6",
+   "bytes": 24650,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/precision-comparison.csv",
+   "sha256": "d98ddddf8e53eda371e6949a296433b9e42e21a50b69898d45def41b1956721b",
+   "bytes": 3496,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/prepared-nominal.svg",
+   "sha256": "1edfda204b709a172c72158baa78ad62a838bf070a6ad865a3f7e0efdf7118d3",
+   "bytes": 2684,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/primary-case-status.csv",
+   "sha256": "2bd273e10a23e4345c226b0e74bb2c38536b8872afe0aa118ffd00b8c30e6564",
+   "bytes": 232,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/primary-results.csv",
+   "sha256": "a57edaff7b234d5c0a35f4d566f8cf8a11616e5dd0560b620af0ccb258269cc9",
+   "bytes": 6451,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/prior-verification.json",
+   "sha256": "85bb99d5e167b11897b7a4dbdd6100e9f7026d466b48df56640ba4437dde3a15",
+   "bytes": 275,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/protocol.json",
+   "sha256": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+   "bytes": 14443,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/raw-and-cpu.svg",
+   "sha256": "93714598a095eb42ec4bf5baa11ade7c204a1b3ac68624a2ac9ec5c3cd61640d",
+   "bytes": 2909,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/regression-results.json",
+   "sha256": "009e529afbb64de95a6b427ca80ae13d0b94ec57f6f174690a784d2da60eb22f",
+   "bytes": 324,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/reproducibility.json",
+   "sha256": "d2af15d4acac2af1822edaa4256b418d1846ed59a7a3a5ae1b7a631829541f17",
+   "bytes": 6424,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/reproduction.md",
+   "sha256": "6568574276f991e44cdeb2e8e701322d9b6b8499d53acb757041e8282f08bbe5",
+   "bytes": 2262,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/row-buffer-results.csv",
+   "sha256": "1022bd57b533ed23ead838fbac96fc41167cf695e5a9d99a69ac4e3ee671cf53",
+   "bytes": 103549,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/seal-verification.json",
+   "sha256": "82d1285b34c6645b8b19ce23d82a98c83a5236bfd71533f41324d612665babad",
+   "bytes": 3263,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/service-rate-sensitivity.csv",
+   "sha256": "da64d44e647f43a4a8d718127eae862328a4823edace75cd7404c3aaa9ac3580",
+   "bytes": 6041,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/slot-lifecycle.csv",
+   "sha256": "06a7e6c131c5668edf2836a9c67d4123d7c5787d29118c6835cf4993636e5094",
+   "bytes": 199141,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/storage-sensitivity.csv",
+   "sha256": "80f0d7753ffc548a7d8710834ee33a0bf6be9333b483952c82a80f969041d76e",
+   "bytes": 10215,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/summary.md",
+   "sha256": "e8b583b0ce80284e712f24212effe7d72fddd9142efe60f7896f8315d3d41013",
+   "bytes": 6939,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/system-model-results.csv",
+   "sha256": "6d93fb382d9f39edc758af5e9708b699459901d50996f59d41cd4b4d9d119ec3",
+   "bytes": 19929,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/traffic-ledger.csv",
+   "sha256": "057f6a419743bb243ea704642b292a8c0711a469fd61fe077cf49d049abfffcf",
+   "bytes": 280654,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase6b/uncertainty-analysis.csv",
+   "sha256": "d777fb4a4ef7f9168651c1c6368160b51b81bf391c61ff83e571add6977f66eb",
+   "bytes": 3888,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/checkpoint-audit.csv",
+   "sha256": "edf20b2fe96738b6c9d6010976a71fa9ba61b96e9f3c3676d9fae57853bbd75a",
+   "bytes": 34059,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/claims-and-evidence.csv",
+   "sha256": "ad5a3dc51177ddb2e808e33948a912b81ead5d4acf4dfb372419ae052b735dcb",
+   "bytes": 7550,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/cpu-vs-model.csv",
+   "sha256": "c020770d72fa909f41411229c22bc9d4a82192aa0a2cc0d288817fbec5f18411",
+   "bytes": 3612,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/development-heldout-normalized.csv",
+   "sha256": "86fa610f193d24f145a154ae350cec832fb3dc42cd6e0f8a205f6d557c7e8560",
+   "bytes": 10003,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/evidence-audit.md",
+   "sha256": "6b6ed9d3812576145d01b0852e45f2f2572bbd007d895272dd598af705812bed",
+   "bytes": 7040,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/final-architecture-spec.md",
+   "sha256": "1d4a2940048247dfd593d50caa1916508c046598e2cc33c1a44b3fe66e0918e1",
+   "bytes": 9034,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/final-candidate-comparison.csv",
+   "sha256": "b2a7bd186d87a1fde68bfea6616825b84fea083c8edfa611b3cd37e97caab9d4",
+   "bytes": 8506,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/final-design-decision.md",
+   "sha256": "8a5fcf364564d91cb821feda70c597a509ca17afecb7faabc47acbfc907ea71f",
+   "bytes": 5239,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/final-pe-memory-flow.svg",
+   "sha256": "dbb8313a00738502f0ea4d6c9146355ad6e3f3fc133809ba375e18ea36c74fa9",
+   "bytes": 11868,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/final-system-architecture.svg",
+   "sha256": "524e09514dfe7352e2df3c87e8d66f298a28fe2736deb25c840a6cbc0e8348e7",
+   "bytes": 12561,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/handoff.md",
+   "sha256": "b2150cbe0752d02a8cdcbe1a13d60f20600c90c3503da3a33a41a6afcc334083",
+   "bytes": 2550,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/hardware-validation-roadmap.md",
+   "sha256": "b60e3ff7f685b8b9c9bf6e6fa49cffaf39d80e15cb21a81c7ce86dc7785a0a10",
+   "bytes": 3268,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/host-interval-overlap.csv",
+   "sha256": "c7824c9d9a4cef726d768d0ecabf3ae4f1435ea10ce1258a27a6f204ede3942d",
+   "bytes": 4800,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/host-tier-gaps.csv",
+   "sha256": "07cc221ce666347cf300dd4ee6232a18b8fea5e14830bba00867c3e14f42b8e3",
+   "bytes": 110,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/input-format-selection.md",
+   "sha256": "b08bd752c49e11494b769beeabae7269740c6dfbb8a585652d63a549bfd27e3e",
+   "bytes": 3531,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/integrity-audit.json",
+   "sha256": "bf3f86d87d27568d65fde53753e8517faa7ba8c9b487926263bde457e337b900",
+   "bytes": 4757,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/interface-per-patch-robustness.csv",
+   "sha256": "bd654557b7b53f060d79c26c21b40fe2e4b73976e10a0e52b210adac4787d902",
+   "bytes": 654,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/interface-selection.md",
+   "sha256": "3740c0723b6f13f23f171807c404df33e6dffe3e09b9c016ebd424f3d08ace7f",
+   "bytes": 5918,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/manifest.json",
+   "sha256": "b001a7d69f67ec7b7d90171a8da8820fa6cad7061e342c03d6eaf7dd751de603",
+   "bytes": 5398,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/pareto-all-candidates.csv",
+   "sha256": "7c6920dc8fdebabde2613122dfd0c17d8c7f778f19473e23f88f225df53da5ed",
+   "bytes": 1936,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/pareto-pairs.csv",
+   "sha256": "e2f5ebefdbe5e2ee378cf60f982e99dd55309ee2ceb97133464ed8c383abaaed",
+   "bytes": 1605,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/pareto-versus-A.csv",
+   "sha256": "a1a5944f7a93b49739e2c0eaa5f8cd5b9c4f9f9e6708121fa30fb9aa03223905",
+   "bytes": 1259,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/partition-comparison.csv",
+   "sha256": "325fd1e2543aab7858547630a363cc356c219a067ba15fd020e57dbfbe499370",
+   "bytes": 2919,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/phase6b-acceptance-audit.csv",
+   "sha256": "cade7e0db9a5f872739c2f07e88a62df307626ef364f90e946679fec7752dda0",
+   "bytes": 10045,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/phase7-acceptance.csv",
+   "sha256": "0f7c48dcbc5b7b0907b5b83a2009035de07185b1ea23cb3a148fe2764f2a0d15",
+   "bytes": 3322,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/precision-selection.md",
+   "sha256": "199c568ebd4c9cade084d8396f2400bdb1ba4fff80d3e6b5c11f6bc216b55bb7",
+   "bytes": 4050,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/recomputed-figures.csv",
+   "sha256": "3506be3b763f8f2d0b05220ddacf1488aa0a9338aaeabf658e9eab70a2e1bbea",
+   "bytes": 3792,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/scenario-ranks.csv",
+   "sha256": "ff7c7df93a899c7c051d3d87c91890207bcccf0d021839a3479043013c1a0966",
+   "bytes": 3473,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/selection-uncertainty.md",
+   "sha256": "dd01fcbd841cb18d97c819cc94883c627890d524a06d4d1a16c21f34eb20033e",
+   "bytes": 4620,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/storage-sensitivity-comparison.csv",
+   "sha256": "8ae3711238636403a8972980fe84c1e7e3a9cf66ecbc1eb8e3fa2064eb4b876f",
+   "bytes": 2306,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/storage-width-selection.md",
+   "sha256": "58f017b7f75024621350bd7de5d27af8603825a679e500251cde3e90fb6f69df",
+   "bytes": 3390,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7/summary.md",
+   "sha256": "951c8bfa0819d7381c13a428d1954f59e796c5f31d09ba60b8645a3fe8f5ac95",
+   "bytes": 5440,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/acceptance.csv",
+   "sha256": "38afa2e99293f03ded6e09d2bdf130caa6d9b9886720a66025b668bf42f806bc",
+   "bytes": 4342,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/alternative-projections.csv",
+   "sha256": "6aa948b136f3971ecd48c0b5041ce87c047b74e19ccfa02b11a575983fdde84b",
+   "bytes": 5505,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/baseline-cost-comparison.csv",
+   "sha256": "00c78c8c756b2e784078e5be6d621651c0784f4d49593aa93245643027f2d76a",
+   "bytes": 5261,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/bc-index-sensitivity.csv",
+   "sha256": "ae672a685d4a2ad3388b1509725b0a0a939d2c8519975c33681b88099c183a2e",
+   "bytes": 2137,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/break-even.csv",
+   "sha256": "89df142e41a4540be11cf19e1df33f0507d9d8909bb3e074f73a34ec48e318fa",
+   "bytes": 1622,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/cache-ablation.csv",
+   "sha256": "24886ae7f4d96b33ca49410827fb24501fec02daafa0a80ebdcebcde1c126199",
+   "bytes": 496,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/cache-hit-audit.csv",
+   "sha256": "a2a2b71e26d0b47b12a6835f6655122f77e387b2ba43c59ca0f9b2422f30f309",
+   "bytes": 2022,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/corrected-cost-ledger.csv",
+   "sha256": "a3cc21ba3b57188e7ed7a81f6452abca6dfbffec6111654658a0dae79e7d9cb5",
+   "bytes": 4396,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/corrected-pareto-comparison.csv",
+   "sha256": "2b542f0ff9eba96db0d388f50c773bcd047a0592b7697e64085db41afbdbd592",
+   "bytes": 1973,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/dev-index-ratios.json",
+   "sha256": "ec570c5476525ed0b1a30adc370dbcc97b5de76db83807bc422c490e15f0b726",
+   "bytes": 222,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/development-run-manifest.json",
+   "sha256": "fb3afbd44a63561ad41bb2c44b472e6e04b2247ec0335f9e8ad77dc2dc885025",
+   "bytes": 2963,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/drain-contract.md",
+   "sha256": "fdb7a2a744ce14348b65d822c919884571252bab9e7dff7ae02feda24e5e45a9",
+   "bytes": 2172,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/drain-operation-counts.csv",
+   "sha256": "7a2f3a8a0e0435ddca259da136dab6f6154e6627a95507e112a6ce2aea21ca80",
+   "bytes": 4418,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/evidence-audit.md",
+   "sha256": "0d37ef46df8076ed3489a730bd15b85497ed9182cb2810fa8f70d7ac43f1513d",
+   "bytes": 5314,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/functional-validation.csv",
+   "sha256": "3ee485f0fc01475c3b63c427f2be27a4021d60f6afad479734b5c7f2f7b5ec75",
+   "bytes": 16442,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/gate-evaluation.csv",
+   "sha256": "53471a3e6d187f2aa699c0b92a14c0a8b48cd1b7abbabb1a369908b35950a5e1",
+   "bytes": 489,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/handoff.md",
+   "sha256": "8e57cfee356d9b7e2062dfc04cdf23dd3dbc16158f40d0dda2d12745cfe35ad0",
+   "bytes": 3662,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/heldout-corrected-pareto.csv",
+   "sha256": "52915fc0588755dd1d7282fa47cd723fc9047fa9f6295fe51769d4b80529e437",
+   "bytes": 1841,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/heldout-posthoc-analysis.md",
+   "sha256": "d28c50313b508f32f7ddda57c630c1454ba5bea718c58e1a84ca81107ca7b51a",
+   "bytes": 3954,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/heldout-posthoc-estimate.csv",
+   "sha256": "1658b65c47b62f0a871a6d371dbd7a2211058f242e3c9955ffec8db8601acda8",
+   "bytes": 3749,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/host-envelope-dev.csv",
+   "sha256": "5b6d4551544def530c7fd1c0d367aed2439667afc27563fa90a8ab8c625f2f82",
+   "bytes": 1330,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/index-alternatives.md",
+   "sha256": "8f3498f566c314a78cbcc3ae56d49d5ab893e33fc224c16316702aa82bea12ce",
+   "bytes": 3689,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/lookup-operation-counts.csv",
+   "sha256": "54ad8d1185f69ae754ccb4e6e97b547df0810166f86cf229f04f59c1efdcec1c",
+   "bytes": 5076,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/manifest.json",
+   "sha256": "bdf0f99bd8ded17cd5b877ee1f034d2a701ff7f597cd024886e86ed0f776c282",
+   "bytes": 8502,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/memory-partition.csv",
+   "sha256": "56d11e732048cb626ee5aea26deaa32191337f67b2637040c247bad2f470a43c",
+   "bytes": 1098,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/missing-cost-inventory.csv",
+   "sha256": "817ec3b421fecd5798f0ee0c532a69af1e9126f33624703d47677bcaedf03070",
+   "bytes": 3194,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/phase7-peak-estimate-check.csv",
+   "sha256": "70c4e2e33435afc8b8c38f433824efcb7cff54580c55103dafbd80a4f8220ba2",
+   "bytes": 701,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/protocol.json",
+   "sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+   "bytes": 7415,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/protocol.sha256",
+   "sha256": "abfc4292dcb62c6049667e69ab6411a2d82972964fadb979cb5436a68bbac597",
+   "bytes": 66,
+   "kind": "digest",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/regression-results.json",
+   "sha256": "2bc61aa0b3a702a99c404fcd79183f937575aa5e539b75af796c1252fa2ddb42",
+   "bytes": 733,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/reproducibility.json",
+   "sha256": "9c97bcc407ac0447c377cec5956dc7cf8732836ecea0efbe1bda8a289a864960",
+   "bytes": 882,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/selected-index-contract.md",
+   "sha256": "f96edaa94e6fedfa94b63ed3b38ae3347ebb0bf52bd765144063d7563f674743",
+   "bytes": 3865,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/selection-limitations.md",
+   "sha256": "46fb84c75bfea46dd7cdb811597310ce1a9151aa496ffec63f9f9ac0ac90f006",
+   "bytes": 3245,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/sram-access-comparison.csv",
+   "sha256": "d9db029b0241dc670f175cfec1e4a69fa78a4cbed42c408794db65b3876df7ba",
+   "bytes": 632,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/summary.md",
+   "sha256": "9feb43090efee0b7816c07959309951a0fc9c55b8e3c73230accfef2f17b4dea",
+   "bytes": 3866,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/system-ranks.csv",
+   "sha256": "4c8541a53517bd23c80c31923a9b57f42c4131c68dbfe012a8e11dae802e15b1",
+   "bytes": 13931,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/system-sensitivity.csv",
+   "sha256": "dcfb12709b22b97ab8b71c35823953bd93424ec073a31278ad6a85cab621c88b",
+   "bytes": 37391,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase7a/updated-design-recommendation.md",
+   "sha256": "a66f10215ba941298458719fac8a31778ade39f274d03cf9d829434144373be2",
+   "bytes": 3266,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/acceptance.csv",
+   "sha256": "6e437808051a5da8e80e067f6f6d98e9e1a2c799644e471f0172eadbc1f4800a",
+   "bytes": 3661,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/baseline-vs-bounded-a.csv",
+   "sha256": "1300277345fc053848f045f4d9c85df88a0e838b6eeaf5ed0a06a470940463ea",
+   "bytes": 9071,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/break-even.csv",
+   "sha256": "99f2abc8b5bc7f45f772f127381c356853ab6c33bb17782cbbc1ce023229eca2",
+   "bytes": 849,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/corrected-interface-comparison.csv",
+   "sha256": "5b31b152522516aa227c0651a689df3902ea43bf0d7ca93938068913a5e5ed52",
+   "bytes": 1296,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/corrected-pareto-comparison.csv",
+   "sha256": "539bae50fe03b3664f440c733ad7fcfed196803e5fbd5067a6da6acc4562e9c6",
+   "bytes": 2022,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/corrected-traffic-ledger.csv",
+   "sha256": "d368ececa47e54e61e9df3132efe595d323bcd8ec7112cc3afc3d9277f1c84bb",
+   "bytes": 10764,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/drain-costs.csv",
+   "sha256": "e97e2c5e7a141d848f0d69199d3c431f72a7f2165c1e19ec1e40f92a33c5569c",
+   "bytes": 15362,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/final-design-recommendation.md",
+   "sha256": "69bdc9f094852aabe97dd8a936dd45c7ff1f7900054939b55f899a28d1bc18be",
+   "bytes": 4040,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/forced-fixtures.csv",
+   "sha256": "2db991c42a1398ef908bfb044e4cf9fdafdc090c452482c83992aa488f00f75f",
+   "bytes": 1259,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/functional-validation.csv",
+   "sha256": "0c5a753e77d20118d9f1031bdc2388e2af02cd886e37bf29f50aa8f4a9a7b60b",
+   "bytes": 26236,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/gate-evaluation.csv",
+   "sha256": "12ba24a714f90d70cbcb32e1b4f8d722be44588abec4facce1fff59bf5933476",
+   "bytes": 769,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/handoff.md",
+   "sha256": "3813474793d8b7866b38f5c9b9db95d36b44c35a8daef873086a16d9d59f04a9",
+   "bytes": 3986,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/index-scale-sensitivity.csv",
+   "sha256": "156cc88527b49e2343fd6b1aa56982f3e8a1a2abe0c772ff8d8288b92491ee6d",
+   "bytes": 2502,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/lookup-probe-statistics.csv",
+   "sha256": "b31fd21b7ebce01f3db3f86a936e8bbb9cf01a8e3af2554683035214b836a212",
+   "bytes": 13645,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/manifest.json",
+   "sha256": "ece1476eef0d2d180ad9a00d447a81030eeddb48dfd75950a37a73fe5ff2f51b",
+   "bytes": 9616,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/memory-occupancy.csv",
+   "sha256": "21f04f76a3a8f74440874dcefc8314588ab25bba44a5331c569caf483a7ffc3d",
+   "bytes": 12165,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/packed-aligned-capacity.csv",
+   "sha256": "ccade1b7e49e3daebe041f2d338a13ee3357b8b6bfacbb994a660e662a3c849e",
+   "bytes": 1891,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/posthoc-estimate-vs-execution.csv",
+   "sha256": "a4db827755425d89afcf84b0f3b2acd40de2ac99d35ad01378db3eb9f2386c60",
+   "bytes": 3725,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/protocol.json",
+   "sha256": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea",
+   "bytes": 7836,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/protocol.sha256",
+   "sha256": "77214ba216abaaad8ea2432aec2b9e169875cda2df7c8dbb3fb0783c86b918ac",
+   "bytes": 66,
+   "kind": "digest",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/regression-results.json",
+   "sha256": "867735fba801fce10f9e76a1190ce1b1fd63235241fdedf39f4dde800b415fc8",
+   "bytes": 69,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/reproducibility.json",
+   "sha256": "c2941aad430f35b644dd980c8ba554f904454b0e944518b293554096a42a6dc1",
+   "bytes": 2430,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/run-manifest.json",
+   "sha256": "e657579e95a74784727372d47292b0dddf4e484460ac5a3b11ee9973ba6ef576",
+   "bytes": 4140,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/scenario-ranks.csv",
+   "sha256": "0900654fb4b606c14a3b29d4aba90193a5fa8c3c7f824d0b031677949916a46b",
+   "bytes": 12278,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/seal-verification.json",
+   "sha256": "489e08dfc5588a77c5a7e0801d3d99bdb95f8de09d9ceb503a284cf999b46123",
+   "bytes": 1497,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/selection-limitations.md",
+   "sha256": "5d8b1a47d56ccedf779a8d0ccafec60a1a98ae26053cb1106a5f05579c345efd",
+   "bytes": 3482,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/summary.md",
+   "sha256": "194937d2c1a517273d359a280327e8f151fbee38935f8f51470d91cdc286ecef",
+   "bytes": 12515,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/system-model-results.csv",
+   "sha256": "5948f903408cd57c0fa6e7dd569544db67ad4373233da5e393759c3280cf8eaa",
+   "bytes": 54164,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8a/uncertainty-analysis.csv",
+   "sha256": "0a730f97c5603e255395ed765e492b99897e1c11a4a9167c405e5fb26cd06716",
+   "bytes": 1877,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/abstract-en.md",
+   "sha256": "c1f81770cedac62d9dffbd6a70697ae5a0a56682010f2095803a55b2fd238b83",
+   "bytes": 2470,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/acceptance-traceability.csv",
+   "sha256": "7a796461fe9db0675f03cb30c4cde05eb0ddd65058e032febd9327278f97afc3",
+   "bytes": 5247,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/acceptance.csv",
+   "sha256": "74a204410a399610c398856b5e169b2eaa3eedd790189da7c34eaf10ea1e330a",
+   "bytes": 5374,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/correction-history.md",
+   "sha256": "a3fd3862b43b2633868d90972348c83f7c8725d1db3cb1df2a031f21c9f7a701",
+   "bytes": 6886,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/excluded-file-inventory.csv",
+   "sha256": "cc1a44aefdf4d3bb15c9c60a313f479d83bcc690c084c785d3e40c5db1402cea",
+   "bytes": 2884,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/executive-summary-ko.md",
+   "sha256": "7b680a98fcc0e93f0e5f0adc1702b081f5ce7d2b9dfc739d4269844d3428f3ad",
+   "bytes": 2302,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/experiment-history.csv",
+   "sha256": "3e6e1daf46c2b74d8a3a61a717f45feffbdb2689b1e608db667a7f4c57333355",
+   "bytes": 4191,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig01-system-architecture.svg",
+   "sha256": "ee27bce75cd441b43c789f272ad7184804942dc541551544deb089d19fb2dda7",
+   "bytes": 10573,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig02-pe-hash-accumulator.svg",
+   "sha256": "bb5a74f852a3a91c1c38e0bc97b56f211072aa16c59241196a7bafb5e7c326d6",
+   "bytes": 7668,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig03-bitmap-drain.svg",
+   "sha256": "30e7be5517e1df4014d2c5cfc6b7a3a89a733ab0963174531355ca69cdf1d8ca",
+   "bytes": 5389,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig04-precision-pass.svg",
+   "sha256": "1dbe042e250fd5e193965267b72aea3ccd55a33ba4005e510938b0c9d20e0048",
+   "bytes": 6283,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig05-f18-f23-tradeoff.svg",
+   "sha256": "2b55c1e88bca84bc86bb854c6b81968a4903409602e74882db3a7f5cfad111c5",
+   "bytes": 3896,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig06-sram-comparison.svg",
+   "sha256": "021df3112fff4fd0f0c3daf063e43a6486889137d26c7a1a85ff65b3e8ea19d6",
+   "bytes": 8499,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig07-expanded-dram.svg",
+   "sha256": "59d32ee129e12e1ed0d822faa67a60d9c8b22b9e58ab7aed8f2fe7a558f09ff5",
+   "bytes": 5218,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig08-h2d-d2h.svg",
+   "sha256": "f0f9b0c73315b2863951341c00aedceb078de8b64cee83450779a40b7f1d5f48",
+   "bytes": 9098,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig09-old-vs-bounded-a.svg",
+   "sha256": "00e368f18473ccb346f35913f94fd0acb49003936716baa3ed287436c7eb7f45",
+   "bytes": 6883,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig10-probe-distribution.svg",
+   "sha256": "191235725f47b4bd886e9ca1bf5bba21e79aae2472765594a0b56f794482b125",
+   "bytes": 6857,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig11-system-makespan.svg",
+   "sha256": "50bfb480159e5919b2aa1290492d91238be8c784315c032ee5a7c4316f28a51d",
+   "bytes": 7518,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig12-format-width-sensitivity.svg",
+   "sha256": "3458aba2a29b19d114159e4e572350cc62f564eb3e9dd9d3aa7e112eb3c1feec",
+   "bytes": 3767,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig13-cpu-host-bottleneck.svg",
+   "sha256": "0263d8a17ff9e1800bf6cf07aca7ed61bc3b0e4bcd3a3f6a865e02ee9fb3da4f",
+   "bytes": 3318,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/figures/fig14-experiment-scope.svg",
+   "sha256": "f0a74e45b7f9e6d2bce0c2f52869d96606c68aa41f5a4c9fe0ae11a68e025a29",
+   "bytes": 8784,
+   "kind": "figure",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/final-architecture-spec.md",
+   "sha256": "3c5f765a7bd70a4520b38305c0a7cfdac21aceb1920a8759fbe4992d24c40626",
+   "bytes": 13014,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/final-candidate-comparison.csv",
+   "sha256": "887461ef9810fe7dc41e034eb06b4ffabb6696fdda22f2eca69a5b444026ccc5",
+   "bytes": 5081,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/final-claims-and-evidence.csv",
+   "sha256": "75db9382fd52c9be3bd7bb2c53a48a582c5619b6b0fa9ce1d1716a8bdc12976a",
+   "bytes": 9189,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/final-design-decision.md",
+   "sha256": "4c5c346f9f0ee50fccb2da1705f449e78fb4fc05219e0a6151998bf13efd33bc",
+   "bytes": 4102,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/final-precision-comparison.csv",
+   "sha256": "0b9e50d942354c7a88c2f71c96ad1ee06d77108a04c001941973909c04a8b471",
+   "bytes": 3437,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/final-research-report.md",
+   "sha256": "9d925cf6481656d9a7837862ced4c3d9885c486cb3fc174cf28967cc5217b99b",
+   "bytes": 16794,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/github-readme-draft.md",
+   "sha256": "29e849be74e99de94dd73f2c77ff57b69fa4c6b0c3941257cfe43f1751150ea9",
+   "bytes": 3084,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/handoff.md",
+   "sha256": "c1426d100ac406dc8e4fba8337636fc28ce9240be1912809d422fef74f78f8d9",
+   "bytes": 3711,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/hardware-validation-roadmap.md",
+   "sha256": "5afd2551544c481b976d1fea8487e917bad1a191a1b70d17a3ed7b19c905a5a1",
+   "bytes": 3890,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/integrity-audit.json",
+   "sha256": "f71eac57c2601a7824430d4b5d5624da729e68ca069ac80b0fff1c43ead87131",
+   "bytes": 27263,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/manifest.json",
+   "sha256": "ff69cd1baa038accd2b45bb3a30fd1d5be81fa4937f3cd2c2a2a86007d6e68c3",
+   "bytes": 6863,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/probe-histogram-unique-streams.json",
+   "sha256": "9bdf5c33c49301af08ddd50b02d3f539ab9931c1c6a61008df2fc5b3b6086dfa",
+   "bytes": 1112,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/public-file-inventory.csv",
+   "sha256": "ba94840fe1a31be8f5ea6d3e4c7f6c9245075f3de01068b8f0e27be15331c3db",
+   "bytes": 68270,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/regression-results.json",
+   "sha256": "867735fba801fce10f9e76a1190ce1b1fd63235241fdedf39f4dde800b415fc8",
+   "bytes": 69,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/reproducibility-audit.md",
+   "sha256": "c77eedbe8adfa333ab9a4a65a8bdaa2dc9f00857ce443575cc7901a83b35803b",
+   "bytes": 6160,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/reproducibility-guide.md",
+   "sha256": "0af47ef0bf9f4537d79118eeaa666ba41a27a152f7b4ed0d1183b799eff1a1fc",
+   "bytes": 9211,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/research-limitations.md",
+   "sha256": "a1d96615014575f8954b05403b7a24a3f83d7912bc766448e8ee51f20c21cc6a",
+   "bytes": 4571,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase8b/summary.md",
+   "sha256": "06882c0a755d7b70b1312023699d944afde868c64c05a04c673c7d63a4f79786",
+   "bytes": 3332,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase9a/acceptance.csv",
+   "sha256": "8a9d5433bc367390ce09813d014c46ab70e4baa49bf7e922f6d17c6487048bfc",
+   "bytes": 5609,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase9a/handoff.md",
+   "sha256": "366878bec7b75cc17f1416b5172f51d045cf2fae14e25de5da6a31b206b6426d",
+   "bytes": 5953,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase9a/public-reproducibility-audit.md",
+   "sha256": "049e14c7bb8b252ab89c45fac4a276ec302414530fb7d2ef9e3009b0c6d08f58",
+   "bytes": 7320,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase9a/public-test-results.json",
+   "sha256": "83ea948d6fbba876ffc48fd12e26aac03495a4e68a0311e30f4856a144cb56ed",
+   "bytes": 14659,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase9a/publication-safety-audit.md",
+   "sha256": "81645bb0d55629168861553d8667f6f4fd3a63ce7029daad25f2de961f012375",
+   "bytes": 9006,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase9a/release-excluded-files.csv",
+   "sha256": "2f2a39c0e368551101117ea094fcfaa93f439b70ff708e301f6189906441bc1e",
+   "bytes": 2963,
+   "kind": "summary result",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  },
+  {
+   "path": "results/exp019/phase9a/summary.md",
+   "sha256": "c6c01a0327a30bb573fcd0a67a5299521359f5f9bcecc7e858874328152648a7",
+   "bytes": 6051,
+   "kind": "report",
+   "scope": "public",
+   "change": "new",
+   "dependency": "published result; its raw inputs are local"
+  }
+ ]
+}

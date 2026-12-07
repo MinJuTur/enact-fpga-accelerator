@@ -1,0 +1,5 @@
+cohort,fraction,old_A_peak,naive_plus_36250,naive_over_65536,direct_index_gene_free_live_peak,direct_index_over_65536,note,bounded_hash_fixed_structure_peak,bounded_hash_over_65536
+holdout,18,36761,73011,True,64675,False,"naive keeps the 32-bit gene field in every entry and the old live accumulator; gene-free variant uses the presence bitmap to recover genes; live peak only, entry capacity not sized",,
+holdout,23,38410,74660,True,66324,True,"naive keeps the 32-bit gene field in every entry and the old live accumulator; gene-free variant uses the presence bitmap to recover genes; live peak only, entry capacity not sized",,
+development,18,,,,,,,51320,False
+development,23,,,,,,,53880,False

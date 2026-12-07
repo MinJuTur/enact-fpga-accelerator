@@ -1,0 +1,182 @@
+{
+ "phase": "EXP-019 Phase 8-A",
+ "generated_utc": "2026-12-06T14:56:13.683882+00:00",
+ "kind": "post-hoc direct verification of the frozen Phase 7-A bounded A on the holdout; not an independent or sealed evaluation",
+ "protocol_sha256": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea",
+ "protocol_equals_run_manifest": true,
+ "phase7a_protocol_sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+ "runner_sources_unchanged_since_run": true,
+ "changed_after_run": [],
+ "new_sources": {
+  "phase8a.py": "5d5c5983436a95bb5cdc78af6101cc09ab5421660b5414f362a84eb9d693b0f2",
+  "phase8a_protocol.json": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea",
+  "phase8a_report.py": "ca49ee297e07711461bda1d0bea75855da5aa29c4dba065daf8d320ae9503961",
+  "phase8a_fixtures.py": "259a5a0bc5f0d08912716423772855c4762c1cd3d185f7a98d110eade8ab7d66",
+  "test_bounded_limit.py": "92d2b4e7c71aa8318785c00d090bd08bd0e8460d936f94ba9e49aa39dc1c7457",
+  "test_phase8a.py": "f02c10a8b9d6283f527f578106eb918879b4651d0600d71388f2c2e6951b7035"
+ },
+ "frozen_phase7a_sources_in_run": {
+  "bounded_cell_drain.py": "c402a3118dd51396685fc30ed5b49901b7ac1bb2fba14fea8ed1a4484b89f9af",
+  "bounded_cell_index.py": "a46cb7a52b1041f8f25f1de20609d1f4bab2072847175950c3d6ed7609934a9b"
+ },
+ "seal_verification": {
+  "evaluation_protocol": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+  "source_manifest": "68fea02cb7eeeea1610fb551fc9122018871475fa93b0b173620a1ec917161c0",
+  "phase5_protocol": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+  "pe_reference": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+  "phase7a_protocol_full_sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+  "phase7a_protocol_matches_phase7a_manifest": true,
+  "phase8a_protocol_sha256": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea",
+  "phase8a_protocol_equals_run_manifest": true,
+  "sealed_sources": 118,
+  "artifacts": 6,
+  "phase6b_checkpoints_checked": 170,
+  "phase6b_changed": [],
+  "phase7_outputs_checked": 32,
+  "phase7_changed": [],
+  "phase7a_outputs_checked": 37,
+  "phase7a_changed": [],
+  "phase7a_sources_unchanged": {
+   "bounded_cell_drain.py": true,
+   "bounded_cell_index.py": true,
+   "cell_cost_audit.py": true,
+   "phase7a.py": true,
+   "phase7a_cache_audit.py": true,
+   "phase7a_report.py": true,
+   "test_bounded_cell.py": true,
+   "phase7a_protocol.json": true
+  },
+  "run_inputs_equal_sealed": {
+   "patch_1_5": true,
+   "patch_2_2": true,
+   "patch_6_3": true,
+   "patch_2_1": true,
+   "patch_6_1": true,
+   "patch_5_1": true
+  },
+  "phase7a_gates": {
+   "G1": "PASS",
+   "G2": "PASS",
+   "G3": "PASS",
+   "G4": "PASS"
+  },
+  "phase7a_dev_conditions_pass": 36,
+  "phase7a_replays_pass": 3
+ },
+ "regression": {
+  "modules": 37,
+  "tests": 173,
+  "returncode": 0,
+  "ok": true
+ },
+ "gates": {
+  "H1": "PASS",
+  "H2": "PASS",
+  "H3": "PASS",
+  "H4 (fixed-structure/live peak)": "PASS",
+  "H4 (reserved bytes in use)": "PASS",
+  "H5": "PASS"
+ },
+ "acceptance": {
+  "PARTIAL": 2,
+  "PASS": 18
+ },
+ "run_provenance": "54 conditions started in the foreground; interrupted by the tool time limit at 53/54; the last condition (patch_5_1 F23/B0/M1/5B) was resumed from atomic checkpoints with manifest equality. Replays (4) ran separately.",
+ "commands": [
+  "python -B -m experiments.exp019.phase8a --data-root <local> --output results/tmp/exp019-phase8a/main --workers 6",
+  "python -B -m experiments.exp019.phase8a --data-root <local> --output results/tmp/exp019-phase8a/replay --replay --workers 4",
+  "python -B -m experiments.exp019.phase8a_report --run results/tmp/exp019-phase8a/main --replay results/tmp/exp019-phase8a/replay --output results/exp019/phase8a"
+ ],
+ "holdout_input_fingerprints": {
+  "patch_1_5": {
+   "bins": "68a7ae44c14ed9c8886add3116d140be16b8251d5a243e7b39e0c8e37a1fb1b8",
+   "cells": "36537d5291c6cf8ff046deb048ed338d2ed672d0abe48cc88ec257d8011f437c",
+   "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+   "lookup": "6714761e4c8b906c309d45d5251e1991412da1b76348d9660b26423c61f19cad",
+   "reference": "fc81a711e0253c8a8a17829aacb167b611ede5573a466f45e817aa00cc327e88"
+  },
+  "patch_2_1": {
+   "bins": "5dfc8bc16f92a7c31e4e0c7040c6408f6dade8da1366e1094ee7865bad561740",
+   "cells": "4fd5610f3f0178d78f4ac3e4e4e821875fc5832d5c17916e371b92f65e93caad",
+   "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+   "lookup": "a99f890e6877b83006118faf91164f9344711b0d2e2163c712a1fc8cbeffc8a4",
+   "reference": "fcefe88b97fd09373bab0744c7e011e9e09255f43c19c74502691975e27cff7d"
+  },
+  "patch_2_2": {
+   "bins": "09070104e056965114a4256822e17e50593cf392b3e721d1099b9a413ee6eebc",
+   "cells": "e539ca6f932aaac296b89b38ca2056307bec83f6bb66b87d900a5736bbce0342",
+   "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+   "lookup": "c2d8b89e6135daf8e099e176c5ab90008e30bf28fa243924ceeb5149cb8f2dbe",
+   "reference": "122b4f514d574535d8f6fc792dd12087c0d57fa9948bdff1a604fcc6de324623"
+  },
+  "patch_5_1": {
+   "bins": "b183b3b8d551400d7efe7f4c00d2b2c4a47b31c00c8e4563f7c06f92f9fe98e3",
+   "cells": "0c853d94e4bc92d8bd6d38cde01e684acf311c81f87b573335a17c537bbf1fa5",
+   "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+   "lookup": "f5f13230f84d6c1a8f221a65e3fdb80ced28953aa887cbda1c3cd2fe489c0005",
+   "reference": "d0820ce63f6417c021fe5f0dd5deacfb77820cf96940e9707e5f123199e6f2d3"
+  },
+  "patch_6_1": {
+   "bins": "b7cc7c902305c20a65715a7c7ecfedb5bbc5053d55800eac9e00f060266f547e",
+   "cells": "c413c841266bf36dd844cec82ee837cbf8a02d6e9de7466530901d4506ea5128",
+   "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+   "lookup": "c0ff481af2f8507a70da0ff84ac44ec381963e5b7a477b57af6fbbccaefd6282",
+   "reference": "d2de4e2ea1e911a70f9df543c8e39cb224e7703ace61326a3dced733b787e9bc"
+  },
+  "patch_6_3": {
+   "bins": "a2466991d6654ea4656035b744e26be148cbe5e7ed9f7d75674f261ff07fd314",
+   "cells": "05a6711d35ef43a39d8fb544d453cec30b954f58122355fc47d1640c1bf85f30",
+   "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+   "lookup": "191708d1bb6f1d66784e97d921e20b6564968acd35abfd0b31be7ff37f931374",
+   "reference": "1096dd66952afc7fa01411fcf0f218aaf593d82447abf33629ba9fae5909728f"
+  }
+ },
+ "git": {
+  "head": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+  "branch": "main",
+  "status": [
+   "?? experiments/exp019/",
+   "?? results/exp019/"
+  ],
+  "staged": ""
+ },
+ "environment": {
+  "python": "3.11.9",
+  "raw_manifest_python": "3.11.9",
+  "raw_manifest_threads": {
+   "MKL_NUM_THREADS": "1",
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1"
+  }
+ },
+ "outputs": {
+  "acceptance.csv": "6e437808051a5da8e80e067f6f6d98e9e1a2c799644e471f0172eadbc1f4800a",
+  "baseline-vs-bounded-a.csv": "1300277345fc053848f045f4d9c85df88a0e838b6eeaf5ed0a06a470940463ea",
+  "break-even.csv": "99f2abc8b5bc7f45f772f127381c356853ab6c33bb17782cbbc1ce023229eca2",
+  "corrected-interface-comparison.csv": "5b31b152522516aa227c0651a689df3902ea43bf0d7ca93938068913a5e5ed52",
+  "corrected-pareto-comparison.csv": "539bae50fe03b3664f440c733ad7fcfed196803e5fbd5067a6da6acc4562e9c6",
+  "corrected-traffic-ledger.csv": "d368ececa47e54e61e9df3132efe595d323bcd8ec7112cc3afc3d9277f1c84bb",
+  "drain-costs.csv": "e97e2c5e7a141d848f0d69199d3c431f72a7f2165c1e19ec1e40f92a33c5569c",
+  "final-design-recommendation.md": "69bdc9f094852aabe97dd8a936dd45c7ff1f7900054939b55f899a28d1bc18be",
+  "forced-fixtures.csv": "2db991c42a1398ef908bfb044e4cf9fdafdc090c452482c83992aa488f00f75f",
+  "functional-validation.csv": "0c5a753e77d20118d9f1031bdc2388e2af02cd886e37bf29f50aa8f4a9a7b60b",
+  "gate-evaluation.csv": "12ba24a714f90d70cbcb32e1b4f8d722be44588abec4facce1fff59bf5933476",
+  "handoff.md": "3813474793d8b7866b38f5c9b9db95d36b44c35a8daef873086a16d9d59f04a9",
+  "index-scale-sensitivity.csv": "156cc88527b49e2343fd6b1aa56982f3e8a1a2abe0c772ff8d8288b92491ee6d",
+  "lookup-probe-statistics.csv": "b31fd21b7ebce01f3db3f86a936e8bbb9cf01a8e3af2554683035214b836a212",
+  "memory-occupancy.csv": "21f04f76a3a8f74440874dcefc8314588ab25bba44a5331c569caf483a7ffc3d",
+  "packed-aligned-capacity.csv": "ccade1b7e49e3daebe041f2d338a13ee3357b8b6bfacbb994a660e662a3c849e",
+  "posthoc-estimate-vs-execution.csv": "a4db827755425d89afcf84b0f3b2acd40de2ac99d35ad01378db3eb9f2386c60",
+  "protocol.json": "abc2a49c040bf1c1785eae43cbb6fd4480333054d32b0a6fbe446769f322e2ea",
+  "protocol.sha256": "77214ba216abaaad8ea2432aec2b9e169875cda2df7c8dbb3fb0783c86b918ac",
+  "regression-results.json": "867735fba801fce10f9e76a1190ce1b1fd63235241fdedf39f4dde800b415fc8",
+  "reproducibility.json": "c2941aad430f35b644dd980c8ba554f904454b0e944518b293554096a42a6dc1",
+  "run-manifest.json": "e657579e95a74784727372d47292b0dddf4e484460ac5a3b11ee9973ba6ef576",
+  "scenario-ranks.csv": "0900654fb4b606c14a3b29d4aba90193a5fa8c3c7f824d0b031677949916a46b",
+  "seal-verification.json": "489e08dfc5588a77c5a7e0801d3d99bdb95f8de09d9ceb503a284cf999b46123",
+  "selection-limitations.md": "5d8b1a47d56ccedf779a8d0ccafec60a1a98ae26053cb1106a5f05579c345efd",
+  "summary.md": "194937d2c1a517273d359a280327e8f151fbee38935f8f51470d91cdc286ecef",
+  "system-model-results.csv": "5948f903408cd57c0fa6e7dd569544db67ad4373233da5e393759c3280cf8eaa",
+  "uncertainty-analysis.csv": "0a730f97c5603e255395ed765e492b99897e1c11a4a9167c405e5fb26cd06716"
+ }
+}

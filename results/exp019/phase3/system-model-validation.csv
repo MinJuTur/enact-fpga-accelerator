@@ -1,0 +1,15 @@
+case,scope,fraction,format,memory,width,status,events,resource_and_buffer_transitions,rate_evidence,modeled_kernel_ns,actual_host_prepare_ns,actual_host_post_ns,modeled_makespan_ns,peak_host,peak_dram,peak_sram
+full-F18-B0-M0-4B,full,18,B0,M0,4,PASS,14,20,EXP-015 nominal assumptions,15398656.0,214995800,584547400,1610247634.5,58336908,58336908,30351
+full-F18-B0-M1-4B,full,18,B0,M1,4,PASS,14,20,EXP-015 nominal assumptions,15398656.0,176179200,699874400,1763268434.5,58336908,58336908,30447
+full-F18-C3-M1-4B,full,18,C3,M1,4,PASS,14,20,EXP-015 nominal assumptions,16477995.57142857,205912400,572216600,1566355406.0,49832680,49832680,30447
+full-F23-B0-M0-5B,full,23,B0,M0,5,PASS,14,20,EXP-015 borrowed rates for topology diagnostic; F23 rates unknown,15403284.0,324679800,728497900,2118479180.75,62183893,62183893,31465
+full-F23-B0-M0-8B,full,23,B0,M0,8,PASS,14,20,EXP-015 borrowed rates for topology diagnostic; F23 rates unknown,15403284.0,194366500,560891200,1525519678.5,73697084,73697084,31465
+full-F23-C3-M1-5B,full,23,C3,M1,5,PASS,14,20,EXP-015 borrowed rates for topology diagnostic; F23 rates unknown,16482777.857142856,189617800,823523200,2037341952.25,53679665,53679665,31561
+full-F23-C3-M1-8B,full,23,C3,M1,8,PASS,14,20,EXP-015 borrowed rates for topology diagnostic; F23 rates unknown,16482777.857142856,199685500,638072600,1689456650.0,65192856,65192856,31561
+smoke-F18-B0-M0-4B,smoke,18,B0,M0,4,PASS,14,20,EXP-015 nominal assumptions,21080.0,34020700,1548700,71163249.75,64982,64982,30321
+smoke-F18-B0-M1-4B,smoke,18,B0,M1,4,PASS,14,20,EXP-015 nominal assumptions,21080.0,25112600,702400,51654449.75,64982,64982,30417
+smoke-F18-C3-M1-4B,smoke,18,C3,M1,4,PASS,14,20,EXP-015 nominal assumptions,21490.428571428572,38546100,627800,78370936.5,54476,54476,30417
+smoke-F23-B0-M0-5B,smoke,23,B0,M0,5,PASS,14,20,EXP-015 borrowed rates for topology diagnostic; F23 rates unknown,21080.0,20890500,985600,43777653.25,68996,68996,31435
+smoke-F23-B0-M0-8B,smoke,23,B0,M0,8,PASS,14,20,EXP-015 borrowed rates for topology diagnostic; F23 rates unknown,21080.0,20757600,621900,42787463.75,81038,81038,31435
+smoke-F23-C3-M1-5B,smoke,23,C3,M1,5,PASS,14,20,EXP-015 borrowed rates for topology diagnostic; F23 rates unknown,21490.428571428572,20776600,646200,42869740.0,58490,58490,31531
+smoke-F23-C3-M1-8B,smoke,23,C3,M1,8,PASS,14,20,EXP-015 borrowed rates for topology diagnostic; F23 rates unknown,21490.428571428572,20804500,724700,43085550.5,70532,70532,31531

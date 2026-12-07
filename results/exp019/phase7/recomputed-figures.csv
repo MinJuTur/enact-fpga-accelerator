@@ -1,0 +1,20 @@
+item,reported_in_phase6b,reported_scope,recomputed,true_scope,status,note
+max conservative live SRAM (B),"65,148",최대 논리 SRAM,65148,max over all 162 conditions; first max at patch_6_3-C-F23-B0-M0-8B; includes 84 B ingress bound,CONFIRMED,
+max region total (B),"65,064",최대 영역 합계,65064,max over 162 conditions (patch_6_3-C-F23-B0-M0-8B); excludes the 84 B ingress bound,CONFIRMED,
+B/C early release fraction,88.7–92.6%,B/C 조기 해제 비율,"0.8871–0.9257 per (patch, F); 6-patch weighted F18 0.9189",per patch and F from the Host key-lifecycle benchmark; identical for B and C and for B0/C3; fraction of keys whose last contribution precedes the cell's final edge,CONFIRMED,not a device measurement and not an SRAM saving
+C row fallback cells,"30,590","C 행 fallback 30,590건","sum 30,590; per candidate {'C-F18-B0-M0-4B': 7644, 'C-F18-C3-M1-4B': 7644, 'C-F23-B0-M0-8B': 7651, 'C-F23-C3-M1-8B': 7651}","sum over the 4 primary C candidates and 6 patches; one candidate is 7,644–7,651",SCOPE_CORRECTED,not a single-candidate count
+C key spills,"64,538","C 키 spill 64,538건","sum 64,538; per candidate {'C-F18-B0-M0-4B': 15425, 'C-F18-C3-M1-4B': 16844, 'C-F23-B0-M0-8B': 15425, 'C-F23-C3-M1-8B': 16844}","sum over the 4 primary C candidates; one candidate is 15,425 (B0/M0) or 16,844 (C3/M1)",SCOPE_CORRECTED,
+B dirty-lookup reset bytes,2.54 GB,더티 lookup 초기화,"sum 2,543,243,256; per candidate 635,757,022–635,864,606",sum over 4 primary candidates; one candidate is about 0.636 GB over 6 patches,SCOPE_CORRECTED,
+B lookup SRAM access bytes,3.31 GB,Lookup SRAM 접근,"sum 3,311,284,042; per candidate 827,739,442–827,902,579","sum over 4 primary candidates; includes reset bytes, bitmap and 2 B lookup entries",SCOPE_CORRECTED,
+B slot value SRAM access bytes,1.94 GB,Slot 값 접근,"sum 1,935,636,080; per candidate 483,833,552–483,984,488",sum over 4 primary candidates,SCOPE_CORRECTED,
+C dirty-lookup reset bytes,2.54 GB,더티 lookup 초기화,"sum 2,543,243,256; per candidate 635,757,022–635,864,606",sum over 4 primary candidates; one candidate is about 0.636 GB over 6 patches,SCOPE_CORRECTED,
+C lookup SRAM access bytes,3.31 GB,Lookup SRAM 접근,"sum 3,311,800,346; per candidate 827,862,842–828,037,331","sum over 4 primary candidates; includes reset bytes, bitmap and 2 B lookup entries",SCOPE_CORRECTED,
+C slot value SRAM access bytes,1.94 GB,Slot 값 접근,"sum 1,935,636,080; per candidate 483,833,552–483,984,488",sum over 4 primary candidates,SCOPE_CORRECTED,
+B slot free/FIFO operations,144.4 M / 351.6 M,Phase 6-B summary,"sum 144,443,292; per candidate 36,105,592–36,116,054",sum over 4 primary candidates,SCOPE_CORRECTED,
+C row sort comparisons,144.4 M / 351.6 M,Phase 6-B summary,"sum 351,647,986; per candidate 87,897,913–87,926,080",sum over 4 primary candidates,SCOPE_CORRECTED,
+B packed-sort Host restore,1.77–1.90 s,B packed-sort Host 복원,1.771–1.902 s,"6-patch sum of per-patch 5-run medians; one value per (F, width)",CONFIRMED,
+B uncompressed Host restore,12.5–13.5 s,비압축 B Host 복원,12.486–13.492 s,same; not used by the sealed B candidate,CONFIRMED,
+CPU FP64 prepared,1.230 s,CPU prepared 중앙값 합,1.230 s,sum over 6 patches of per-patch medians (1 warm-up + 5); serial,CONFIRMED,
+CPU FP64 raw,130.2 s,CPU raw,130.236 s,sum of per-patch medians of 2 runs (median of two = mean),CONFIRMED,
+common raw preparation,129.0 s,공통 raw 준비,128.959 s,sum of per-patch medians of H5 + geometry + G0-D0 preparation,CONFIRMED,
+A prepared nominal makespan,1.10–1.18 s,A prepared 명목 makespan,1.101–1.178 s,event-engine makespan of the whole 6-patch sequence with 1 Host worker; Host prep+post sum is 1.038–1.114 s; NOT comparable to CPU W@X alone,CONFIRMED,

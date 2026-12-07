@@ -1,0 +1,86 @@
+[
+  {
+    "patch": "patch_1_1",
+    "f": 18,
+    "matched": true,
+    "sha256": "664b984898c3b9cfa484aa9a09fe16beef6c24d4dba01aa2064280b7a518e395"
+  },
+  {
+    "patch": "patch_1_1",
+    "f": 23,
+    "matched": true,
+    "sha256": "5cf8d992c08d693e5cbdb80a68471d9baa3a6c666a3a82bc94c9cce8eed3f588"
+  },
+  {
+    "patch": "patch_1_4",
+    "f": 18,
+    "matched": true,
+    "sha256": "f07f31428b6ea704d81cac38a1008125ec1c36fad74af93949e583a2ee74e8ae"
+  },
+  {
+    "patch": "patch_1_4",
+    "f": 23,
+    "matched": true,
+    "sha256": "1549ac6f3cdb6058093f0dd50f9c83ba5346e29174761fbc970f50a232d855db"
+  },
+  {
+    "patch": "patch_3_2",
+    "f": 18,
+    "matched": true,
+    "sha256": "c8e8ff828952a12ac945bfb3334fbc725cb0f6abcd370342252a161c3b5054a6"
+  },
+  {
+    "patch": "patch_3_2",
+    "f": 23,
+    "matched": true,
+    "sha256": "84b2cd2c5f95bc2676f00ddd9302ed2e3407ad5a764e5c11dd3a2a438f19c366"
+  },
+  {
+    "patch": "patch_0_1",
+    "f": 10,
+    "matched": true,
+    "sha256": "a3e80047d708671b78e0c2b84b981b1a4280c423a57da5820a73ec8f0c0bfdca"
+  },
+  {
+    "patch": "patch_0_1",
+    "f": 11,
+    "matched": true,
+    "sha256": "44e406903ef917ba0220733e812349c442106406de5abf91e1117b7b7f643e48"
+  },
+  {
+    "patch": "patch_0_1",
+    "f": 16,
+    "matched": true,
+    "sha256": "b145f11288c88ba7879606d3e69b674a917b2c334922152de88ac8e10b3b19e3"
+  },
+  {
+    "patch": "patch_0_1",
+    "f": 18,
+    "matched": true,
+    "sha256": "c18f3ab8714634cd8edbd877f8eb09fe1364939238c2344c4619be826c0534f5"
+  },
+  {
+    "patch": "patch_0_5",
+    "f": 10,
+    "matched": true,
+    "sha256": "e82080dc5b056310f8f4298b98fc242e6359f7a6fcf70d5ad3950028eb4c3c2d"
+  },
+  {
+    "patch": "patch_0_5",
+    "f": 11,
+    "matched": true,
+    "sha256": "4cb37411974b0b0f34153405969b86110d509ecc8637cf3742a5cbd068744366"
+  },
+  {
+    "patch": "patch_0_5",
+    "f": 16,
+    "matched": true,
+    "sha256": "3abe05f4df93a91851aa0e7b31e650c1acc43605db02cc1b07b01ff1e02d4454"
+  },
+  {
+    "patch": "patch_0_5",
+    "f": 18,
+    "matched": true,
+    "sha256": "05dbc502279e6133f35b4f9f5b9643a40760c0a14e68f8e38469348bf81c756d"
+  }
+]

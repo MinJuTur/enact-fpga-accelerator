@@ -1,0 +1,110 @@
+{
+  "patch_1_5": {
+    "files": {
+      "bins": "68a7ae44c14ed9c8886add3116d140be16b8251d5a243e7b39e0c8e37a1fb1b8",
+      "cells": "36537d5291c6cf8ff046deb048ed338d2ed672d0abe48cc88ec257d8011f437c",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "6714761e4c8b906c309d45d5251e1991412da1b76348d9660b26423c61f19cad",
+      "reference": "fc81a711e0253c8a8a17829aacb167b611ede5573a466f45e817aa00cc327e88"
+    },
+    "g0_edges": "417d06ea72faf6373371499763a16728142a1f9b26527350b7fc4fd5cb92d979",
+    "g0_weights": "8fd3c42ca7e64ed67d0191555a26e347c06b35d991310df905f2af47b3a979c0",
+    "h5_positions": "a2594d109ef6d919ebfbee4e84a5968a59f8fb35d9936366f571d3daec83c1ad",
+    "x": {
+      "data": "38b5be6b1d56a5d3f0af6d403a22cd91e5de6946d5aabee43ef723fe5d87b934",
+      "indices": "75272fd3eaefa69312632f99ee83c55fdd88c88f97d2c352bb3390d1480ec5bb",
+      "indptr": "12358cda861d7553f59f3c5d52a78eaf3a5932e58708cbdc4e5370b0d3df65a1",
+      "shape": "83613968c91500668e5d7971d6fe852f1564fb1797b09a503118bb49c498876f"
+    }
+  },
+  "patch_2_1": {
+    "files": {
+      "bins": "5dfc8bc16f92a7c31e4e0c7040c6408f6dade8da1366e1094ee7865bad561740",
+      "cells": "4fd5610f3f0178d78f4ac3e4e4e821875fc5832d5c17916e371b92f65e93caad",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "a99f890e6877b83006118faf91164f9344711b0d2e2163c712a1fc8cbeffc8a4",
+      "reference": "fcefe88b97fd09373bab0744c7e011e9e09255f43c19c74502691975e27cff7d"
+    },
+    "g0_edges": "e387f076cdf570c0f4ab62007bdc84dd5b4e777cb6a02611d3f61afef2eb1e0b",
+    "g0_weights": "1c9a6ef988fff47d69ac3ee31bae8e566290162e66495e3a972b89c7ea587e97",
+    "h5_positions": "6c619ab987a8a85d42f104cd2ff5657ac66e16b4206baa4d4f7c8b75b14f43c8",
+    "x": {
+      "data": "4bc41d54e28379ba00ed0a5fe97ddecb6769fa64b5f3917341acff38bc923b0c",
+      "indices": "ba864189d0643d3c210cf3dd39e021cb885c46d97302bf5bf1959f15bb1dd2fa",
+      "indptr": "b636bd3a2f7ed3d6561fc3f6c7c59b78f16505d26e2d9c9f892ce4972cd8fa62",
+      "shape": "489ae35a17e489ef357d9bb1e0d3c89aa9aca0c0d039d119e813c9ec70159fb1"
+    }
+  },
+  "patch_2_2": {
+    "files": {
+      "bins": "09070104e056965114a4256822e17e50593cf392b3e721d1099b9a413ee6eebc",
+      "cells": "e539ca6f932aaac296b89b38ca2056307bec83f6bb66b87d900a5736bbce0342",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "c2d8b89e6135daf8e099e176c5ab90008e30bf28fa243924ceeb5149cb8f2dbe",
+      "reference": "122b4f514d574535d8f6fc792dd12087c0d57fa9948bdff1a604fcc6de324623"
+    },
+    "g0_edges": "d075eacf66604cbff948b161857a5dd9e48a8f474eb426de376a740fc57fdb55",
+    "g0_weights": "496141c829029b9506a2fe4eef82aa8e36ae1b707c4b2f377326e0fe4574ae38",
+    "h5_positions": "9056cbc09fb8b15409ae6ee168e538ad70908c1e11be8b5bac0a29dd7b9d1f9b",
+    "x": {
+      "data": "2e69aaa422859bc073663e591188671a2c0b4f2cd2346424191c94454c33093e",
+      "indices": "62df3eb7b4d4408852d7fbbdd61b9ee4fb1ecb782964dd79a30ed25cd5e3ca7f",
+      "indptr": "dbdee69ebad24eee76fe25f97bcb26f5492c078e85c7836446099314f307c1ed",
+      "shape": "0d85ba469e9d9fec8850b7dd8886bc0edf6c48656b6b2a9f8b477fe8fe06f27a"
+    }
+  },
+  "patch_5_1": {
+    "files": {
+      "bins": "b183b3b8d551400d7efe7f4c00d2b2c4a47b31c00c8e4563f7c06f92f9fe98e3",
+      "cells": "0c853d94e4bc92d8bd6d38cde01e684acf311c81f87b573335a17c537bbf1fa5",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "f5f13230f84d6c1a8f221a65e3fdb80ced28953aa887cbda1c3cd2fe489c0005",
+      "reference": "d0820ce63f6417c021fe5f0dd5deacfb77820cf96940e9707e5f123199e6f2d3"
+    },
+    "g0_edges": "e648caf350da2061ebf49955796c3695e748b370966a4c57a6c053fcebe2c95f",
+    "g0_weights": "fc2f9bf8ad5eee3f93fd37843ca45267de678e37565c7bd9c6dce0bd77b0dd10",
+    "h5_positions": "77ddc79f5860f4f7b60bbecc9e10761cde0d94c77713751eac0f6aab235642ee",
+    "x": {
+      "data": "4f1cb4245f0fc8b7a00eb086c04e8a8b7083ef8a3936e751b087bf6641cb2e21",
+      "indices": "9d9bc1111ee01b2e80c8d75188e5a1bc5cc61eddc063af490fa878ac19ec5d75",
+      "indptr": "259c61052bcd8fa1dcc3babbdff1949da5577e7092950bd090d69556be8582f4",
+      "shape": "ef1be25fdeb74b3e9b8d2a3faab13bfbb81e7b28b9e621e0005c7224553bf8fd"
+    }
+  },
+  "patch_6_1": {
+    "files": {
+      "bins": "b7cc7c902305c20a65715a7c7ecfedb5bbc5053d55800eac9e00f060266f547e",
+      "cells": "c413c841266bf36dd844cec82ee837cbf8a02d6e9de7466530901d4506ea5128",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "c0ff481af2f8507a70da0ff84ac44ec381963e5b7a477b57af6fbbccaefd6282",
+      "reference": "d2de4e2ea1e911a70f9df543c8e39cb224e7703ace61326a3dced733b787e9bc"
+    },
+    "g0_edges": "861713c8590c9583ef41dbd08691af772bdb401cfc781431a44dd286fe525775",
+    "g0_weights": "52a6c2c2304d26b9db1ae9107479aff05280c7863e3ae014b838c114fd03e8c1",
+    "h5_positions": "2409ae1fa933d5e8ab47b08129dda3fdc2952c9344d9899f85655c49c7c9dfaa",
+    "x": {
+      "data": "286b8b506e5ba15bc2ed0250c147cf20c8069f0723d27be5b640668238a32660",
+      "indices": "3b056ccd1b36eccd73f3bb0cf59becf96b16de1f7ed454bf5422258f7a7910f0",
+      "indptr": "24dbe8cda53cbbaa66c1e7ab2542093c929484ad9e9b2344881e7d48907cf775",
+      "shape": "00d9ca7d9c5b7d84d993d360cfd24f38f13d12329c13b2b46dccc8d911bb077c"
+    }
+  },
+  "patch_6_3": {
+    "files": {
+      "bins": "a2466991d6654ea4656035b744e26be148cbe5e7ed9f7d75674f261ff07fd314",
+      "cells": "05a6711d35ef43a39d8fb544d453cec30b954f58122355fc47d1640c1bf85f30",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "191708d1bb6f1d66784e97d921e20b6564968acd35abfd0b31be7ff37f931374",
+      "reference": "1096dd66952afc7fa01411fcf0f218aaf593d82447abf33629ba9fae5909728f"
+    },
+    "g0_edges": "5e51339f4248ed4d1445a8c7442953f835cf85c053545dd3ff0d4d25ad676d24",
+    "g0_weights": "cb685aaf045d36275517a37008ccec75ef28728a2c041891c45bf4a3e11a96a7",
+    "h5_positions": "3fc40f79f735cd61ee79daa0e9e6ef0108395c791ea24fabb6a13fdeffc30f8e",
+    "x": {
+      "data": "20d649754ea48d32eb6e4ad91bc10e2f87d7ed495bb5b668c1d90d64037fdf80",
+      "indices": "c6ddf6e64c0fecfb772f9732e39838b417d18f01e90e7a9b929c456e9fe90c35",
+      "indptr": "5c226e899d9e85de630017811a48bb6163bc07bdb5c98d0005629149ce75dd5c",
+      "shape": "cc8ed9ae9f894d55fe8cf17d6774c4f507efde55ee321595cf0fea31d856e580"
+    }
+  }
+}

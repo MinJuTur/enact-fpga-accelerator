@@ -1,0 +1,35 @@
+{
+  "git_head": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+  "phase5_protocol": "a1831a4941421558ed438a7c3529f88c57ac9c64df0e4785db4a845da00da83d",
+  "protocol": "5e7bef306a06b230caf33d5eaaa397f4b86913888a746169541c2ca78daff79c",
+  "python": "3.11.9",
+  "raw_evidence": {
+    "trace/fixtures.json": "95cff102f31608ac3ed19f6b5e4efd2f835a478848186b775e1961a58bdd9df9",
+    "trace/patch_3_5-B-23-C3-M1-5.json": "fa9ec702c8658bd21bbf4084c53fc4f76c54387d1374207f2545e7a28ee1d1eb",
+    "trace/patch_5_5-C-23-C3-M1-5.json": "adc0b53fcdc053140f51282a4631d1a28344cbe9234bafbdb1d7ac83de7228f2",
+    "trace/patch_5_5-C-23-C3-M1-8.json": "3dba81f81de3cc9b7c7e6d01f0ea2d0dee7d32e0cabb3316e90246b687bb8bc7",
+    "variants/patch_3_5/B-B-F18-B0-M1-4B.json": "18cf6f09a203ab307bc80fe96478730aa4deb8c8e194d05ebf4e2d4f88bee9fb",
+    "variants/patch_3_5/B-B-F18-C3-M1-4B.json": "8ed2711561ae96d67f29ad2d681989e693e9a4a2155873a0f717ff0ea93b4a3c",
+    "variants/patch_3_5/B-B-F23-B0-M0-5B.json": "da74c6d164081a9d14d60661bbafd0a3ae030003f5fc9ea05e280bd1c3d8045e",
+    "variants/patch_3_5/B-B-F23-B0-M0-8B.json": "e0bdc04d2dce0a5858036cd4ea9d3cb1c5ffb92bb30fe3fe602d282f875d4423",
+    "variants/patch_3_5/B-B-F23-B0-M1-5B.json": "583bab32dfb6e867e1d05449d8829ac296d24dc3ba5279a0c7ff7c8dc59f8823",
+    "variants/patch_3_5/B-B-F23-B0-M1-8B.json": "b9bfc804706dd380ee8402c5a53b0641b81b1babf3095194d0add4242d1cfa74",
+    "variants/patch_3_5/B-B-F23-C3-M1-5B.json": "c1f3b8f83333c17396cce5a52a98e81f3222688d96b9bcc6a7ee7856ffdc9e58",
+    "variants/patch_3_5/B-B-F23-C3-M1-8B.json": "5bb26cc187b7d8bb4d884c4386da3be16287a672840da9e4c1150fc72b38f9cd",
+    "variants/patch_3_5/C-C-F18-B0-M1-4B.json": "0840952beaf7d4f3a173bfb5ad2a4baf8b272af06840303466b3109abee1b6f7",
+    "variants/patch_3_5/C-C-F18-C3-M1-4B.json": "d2aa1dece1ca9433423e69cbe0f71f84b4c791a95412133c4f628a81e8bf1c25",
+    "variants/patch_3_5/C-C-F23-B0-M0-5B.json": "58c3c92c2acfaa6016e1f72b539123a2ea12bc0185eabb8cd65b52551842f438",
+    "variants/patch_3_5/C-C-F23-B0-M0-8B.json": "0c2d5364dba6e143af9ec675d05b6aa11a849a047584deb7c2917b1f7f59dc62",
+    "variants/patch_3_5/C-C-F23-B0-M1-5B.json": "06b75fadc43ad79992a65ea163e4ba8e636f8b980e251e7617d62a26b9d95360",
+    "variants/patch_3_5/C-C-F23-B0-M1-8B.json": "c0e1a8389560a8e3d5208b407ca0efdc7dfc698bf66045fb3a017ab0d2804829",
+    "variants/patch_3_5/C-C-F23-C3-M1-5B.json": "4738cd3e9ef81642baba3723c5dfde5c5a38a91c33d3b3f798d7c494f9f141a0",
+    "variants/patch_3_5/C-C-F23-C3-M1-8B.json": "e1e5e97defc8372457ce244c5a8b1fab0ef8a6a2bcd1a7ce6714b9eb2b4bb253"
+  },
+  "ref": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+  "staged": [],
+  "working_tree": [
+    "## main...origin/main",
+    "?? experiments/exp019/",
+    "?? results/exp019/"
+  ]
+}

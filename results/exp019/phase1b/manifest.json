@@ -1,0 +1,330 @@
+{
+  "run": {
+    "commit": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+    "branch": "main",
+    "working_tree": [
+      "?? experiments/exp019/README.md",
+      "?? experiments/exp019/input_audit.py",
+      "?? experiments/exp019/pe.py",
+      "?? experiments/exp019/pe_contract.md",
+      "?? experiments/exp019/pe_control.py",
+      "?? experiments/exp019/phase1b.py",
+      "?? experiments/exp019/reference.py",
+      "?? experiments/exp019/serialization.py",
+      "?? experiments/exp019/summarize_audit.py",
+      "?? experiments/exp019/test_input_audit.py",
+      "?? experiments/exp019/test_pe.py",
+      "?? experiments/exp019/test_pe_control.py",
+      "?? experiments/exp019/test_reference.py",
+      "?? experiments/exp019/test_serialization.py",
+      "?? results/exp019/phase1a/conditions.csv",
+      "?? results/exp019/phase1a/fingerprints.json",
+      "?? results/exp019/phase1a/handoff.md",
+      "?? results/exp019/phase1a/historical-comparison.csv",
+      "?? results/exp019/phase1a/manifest.json",
+      "?? results/exp019/phase1a/pairwise.csv",
+      "?? results/exp019/phase1a/phase1a-summary.md"
+    ],
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "pandas": "2.2.2",
+      "h5py": "3.11.0",
+      "psutil": "7.2.2",
+      "shapely": "2.0.5",
+      "geos": "3.11.4"
+    },
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "reference_sha256": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+    "source_sha256": {
+      "input_audit.py": "32072a511e682b72114357b592ba511a06e310276167ddb73e63e024beaecce9",
+      "pe.py": "ae77f3baba36ee6ea2a573cdc533e072bd63de0d23cfef598cb8d4ad679100af",
+      "pe_contract.md": "1e130eeef687ee0f2277c26bf2f4d70f61405f8f36a82eb33496473ac703ae18",
+      "pe_control.py": "f53b48fa24c6a5d0f3f99017aafd86a8fd62903822e162e4f08ec2dd641a3514",
+      "phase1b.py": "e45627a6cc926ea004b9c7627ec4fb6ff372ac421b46b55422b4b21c6e7e7093",
+      "README.md": "f4b1d010f1baaaeb1c1e0dd022bdcc473e3384ecc86a6b6305efe31e366808a5",
+      "reference.py": "d44f01070f922c9c9031f9ab0ab1ebe2845dbcf01e0775257f5c7e3b0ac878c3",
+      "serialization.py": "8a792ef15992e59185d308c276ca69484386fabb3ca7f63f36e8b6b574c4f16e",
+      "summarize_audit.py": "0e9934e9e759497931c06b3a756cfe06d512d25200262023613c4075b459ec05",
+      "test_input_audit.py": "cf542450affe27d827be21a1cfb801a6dcbd36b8818f6b96ef4eec6287d47595",
+      "test_pe.py": "5115150608248fa8d2726332f80dadd00ecbaa2ed6f1886b2438f3903804f605",
+      "test_pe_control.py": "e7654831a3256901e677fecc989a814e7c6006ea2e8c3b86811c452725957873",
+      "test_reference.py": "7b50fdea7f9815bbda1e429c7faf91ad5284dd33103156dcb1df57e12424ae78",
+      "test_serialization.py": "97769fe97dd3d126e2152eadecc2f2499c8bb16d44ad5e670498516510796b27"
+    },
+    "phase1a_results_sha256": {
+      "conditions.csv": "bf86a81d2f951a3cc50cd934f8f6b0e9e00f0856c41a2eebad93674828c0e5ea",
+      "fingerprints.json": "66ff8c16e00ef69e458370863774403a42ddcf64b75cf3ab1e2d9a5aa14a46d8",
+      "handoff.md": "1f8abfbb88d25a8a0d18a5fba66f0ff531e6c050932b32179de7058fc0f6b299",
+      "historical-comparison.csv": "d8af8a295e6eb72ce5802f8f05f1dd421f3eeee742e1db8aa8e1e1bc67353fd2",
+      "manifest.json": "61f0f0671e4ce349ecffec31a60f7bdd0da3fb8dd0e6a4fa9aac5e54d5599a1e",
+      "pairwise.csv": "975d07b2164b218f24f1e721f467ad10ba8733424e937de892c9794c98714bce",
+      "phase1a-summary.md": "9e63584970c4b2adfcbec540421ffdb37beed08e3b51a28acdf5ee0a82ae9022"
+    },
+    "tests": {
+      "existing": {
+        "tests_run": 108,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "status": "PASS"
+      },
+      "phase1a": {
+        "tests_run": 5,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "status": "PASS"
+      },
+      "phase1b": {
+        "tests_run": 18,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "status": "PASS"
+      }
+    },
+    "seed": 1901,
+    "fixture": [
+      [
+        0,
+        0,
+        0,
+        65535,
+        1.0
+      ],
+      [
+        0,
+        0,
+        1,
+        9,
+        0.0
+      ],
+      [
+        0,
+        1,
+        0,
+        5,
+        0.5
+      ],
+      [
+        0,
+        1,
+        2,
+        2,
+        0.25
+      ],
+      [
+        1,
+        0,
+        0,
+        32,
+        1.0
+      ],
+      [
+        1,
+        1,
+        0,
+        35,
+        1.0
+      ],
+      [
+        0,
+        2,
+        2,
+        3,
+        1.0
+      ],
+      [
+        0,
+        3,
+        0,
+        7,
+        0.0
+      ]
+    ],
+    "data_scope": {
+      "patch": "patch_3_2",
+      "selection": {
+        "first_nonempty": 0,
+        "first_shared_and_exact_unity": 1,
+        "first_f23_zero": 575,
+        "largest_contribution_count": 5324
+      }
+    },
+    "command": "python -B -m experiments.exp019.phase1b --data-root <local> --output <new-local>",
+    "wall_seconds": 33.545798499999364,
+    "peak_working_set_bytes": 1561808896
+  },
+  "replay": {
+    "commit": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+    "branch": "main",
+    "working_tree": [
+      "?? experiments/exp019/README.md",
+      "?? experiments/exp019/input_audit.py",
+      "?? experiments/exp019/pe.py",
+      "?? experiments/exp019/pe_contract.md",
+      "?? experiments/exp019/pe_control.py",
+      "?? experiments/exp019/phase1b.py",
+      "?? experiments/exp019/reference.py",
+      "?? experiments/exp019/serialization.py",
+      "?? experiments/exp019/summarize_audit.py",
+      "?? experiments/exp019/test_input_audit.py",
+      "?? experiments/exp019/test_pe.py",
+      "?? experiments/exp019/test_pe_control.py",
+      "?? experiments/exp019/test_reference.py",
+      "?? experiments/exp019/test_serialization.py",
+      "?? results/exp019/phase1a/conditions.csv",
+      "?? results/exp019/phase1a/fingerprints.json",
+      "?? results/exp019/phase1a/handoff.md",
+      "?? results/exp019/phase1a/historical-comparison.csv",
+      "?? results/exp019/phase1a/manifest.json",
+      "?? results/exp019/phase1a/pairwise.csv",
+      "?? results/exp019/phase1a/phase1a-summary.md"
+    ],
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "pandas": "2.2.2",
+      "h5py": "3.11.0",
+      "psutil": "7.2.2",
+      "shapely": "2.0.5",
+      "geos": "3.11.4"
+    },
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "reference_sha256": "9de1cd9b73cca98ac340455a903abd3ba1cf44ff45bead65d189b92dca91af84",
+    "source_sha256": {
+      "input_audit.py": "32072a511e682b72114357b592ba511a06e310276167ddb73e63e024beaecce9",
+      "pe.py": "ae77f3baba36ee6ea2a573cdc533e072bd63de0d23cfef598cb8d4ad679100af",
+      "pe_contract.md": "1e130eeef687ee0f2277c26bf2f4d70f61405f8f36a82eb33496473ac703ae18",
+      "pe_control.py": "f53b48fa24c6a5d0f3f99017aafd86a8fd62903822e162e4f08ec2dd641a3514",
+      "phase1b.py": "e45627a6cc926ea004b9c7627ec4fb6ff372ac421b46b55422b4b21c6e7e7093",
+      "README.md": "f4b1d010f1baaaeb1c1e0dd022bdcc473e3384ecc86a6b6305efe31e366808a5",
+      "reference.py": "d44f01070f922c9c9031f9ab0ab1ebe2845dbcf01e0775257f5c7e3b0ac878c3",
+      "serialization.py": "8a792ef15992e59185d308c276ca69484386fabb3ca7f63f36e8b6b574c4f16e",
+      "summarize_audit.py": "0e9934e9e759497931c06b3a756cfe06d512d25200262023613c4075b459ec05",
+      "test_input_audit.py": "cf542450affe27d827be21a1cfb801a6dcbd36b8818f6b96ef4eec6287d47595",
+      "test_pe.py": "5115150608248fa8d2726332f80dadd00ecbaa2ed6f1886b2438f3903804f605",
+      "test_pe_control.py": "e7654831a3256901e677fecc989a814e7c6006ea2e8c3b86811c452725957873",
+      "test_reference.py": "7b50fdea7f9815bbda1e429c7faf91ad5284dd33103156dcb1df57e12424ae78",
+      "test_serialization.py": "97769fe97dd3d126e2152eadecc2f2499c8bb16d44ad5e670498516510796b27"
+    },
+    "phase1a_results_sha256": {
+      "conditions.csv": "bf86a81d2f951a3cc50cd934f8f6b0e9e00f0856c41a2eebad93674828c0e5ea",
+      "fingerprints.json": "66ff8c16e00ef69e458370863774403a42ddcf64b75cf3ab1e2d9a5aa14a46d8",
+      "handoff.md": "1f8abfbb88d25a8a0d18a5fba66f0ff531e6c050932b32179de7058fc0f6b299",
+      "historical-comparison.csv": "d8af8a295e6eb72ce5802f8f05f1dd421f3eeee742e1db8aa8e1e1bc67353fd2",
+      "manifest.json": "61f0f0671e4ce349ecffec31a60f7bdd0da3fb8dd0e6a4fa9aac5e54d5599a1e",
+      "pairwise.csv": "975d07b2164b218f24f1e721f467ad10ba8733424e937de892c9794c98714bce",
+      "phase1a-summary.md": "9e63584970c4b2adfcbec540421ffdb37beed08e3b51a28acdf5ee0a82ae9022"
+    },
+    "tests": {
+      "existing": {
+        "tests_run": 108,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "status": "PASS"
+      },
+      "phase1a": {
+        "tests_run": 5,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "status": "PASS"
+      },
+      "phase1b": {
+        "tests_run": 18,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "status": "PASS"
+      }
+    },
+    "seed": 1901,
+    "fixture": [
+      [
+        0,
+        0,
+        0,
+        65535,
+        1.0
+      ],
+      [
+        0,
+        0,
+        1,
+        9,
+        0.0
+      ],
+      [
+        0,
+        1,
+        0,
+        5,
+        0.5
+      ],
+      [
+        0,
+        1,
+        2,
+        2,
+        0.25
+      ],
+      [
+        1,
+        0,
+        0,
+        32,
+        1.0
+      ],
+      [
+        1,
+        1,
+        0,
+        35,
+        1.0
+      ],
+      [
+        0,
+        2,
+        2,
+        3,
+        1.0
+      ],
+      [
+        0,
+        3,
+        0,
+        7,
+        0.0
+      ]
+    ],
+    "data_scope": {
+      "patch": "patch_3_2",
+      "selection": {
+        "first_nonempty": 0,
+        "first_shared_and_exact_unity": 1,
+        "first_f23_zero": 575,
+        "largest_contribution_count": 5324
+      }
+    },
+    "command": "python -B -m experiments.exp019.phase1b --data-root <local> --output <new-local> --replay-of <first-run> --publish <new-summary>",
+    "wall_seconds": 33.06043649999992,
+    "peak_working_set_bytes": 1562005504
+  },
+  "deterministic_evidence_sha256": "ae76a4fbe02184b534784d90f0f1c84e71794abbdda8af6ba55820b05a34b862",
+  "replay_matched": true
+}

@@ -1,0 +1,32 @@
+{
+  "representative": [
+    {
+      "case": "baseline-A-F18-B0-M0-4B.json",
+      "differing_fields": [],
+      "patch": "patch_3_2",
+      "sha256": "0d6b8e8e0e3a43397a9dd092fa3c3b6a2e9eaffee7750bc2dc24633f9acae966",
+      "status": "PASS"
+    },
+    {
+      "case": "baseline-B-F18-B0-M0-4B.json",
+      "differing_fields": [],
+      "patch": "patch_3_2",
+      "sha256": "850c35a191a1026d57c7e6af538cc758ca87ee8913d1ef5d926bc5496638fba1",
+      "status": "PASS"
+    },
+    {
+      "case": "baseline-C-F23-C3-M1-5B.json",
+      "differing_fields": [],
+      "patch": "patch_3_2",
+      "sha256": "4c6cfee3f2f4ae818b164c0218454391b3eb5f3105d45d96ba8141db6627ef89",
+      "status": "PASS"
+    },
+    {
+      "case": "C-wide-C-F18-B0-M0-4B.json",
+      "differing_fields": [],
+      "patch": "patch_3_2",
+      "sha256": "139ccc9e034ab098f9ba88aeec7dbf62bbcdb2614733771ec0402c58c5f3a93e",
+      "status": "PASS"
+    }
+  ]
+}

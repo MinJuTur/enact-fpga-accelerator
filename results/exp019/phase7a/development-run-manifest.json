@@ -1,0 +1,51 @@
+{
+  "head": "4fe6f4016cef8a950e23b0f6fb8a36f6e2a97132",
+  "inputs": {
+    "patch_1_2": {
+      "bins": "d06f49d6aeb85deec980e804e9f20817702577153752cf9ff21a3abbd7492f25",
+      "cells": "1ea7de653d1cb55c4fc55b41612509cc123d8e1822744b74a87ef25734b57de8",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "1a7c75b03967b96afef8704edd1862dbebbd0a3e5506d704eb3dc207098479d6",
+      "reference": "a5acd9db6386d9ebd4fccd9ebf5b0575d3904ca77e7637ebea6e3c8ee39b504e"
+    },
+    "patch_3_2": {
+      "bins": "6417dcb3d9cd4effde1215a618f06d2f6225c307ef3077dc0904b4e1b681e273",
+      "cells": "b63eb18d9485e97ea4f52c3d8ad25b5f16c6e861001cba8075ea1487ffc5bfe9",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "2829f51548fe452e9a48483f7119f3655e3356cbcdaa00c3e3a08e4eeaed230c",
+      "reference": "19d30d38df23b34e6be7cca87680aa7b12a2f282a6fa747cd9decd6df23abf18"
+    },
+    "patch_3_5": {
+      "bins": "50bd57f50bb7599188e08b45c8defa55d76bbb6712eadd5c82227ee65f899286",
+      "cells": "bcc047b637862df7d9274500d2a9392bf307791635ee96593530fd2e18726caf",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "5f92084daab2d6dec9432e61aa3fd74dc81948126ff2caf35b0732b8fa9deecd",
+      "reference": "c62559b01ff3ff99a1466508912a3550bec74baa5911f707bf4796d439803e2f"
+    },
+    "patch_5_5": {
+      "bins": "1d5e6319c9a700e8022998fca7284a7b95913d70f119cdf8b38341264d3501d9",
+      "cells": "13179dfe30760011591c8cc685d27c1d9c7566dfd535b16075c9984a59c6f58e",
+      "h5": "d18fbce2acd07e52d8098f25c8fdce06ea74ea794da3744274ecc06e36a3636c",
+      "lookup": "55d1b50daf6a092f5a70577a01443374359e1c1c37994432b64f2cbb909b0e44",
+      "reference": "f4876a8b080933d93bf7dea0966a5dd769e80298246e5b1a1326c58e595caf0e"
+    }
+  },
+  "protocol_sha256": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f",
+  "python": "3.11.9",
+  "sources": {
+    "bounded_cell_drain.py": "c402a3118dd51396685fc30ed5b49901b7ac1bb2fba14fea8ed1a4484b89f9af",
+    "bounded_cell_index.py": "a46cb7a52b1041f8f25f1de20609d1f4bab2072847175950c3d6ed7609934a9b",
+    "cost_model.py": "d3001392bdec7a1ed135743e0041ff71afaa3905b2cc695b56c10b1649fd451a",
+    "integrated_host.py": "e2e25773eca6ffd315d9089a098c620bea7ee0fcf653afce523801f99bf60061",
+    "integrated_kernel.py": "96288b7cdecf85ffbbf6d208114039833ff90995789b60513051650fb6f2d1fc",
+    "integrated_output.py": "8e40ebf685f54bd702c4131e99370bd7977518273b9104492b62cf092cbd2416",
+    "phase5.py": "772bc370d3d74dcd3596a82a489fbe3a13af9084293912853e69a46ecd622e8b",
+    "phase7a.py": "c8b80f910da7420e113d86c3089180019accef63adbec165d2a3a42e82a1083c",
+    "phase7a_protocol.json": "e861ac0d6590cf6f4152fcddebc142ec5c74e2442ebeb958b75383d345d4f97f"
+  },
+  "threads": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

@@ -1,0 +1,17 @@
+id,criterion,status,evidence
+1,F16/F18/F23와 I11/I6 산술,PASS,산술 경계 테스트와 60개 합성 조합
+2,독립 정수 기준,PASS,정확 FP64 유리수와 최종 Python 정수 합; 손계산 fixture
+3,양자화·unity 우회,PASS,0·exact·rounded·ties-to-even·u16 최대
+4,포화와 sticky overflow,PASS,상한 직전·정확 도달·초과·0 기여
+5,F16/F18 역사적 직렬화,PASS,F16 입력·출력과 F18 입력·외부 값; 수동 상수 워드
+6,F23 저장 후보,PASS,little-endian 5/8바이트; 길이·예약 비트·왕복
+7,슬롯 할당·해제·재사용,PASS,동일 키 접근·즉시 재사용·해제 슬롯 0 확인
+8,FIFO spill/reload·overflow,PASS,1/2 슬롯 합성 반례와 실제 8슬롯 spill/reload
+9,정상 last와 순서별 출력,PASS,5순서 및 60개 합성 조합
+10,잘못된 last 및 종료 검출,PASS,stale·누락·중복·spill 잔류 검출
+11,신규 단위 테스트,PASS,18/18
+12,실제 데이터 소형 연결,PASS,4개 완전한 행에서 6/6
+13,기존 기준 교차 검증,PASS,공통 F18/F23 I11, F18 output_wire, 합성 포화/flag
+14,결정적 재실행,PASS,별도 프로세스 결정적 evidence SHA-256 일치
+15,기존 연구 및 Phase 1-A 회귀,PASS,108/108 및 5/5
+16,원본 및 과거 결과 보존,PASS,입력 지문·Phase 1-A 결과 해시 및 Git diff 확인
