@@ -55,6 +55,16 @@ EXP-001~005는 patch_3_2 초기 분석/실험 및 Windows 로컬 재현 완료, 
 - 김예지의 원본 PE 코드는 저장소에 통합되지 않았다. 보고서 기반의 독립 재구현이며, 연구 기여 서술은 두 연구자의 공식 검토 전이다(Phase 8-B 통과 기준 13번 PARTIAL).
 - 공개 파일에서 제외한 자료(원본 데이터, 로컬 체크포인트, 비공개 PE 참고 명세, 대형 파생 CSV 등)의 목록과 사유는 [배포 감사](results/exp019/phase9a/publication-safety-audit.md)에 있다.
 
+### EXP-019 재현과 공개 범위
+
+공개한 것은 소스, 테스트, 프로토콜, 요약 결과와 그림, 보고서다. 원본 ENACT 데이터, 비공개 참고 자료, 상세 원시 체크포인트는 공개하지 않는다. 범위와 사유, 제외한 파일 목록, 두 종류의 manifest의 관계는 [공개 안내](results/exp019/phase9b/public-release-notes.md)에 있다.
+
+- **테스트 준비:** `results/tmp/`는 Git 제외 경로라 clone에 없다. 테스트 전에 빈 폴더를 만든다. Windows PowerShell은 `New-Item -ItemType Directory -Force results/tmp`, macOS·Linux는 `mkdir -p results/tmp`. 폴더가 없으면 `exp012.test_phase3b`(테스트 9개)가 `FileNotFoundError`로 실패한다.
+- **회귀 근거:** 공개 후보 스냅샷(원본 데이터 없음)에서 폴더 없이 37개 모듈 중 36개(164개 테스트), 폴더를 만든 뒤 37개 모듈(173개 테스트) 전부 통과했다. Phase 8-B의 전체 회귀 173/173은 한 프로세스에서 모든 모듈을 실행한 결과다.
+- **한계:** 위 검사는 연구에 쓴 같은 로컬 환경(Windows, Python 3.11.9 venv)에서 했다. 새 환경이나 Linux·macOS에서 검증한 것이 아니다.
+- **제외한 자료:** 세포 단위 파생 CSV `results/exp019/phase2b/error-cases.csv`(95.7 MB)는 의도적으로 제외했고 어떤 코드·테스트도 읽지 않는다. 연구 기여 서술(`contributions.md`)과 팀 내부 초안은 연구자 검토 전까지 공개하지 않는다. 이전 단계 문서에는 이 파일들을 가리키는 경로가 남아 있을 수 있고, 제외한 자료가 필요한 역사적 무결성 감사는 공개 파일만으로 완전히 수행할 수 없다. 봉인된 이전 단계 문서는 수정하지 않았다.
+- **무결성 확인:** Git에 저장된 바이트(blob)를 기준으로 한 `results/exp019/phase9b/release-manifest-v2.json`을 `python -B -m experiments.exp019.phase9b_verify verify --git-rev HEAD`로 확인한다. 체크아웃 폴더는 `--worktree <폴더>`로 확인한다. Phase별 연구 manifest와 `phase9a/release-manifest.json`은 보존했고 줄바꿈 때문에 4개 문서의 해시가 플랫폼에 따라 다르다는 설명은 공개 안내에 있다.
+
 ## 협업 및 데이터 안전
 
 - 실험별 브랜치(예: `exp/010-profiling`)에서 작업하고 검토 후 main에 반영한다.
@@ -68,4 +78,4 @@ EXP-001~005는 patch_3_2 초기 분석/실험 및 Windows 로컬 재현 완료, 
 - ENACT: https://doi.org/10.1093/bioinformatics/btaf094
 - ENACT upstream: https://github.com/Sanofi-Public/enact-pipeline
 
-연구용 비공개 저장소. 현재 FPGA 구현 및 성능 검증 완료를 주장하지 않는다.
+이 GitHub 저장소는 공개(public)다. 원본 ENACT 데이터, 비공개 참고 자료(팀원 보고서 기반 PE 참고 명세 포함), 상세 원시 체크포인트(`results/tmp/`)는 공개하지 않는다. 현재 FPGA 구현 및 성능 검증 완료를 주장하지 않는다.
